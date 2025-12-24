@@ -1,0 +1,4323 @@
+{
+  "meeting_id": "ES2004c",
+  "audio_path": "data\\raw\\ES2004c\\ES2004c.wav",
+  "whisper_transcript": " I'll wait until you're all in. I'll wait until you're all in. My name is Oh. So, not about my little brother. Welcome back, everybody. On top of you This is our conceptual design meeting. I think we're starting to head over ourselves from the last meeting. Yeah, I was getting the impression as well. I think, yeah. This is where we talk about Providence Materials user interface and we're trying to get a trend-watching. So I think we've touched on a few things to be that already, but we'll just go over it. The minute from last time, we had a couple of changes in our plans in that we couldn't use teletext. It wasn't going to be a control for everything. We had to incorporate the image of the company into it. We have decided on leaving out the voice recognition. We've decided on there being a flip design and a different shape from what's normal. We were thinking a shell, but something along the sides just different shape from what's normal. You were going to look into the rechargeable batteries. Yep. And we were going to think about the port and alarm for getting it off. Things like that. And our market was going to be young business kind of range. Okay, so she was starting with the first presentation. Yes, I hate you. Just to connect up. Thank you. Okay, so we decided on our market. And so this feedback from the marketing department is really about trend watching. The methods we use to decide on current trends and so on, market trends, were that we did our traditional, our usual market research study with our 100 subjects. The general feedback from them is that the most, I'm sorry, I'm slightly tongue tied after lunch, sorry. We decided on the most important aspect required in an remote control device and we'll come to that later. So that was one of the first things we did. Also with our company being full-runners in putting fashion into technology, we also looked at a fashion update using our consultants on fashion and design in Paris and Milan. So the general findings from that was that in the market trends, the most important aspects for remote controls were people want a fancy look and feel rather than the current functional look and feel of remote controls. They also want a remote control to be technologically innovative and of course as we predicted that it should be easy to use. Now I should point out that the first of those findings, fancy look and feel, is the most important, as twice as important as the second technologically innovative, which is in turn twice as important as being easy to use. So possibly the feature that we put first is actually third. It's still important but it's third in order of preference for the subject group we looked at. Okay. Now the fashion update which relates to very personal preferences among our subject group. We found from our consultants in Paris and Milan who attended all the designing fashion fears then, but fruit and vegetables are going to be the theme for clothes, shoes and furniture. So should we be thinking of using something like that in our remote control design too? There also seems to be a trend towards a spongy field to materials, again in contrast to last year. So a lot of interesting feedback, they're both from our market research department and from our people in Paris and Milan. We're interesting to see what our design people make of that. Okay, thank you very much. Let's start from inside and work our way out. Yep, okay. Unless anyone has any questions about that? Not yet. Okay. Yes. I hope you've got the things. Or say if you do them on too tight and you can't get the new page on them to undo them. Okay. This is all about the design of the edge components and the availability of the components we have in stock at the moment. Okay. First, into the method, the main idea of the whole thing is just so you just press buttons and it should activate things on the TV and we discussed last meeting it should be easy to find. Also in this study, I've looked into the availability of some of the materials because some of the things that we looked at last time aren't unfortunately aren't available. Findings, I've got my nice little picture there. This is the chip called the TA-W1-A35, which is what's used in pretty much every remote control because it sends out standard signals based on your input. And it's pretty much used for all TV remotes at the moment. And then we're looking into battery options. There's actually no rechargeable option available. So I saw the standard AA and AAA, which we thought were a bit too bulky at the moment. So I thought that was a bit too much for the dynamic charging. I thought that might be a bit silly to be honest. It's basically like wind up radio. So you wind up your remote control before you use it. What kind of long can you get out of that? Can you pick it up and then wind it for two minutes and then that's it for the night? Yeah, I presume you wouldn't have to wind it for very long. I don't think it's really necessary when you think of the next two options like the solar charging. Because most people have the light on in the room anyway. So they could get when you got to do it. So the light charges as some light does? Is that? Is it? All right. It has to be so... Regarding those sizes, which one you think will be like because we have to take into consideration size also. So maybe standard triple A might take less space or dynamo might take more space. Yeah, it would. Yeah, the time I would take more space because you actually need a physical, so handled to wind up. I'm pretty sure that solar is from the sun. Yeah, I don't think it can. But I mean, that's not many. You don't want to limit your market. I mean, people who live in basements like there's not that many people. I know, different parts of the world too. If we're at a marketing internationally. Yeah, most people, most people also watch TV in the night anyway. But then it would be charging to the day. I think the point is it charges to the day and then you've got it charged. But I think the next one's the best anyway. The kinetic charging, which is like you get it in wristwatches. Yeah, and you don't even notice it. I mean, the amount of probably moving around you'd be doing all the time would charge it up. I don't think you'd ever need to actually physically start shaking it up to make it work. And are this like a, what is the life of the kinetic battery? It's like it runs for a long time. Yeah, it charges into some form of, it's a smaller cell, which it charges into. And the size of a watch battery, because they use them quite frequently and watch it. And that would last for... Well, I don't, I'm not entirely sure how long it would last, but I've never seen one run out. But then if you think about watch, it's on your wrist, but it's on your body the whole time. So you're walking around you doing things. It is moving a lot of the time. And you switch the TV on and put it on the side, then you pick it up to change it and put it on the side. Yeah, but then again... You're going to be an R. I think it is, because if you think about it, watch, although it's only a tiny amount, it's always moving for the whole day. And they don't run out overnight when you leave them on the side. And for the same reason, you're only using it for an incredibly short amount of time, just to send the signal, and then you're finished with it. And you put it on it. No, no, I don't think the drone will see. We're referring back to solar charging. Is that compatible with standard batteries? I mean, could people put standard batteries in, but they could leave it in the sunlight for solar charging? No, the two things are not compatible. Yeah, I think you could have a dual power thing, and the thing with the solar cells is you would need to put them on the case. Because if you... On a calculator, they're quite big, and they all look identical. No, expect that we're not really designed for this. They're expensive. They're expensive. They're... They're trying to be looking at through a presumed... Normal batteries for the cheapest. Yeah, the normal batteries would be the cheapest. I presume that then it would actually be the solar charging ones. But it's... I think they're not very resistant to dropping. Because if you drop stuff, yeah, if you have... The size you'd need to charge a remote wouldn't be that big, but... I mean, if... Remote always gets thrown around and stuff. So... I think... Yeah, practically. I mean, calculators, you don't really throw around a lot. Whereas, remote's doing... They can't... They're a bit of a... Don't calculate, they just have a battery in the world. Yeah, they do. They've got dual things, but the battery is smaller, I think. The connection is like... Which one would last the longest? Because we don't want customers to be charging like a mobile phone every day. A remote control like... Yeah, so... Look at the life, also. Yeah, the... If you had something, dual... Using the standard batteries and the cellular charging... I don't think you... I think the... Well, you know how long the standard double-aids would last in or... It would just attract from the attractiveness of the whole feature. Yeah, I think I would. Okay, can we add in... In the attachment to clothing feature? Okay. Can we think about that? Because if we're doing the kinetic thing... Yeah. Shouldn't we do some market research on that first before we add it in? Because I... I've never... I didn't think about it. Right, okay. Because... Where am I? If it is the kinetic thing... And... It is small and it is portable and it is a different shape. Now, the kinetic is something people don't do. Kind of... We're doing something original and different. But if you wore it, if it's something you could just click on your pocket... Then you would have that less. You wouldn't lose it so much. But then maybe that's looking at someone who's just sitting on their own rather than... The eternal battle for control of it. It's not something that's come up in any of our focus groups and market research. It's not a thing that people are looking for. Okay. Let me throw it open to the field. Okay. There's something to put on the side to think about then. Okay, right. Okay, well, I'll move on. My second part of my findings... The most current remates use this silicon PCB board, which... Printed Circuit board, which basically has these contacts that are really close together. And then when you press down on the rubber button, it'll connect the circuit. Each switch is connected to different legs on the chip and so sends a different message. And that then gets translated by the chip into a code and then it's fired out of this LED and a sequence of on and off bursts. What kind of things do we have to consider there? Can we... What kind of slides... Does it come in varying sizes or is it just one size? And we would have to fit the... The thing about it is... They can be as big or as small as you want them to be because you can print a circuit board like that. It's simply space-like that so you can fit the size of the nine buttons in. If you see how thin the tracks are, you could put them virtually right next to each other and have a much smaller switch on each one if you wanted to. But there is an option to do it like that. Or you could have some sort of array of switches which I'll speak about in the next bit. So that... And then to... So to conserve battery life, we're supposed to be in a stand by mode, not being used. Now what I was thinking about that was because sometimes when you have these things, they've got little lights on behind the buttons. So you can see what all the buttons are. Like on a mobile phone, they do it more often than on a TV remote. But you could have lights behind the buttons and after like five or ten seconds and not being used, I'd have that turned off if we decided to go for buttons that could light up. And the case material, I've been sent what the factory can actually give us. There's the plastic which I think we were going to go for anyway as the main case housing. The main problems with the... Well, you could go for wood, but I think it would be a bit impractical. Titanium, very expensive, just the process which to make it is expensive. And rubber, where you're saying that people like this spongy feel this year. Perhaps something made of rubber, but I was thinking more of the buttons because the buttons which they've said that they've put across are what is used in some stressful manufacture and it's meant to be anti-RSI. I'm not sure how that would work because surely your fingers would still be moving over the short distances. But that's what they said. The problem with the casing is that there's quite... There's quite a few design restrictions that they've got on the shape of the case. If you go for titanium, they can only do a standard box shape. Whereas if you come to plastic, they can be a little more... They can do curved shapes, but whether or not, because we'd have it in two separate units. For the flip, fine. The second question is mobile, you can change the cover. Call it a skin or whatever. In this case, you'll be looking at a custom-made change of color from green, or something like that. Is that feature available in titanium? Or is it only specific to plastic? Yeah, in titanium, I don't think it would be available at all really. Well, you could make it available in the titanium. It would be so expensive to buy a new case for it because of the expensive, how much titanium is light and strong, but I think it should be left for aircraft design rather than for... It does work quite easily too. If you let it fall, I've got a mobile phone myself, which is titanium, and it does mark very easily, which is what you're going to do. I was just wondering if we make the basic mold out of plastic, but have a rubber cover that gives the spongey feel, that also allows us to have different parts of it. And you can peel them off, yeah. Instead of the fascia that comes off being plastic, the fascia that comes with the rubber sleeve that we've removed. Yeah, that could be good. Very cheap way of changing the look of it, and people can just buy a new one. Well, that's been really popular with mobile phones, I don't think so. Yeah. Also, just going back to the interface size with the buttons, we were planning to do some sort of touch screen. Now, what I was saying before about, instead of having, you could have just a bare PCB circuit board, and I'm sure you could probably get it in different colours, and say just by touching it with your finger, it would make the connection over if you had them close enough. That would be one option. The second option, they offer rubber buttons, but I thought that an LCD type of screen, because one, they're incredibly thin, and don't take on much space, too, you can have them in a sort of, a rain, you could arrange the buttons on the screen, sort of set thing, you could have them like a touch. So I didn't get the last part. What? Just what you said, I didn't get the meaning of it completely. So on the LCD screen, you could fit it, the problem with it basically is that it's flat, and so you can't do lots of curved things with it. But you wouldn't have, with the LCD, you'd have the wires coming off. You wouldn't have that with the LCD. You'd only have that with the printed circuit board. Also, it's a... Sorry to interrupt. I don't see why the curved thing is a problem. If we, for example, had a shell, it could have a flat screen inside. Yeah, but I'm just wondering whether we want an LCD screen inside. It wouldn't be like full color. It would just be black and white. But they'd be touch buttons, so you wouldn't be pressing down on them. Or we could have rubber buttons, which are made of this material, which is anti-ISON. I think it would be good to have a contrast between if the whole thing... It's rubber. ...rubber saying it would be good to open it up and see something quite fancy with the thing inside. Now, how would you distinguish? If you had it bare, how'd you distinguish where you had to press? Yeah, I hadn't really thought so. This is another idea. I don't know if it helps with that, but just to do with the RSI. Is it possible? Just as an option, when we open it up, people can use their fingers to press the button. Or we have inside like a small pointer thing. Yeah, you could have some sort of stylistic thing to pull out, but I think they could get there easily lost. Yeah, it's a lot easier to replace as well. Somebody who serves very often, a person who switches channels very often or does user particular function very often, will find it very irritating to use earlier. Yeah. And he might spoil the touchpad very fast compared to a button like... Yeah. ...if he keeps punching with a point or whatever. Yeah, okay. Just to stop... They wouldn't actually need one in the queue. Anything they've got, or they couldn't have pan-sil-a-pan. So they wouldn't really need a... Okay, we'll talk about that. So if you finish here, and come back to that. Yeah, that's the end of the solution before your distance. Regarding the circuit since we have having a flip top. Yeah. You can customize the two circuits for different type of buttons. Like, we are keeping the standard buttons on the top. Oh, yeah. It's a complex button in the distance, so we can divide the circuit like that. Yeah, yeah. That would be fairly simple. I mean, you'd actually have two separate... You'd have two separate circuit boards, so they'd be joined by wires or like some cabling between them. Because in the actual flip that you'd have some linking. I'll just raise another point. Well, it occurs to me. It kind of applies to both our designers here. It's not sure how it would fit in. If we flip open, now you know how you've got some midders in nightclubs that are midders when you turn to them, and you turn away, and it gives like an advertising display. You've seen those, you know? And they kind of respond to the turn of your body. Is it possible that when we open our flip top shell, it's a little compact mirror, and when you press a button, it then goes onto the phone display, or they're remote control display thing. We're marketing to guys as much as we are to women. I don't look at themself. Just a thought. Well, it's a remote control. You were sitting watching TV. Yeah. Are you going to want to sort of open it in the evening? I know what you mean. It's because I'm not sharing mobile phones with my hair. So they're using the ideas from mobile phones. I've got a fact on to that, I think. Okay. What is trying to think about other features we can build in that wouldn't cost too much, but one would be like that one on the side. Yeah. Okay. I mean, you can't. You could do it. You could have a... Because if you just put the full charge through an LCD display or completely blank it out, but I don't know if you could get any mirror effect on it. I think I'll be forget about the mirror. That was just a very quick passing thought. Yeah. Okay. I would like to share something which I did here. First thing is basically on design, we just took the input from the previous meeting, especially from the marketing and industrial design to check on the customer needs and feasibility. Second is we checked into competitors. The picture here shows what are the standard models offered by competitors here. So you generally see there is not much of variety. And like marketing teams said, people need 20. They are bored of black and white. So you generally see rectangular shape, very monotonous kind of designs here. And second thing is there is too much of confusion here. No particular remote is standard. Like some people have here. You see this? This is all... I found out that the only common feature is the channel control and the volume control. There are other buttons there in a very disorganized and they are not consistent with other models. Okay. And second, as I already discussed with William, we are going to have maybe a GUI interface in the middle of the flip top. Sorry, what is the search term? Graphic user interface. Basically which is what we do in computer. Have icons or touchpad over to... If you have like buttons that appear on the screen and the LCD screen. Like you have an icon or something, you have... It is a good example of GUI, Graphic user interface. So basically a person need not point or click or press any particular device. He just has to click on that particular icon. That is simplified. And on the top, repetitive buttons which are like volume or channel changing and all could be on the pointing device. That means use of button. So he need not use a pointer to keep changing the channel. A person is frequent so... So we are having a combination of both. So on this simpler board on the top, we have this button, rubber buttons to keep frequently changing the channels. Can we swap that round? So the one that we use all the time on the bottom part? In fact... If you think about holding it, you would be using your thumbs to press. Just like a mobile phone. You would flip it open and you'd be... Wouldn't you? Isn't that the idea? If we just use the shell as an example again, you open that, you've got your LCD display there and you've got the buttons there. She holds it in the bottom. That's what I was saying. Yeah, but you can't do it in the thumb line. And then have the LCD at the top. And then be able to touch that for the other... Okay, try to... And you mean to the... To have the volume and the program, things like that. And the lower. On the lower. Okay. So the findings are too many clouded buttons. Repetition of certain buttons, which I already explained. Example the volume and channel control buttons. All are confusing and inconsistent. Okay, we had a latest finding of voice recognition. There was a mail which mentioned that our division has developed a new speech recognition feature. We have to check into the financial feasibility, whether we can incorporate this at a low cost. But for like we had response from the customer that they would like to have the feature of finding it. So it could be like, where is the remote and the remote answers, I am here. Yeah. Some kind of thing or it gives a blip sound or some kind of sound. And if this can be incorporated, this would be more... You can say trendy also and technologically innovative also. Yeah. So we can check into the financial feasibility of incorporating this. My personal preferences would be like, as already highlighted by the marketing department, they want something to do with fruit. So I wouldn't say the design should be like a fruit. But yeah, we can take inspiration from fruit colors like the vibrant colors, red chili, Yeah. Two-mato red or whatever. And second thing is certain standard buttons we should have. Like for example, if you see the previous slide, wow. Yeah. I think most of the users would now be well acquainted with this central pattern here. Yeah. So we would not change that particular pattern because this is the most consistent thing in all remote controls. I can't see that. That play and stop. This is central one. The one you... I play volume and... Yeah, volume and channel. So keep that standardize because that's the most common feature across all models. If you look at all the models, it's here. This. Voice recognition. Okay. Right. Okay. I'm not sure how long we've got left, but we need to make a decision about things we discussed. So, we agree on... Do we agree on the battery? Kinetic. Kinetic. Yeah. And that means that there's no function for the port. You know that it sits in the impression but not having. So we could incorporate voice recognition. Yeah, I think it's a gadget. Yeah, it is quite a cool feature to have. And also, if they've got it, if they've got these parts already in stock, then it won't be cheap to remanufacture them. Or it will be cheap, so to remanufacture them. So do you recommend to get idea of that? Where's the remote? I'm here thing. I think that would be quite fun. I think the only pitfall that we would have would be how much it can cost. That means we have to cut down somewhere else. But I think pretty much we use cheap, relatively cheap and simple things. The LCD is not cheap. Well, it's not as expensive as it would be if it was full colour. Because if we just got a black and white one, I mean they used them in calculators. Maybe we could start with the black and white. Yeah. That would be good. Yeah. Upgrade later on. We talked about kinetic charging. We seem to have decided on that. Did we decide on doubly or triple e batteries? What? Do you want like a backup? No, one of the decisions we had to make was whether we had doubly or triple e batteries. Because they've still got to be charged this way, haven't they? No, the kinetic one has come with the sort of watch, a battery that goes in the watch. Right, okay. So it's a lot smaller than that. So it's got your own that, okay. Okay, got battery. The inside component is pretty standardised across the board, isn't it? Yeah. So there's not really a decision to be made there. The buttons. What did you give us as a zone? The bareboard LCD. Yeah, I think we're going for the LCD on that one. On the buttons. On the top one. On the top one, okay. You've got the touch. Yeah. Okay. And then... On the bottom we're going to have to rub the anti-ISI ones. Okay. Okay. Sorry, could you repeat that last part? Okay, on the flip screen. The flip screen. The top one is going to be the LCD and the bottom one is going to be the rubberized button. Okay. And for the... No. For the body design, I think, plastic. Plastic. Yeah, okay. If you put the inside for the inside end. Yeah. Rubber as a padding or for the grip, something like to add to the design. So we decided on a rubber casing for the plastic shell and the right to designs. Okay. And it is just a always rubberized and spongy. Apart from that, we're just going to go for sort of vegetable and fruit colors. We're not going to try and make it actually a vegetable or fruit design or anything else in the shell. We discussed just going to college. No, I think it's going to be tacky. Okay. Different shape, anyway. The material that we would be using would be cheap. We could make it red, we could make it psychedelic. You know, we could make it black and white, there are stripes. But that's not really what we're focusing on, what we're focusing on. The feel. Yes. So we could just pick anything. Is that going to be the image I've got in my head of something kind of shaped like that? Maybe about that size. Made of plastic fits into the palm of the hand, rubberized cover that's spongy. Is that really going to fit fancy looking feel, which was the major thing that people wanted market research? Is that slightly different? It's just different from everything else. I mean, I'm trying to imagine clean looking houses sort of beige and black. Do you either want something that goes with that, which is what's on the market anyway, or you want something that contrasts as you get clocks now that are more of a talking point than actual clocks? Yeah. Because they're so interesting. I'm just kind of pushing it that way to see if you came out with anything else. But I totally agree. We looked at those emotes. I mean, there are kind of anonymous, very similar looking things. This would definitely be different enough. I just wanted if anybody could come up with something. And you would just have a cross that you would have so many different options you could do. You could have a plain black one. You could have sparkly pink. Well, the things that rubberized covers are going to be serratively cheap to produce. If in a year's time we get feedback from the design fears that show something else is coming out, it's so easy to be arrested as a producer that can be slipped on. And what is another beauty of it? The ones that have rubbery spikes. You know, you just go so far with it, like a puffer face. You could just take it wherever. So I think that's quite flexible. And finally, the body should be detachable. Maybe you can change the body of the case kissing the case outside. Yeah, it should be more loaded with the design in such a way you can change it every time. Yeah, yeah, with these rubberized, not the actual. Plastic outside case, just the rubber. Yeah. Okay, we've got five minutes. Or that might have been up for a while. So can I just recap, Sarah? For the decisions that we've made, kinetic charging, the watch type batteries, LCD display, the top side of the flip top, rubberized buttons on the bottom side. We're going to use fruit and vegetable colors for the rubber to cover the case itself as plastic. That's so far where you've got what else do we have to add to our decisions here? Fine, we're talking of a voice recognition also. Because we have not addressed the issue of how to locate a remote control if it's lost. Yeah, we're just a cost issue with that, but it's a good idea. We just need to check on the cost. Maybe like William was suggesting the last thing. Some devices you put on keychains. Oh, yeah, yeah, the whistle ones. So we can financially voice recognition is not visible. We could go for a whistle. And incorporating the company logo? Yep. Have you... Sorry, I mentioned that. But we'll be incorporating on the design. Because I took it from the feedback you gave in the last meeting from your report. It's not just a case of having a little RR hidden somewhere. They do want it to be obvious that it's our product. Well, they do, but I think we can... Since it's the only one of its kind on the market, it's obviously going to be a... Well, it is. I think you just addressed that with advertising. You associate the name with the individual product, but it is. Okay. And that doesn't work for you. Obviously you'll have a logo on it just like everything. But everything else has a logo on it. The point is that it's got to stand out somehow differently. I think it does. Without that. So I'm not worried about that. Did we... I know at the last meeting we spoke about a beeper. I think that was you talked about a beeper for a location. Have we just rejected that and be the voice recognition? Depending on how... Yeah, depending on the expense of it. I mean, we've got this memo saying that it's something that the company is looking into. I've got in stocks. That seems to make sense. But if it turns out that it's hugely expensive, we'd have to cut down somewhere else. Then it's worth thinking about. But I think we'll find out more about the market afterwards. Right. I'm going to wrap this up saying. I've got an end meeting now, right? Did it? Yeah. Sorry. I've been a bushing here, huh? So I think we've probably got... Instead of going to the same thing we have 40 minutes. So I think we've probably got about that time before we come back. See that that our... We only had 40 minutes to discuss what we've been discussing. I don't know how long that took. I think we're pretty going in a clear direction now. Is everyone happy? That's good. Okay.",
+  "aligned_transcript": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'll wait until you're all in."
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'll wait until you're all in."
+    },
+    {
+      "start": 60.0,
+      "end": 61.4,
+      "speaker": "SPEAKER_00",
+      "text": "My name is"
+    },
+    {
+      "start": 61.4,
+      "end": 63.3,
+      "speaker": "SPEAKER_00",
+      "text": "Oh."
+    },
+    {
+      "start": 63.3,
+      "end": 67.4,
+      "speaker": "SPEAKER_00",
+      "text": "So, not about my little brother."
+    },
+    {
+      "start": 78.38,
+      "end": 82.66,
+      "speaker": "SPEAKER_00",
+      "text": "Welcome back, everybody."
+    },
+    {
+      "start": 83.56,
+      "end": 86.42,
+      "speaker": "SPEAKER_00",
+      "text": "On top of you"
+    },
+    {
+      "start": 86.42,
+      "end": 91.42,
+      "speaker": "SPEAKER_00",
+      "text": "This is our conceptual design meeting."
+    },
+    {
+      "start": 91.42,
+      "end": 96.42,
+      "speaker": "SPEAKER_00",
+      "text": "I think we're starting to head over ourselves from the last meeting."
+    },
+    {
+      "start": 96.42,
+      "end": 100.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, I was getting the impression as well."
+    },
+    {
+      "start": 100.42,
+      "end": 101.42,
+      "speaker": "SPEAKER_00",
+      "text": "I think, yeah."
+    },
+    {
+      "start": 101.42,
+      "end": 106.42,
+      "speaker": "SPEAKER_00",
+      "text": "This is where we talk about"
+    },
+    {
+      "start": 106.42,
+      "end": 110.42,
+      "speaker": "SPEAKER_03",
+      "text": "Providence Materials user interface and"
+    },
+    {
+      "start": 110.42,
+      "end": 113.42,
+      "speaker": "SPEAKER_03",
+      "text": "we're trying to get a trend-watching."
+    },
+    {
+      "start": 113.42,
+      "end": 116.42,
+      "speaker": "SPEAKER_03",
+      "text": "So I think we've touched on a few things"
+    },
+    {
+      "start": 116.42,
+      "end": 122.42,
+      "speaker": "SPEAKER_03",
+      "text": "to be that already, but we'll just go over it."
+    },
+    {
+      "start": 122.42,
+      "end": 126.42,
+      "speaker": "SPEAKER_03",
+      "text": "The minute from last time,"
+    },
+    {
+      "start": 126.42,
+      "end": 131.42000000000002,
+      "speaker": "SPEAKER_03",
+      "text": "we had a couple of changes in our plans"
+    },
+    {
+      "start": 131.42000000000002,
+      "end": 134.42000000000002,
+      "speaker": "SPEAKER_00",
+      "text": "in that we couldn't use teletext."
+    },
+    {
+      "start": 134.42000000000002,
+      "end": 138.42000000000002,
+      "speaker": "SPEAKER_03",
+      "text": "It wasn't going to be a control for everything."
+    },
+    {
+      "start": 138.42,
+      "end": 144.42,
+      "speaker": "SPEAKER_03",
+      "text": "We had to incorporate the image of the company into it."
+    },
+    {
+      "start": 144.42,
+      "end": 151.42,
+      "speaker": "SPEAKER_03",
+      "text": "We have decided on leaving out the voice recognition."
+    },
+    {
+      "start": 151.42,
+      "end": 155.42,
+      "speaker": "SPEAKER_03",
+      "text": "We've decided on there being a flip design"
+    },
+    {
+      "start": 155.42,
+      "end": 160.42,
+      "speaker": "SPEAKER_03",
+      "text": "and a different shape from what's normal."
+    },
+    {
+      "start": 160.42,
+      "end": 162.42,
+      "speaker": "SPEAKER_03",
+      "text": "We were thinking a shell, but something along the sides"
+    },
+    {
+      "start": 162.42,
+      "end": 168.42,
+      "speaker": "SPEAKER_03",
+      "text": "just different shape from what's normal."
+    },
+    {
+      "start": 168.42,
+      "end": 172.42,
+      "speaker": "SPEAKER_03",
+      "text": "You were going to look into the rechargeable batteries."
+    },
+    {
+      "start": 172.42,
+      "end": 173.42,
+      "speaker": "SPEAKER_03",
+      "text": "Yep."
+    },
+    {
+      "start": 173.42,
+      "end": 177.42,
+      "speaker": "SPEAKER_03",
+      "text": "And we were going to think about the port and alarm for getting it off."
+    },
+    {
+      "start": 177.42,
+      "end": 180.42,
+      "speaker": "SPEAKER_03",
+      "text": "Things like that."
+    },
+    {
+      "start": 180.42,
+      "end": 188.42,
+      "speaker": "SPEAKER_03",
+      "text": "And our market was going to be young business kind of range."
+    },
+    {
+      "start": 188.42,
+      "end": 191.42,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, so she was starting with the first presentation."
+    },
+    {
+      "start": 191.42,
+      "end": 193.42,
+      "speaker": "SPEAKER_03",
+      "text": "Yes, I hate you."
+    },
+    {
+      "start": 193.42,
+      "end": 200.42,
+      "speaker": "SPEAKER_03",
+      "text": "Just to connect up."
+    },
+    {
+      "start": 200.42,
+      "end": 217.42,
+      "speaker": "SPEAKER_03",
+      "text": "Thank you."
+    },
+    {
+      "start": 217.42,
+      "end": 221.42,
+      "speaker": "SPEAKER_03",
+      "text": "Okay, so we decided on our market."
+    },
+    {
+      "start": 221.42,
+      "end": 225.42,
+      "speaker": "SPEAKER_03",
+      "text": "And so this feedback from the marketing department"
+    },
+    {
+      "start": 225.42,
+      "end": 229.42,
+      "speaker": "SPEAKER_00",
+      "text": "is really about trend watching."
+    },
+    {
+      "start": 229.42,
+      "end": 236.42,
+      "speaker": "SPEAKER_00",
+      "text": "The methods we use to decide on current trends and so on, market trends,"
+    },
+    {
+      "start": 236.42,
+      "end": 240.42,
+      "speaker": "SPEAKER_00",
+      "text": "were that we did our traditional, our usual market research study"
+    },
+    {
+      "start": 240.42,
+      "end": 243.42,
+      "speaker": "SPEAKER_00",
+      "text": "with our 100 subjects."
+    },
+    {
+      "start": 243.42,
+      "end": 247.42,
+      "speaker": "SPEAKER_00",
+      "text": "The general feedback from them is that the most, I'm sorry,"
+    },
+    {
+      "start": 247.42,
+      "end": 251.42,
+      "speaker": "SPEAKER_01",
+      "text": "I'm slightly tongue tied after lunch, sorry."
+    },
+    {
+      "start": 251.42,
+      "end": 254.42,
+      "speaker": "SPEAKER_01",
+      "text": "We decided on the most important aspect required"
+    },
+    {
+      "start": 254.42,
+      "end": 257.41999999999996,
+      "speaker": "SPEAKER_01",
+      "text": "in an remote control device and we'll come to that later."
+    },
+    {
+      "start": 257.41999999999996,
+      "end": 259.41999999999996,
+      "speaker": "SPEAKER_01",
+      "text": "So that was one of the first things we did."
+    },
+    {
+      "start": 259.41999999999996,
+      "end": 263.41999999999996,
+      "speaker": "SPEAKER_01",
+      "text": "Also with our company being full-runners in putting fashion into technology,"
+    },
+    {
+      "start": 263.41999999999996,
+      "end": 266.41999999999996,
+      "speaker": "SPEAKER_01",
+      "text": "we also looked at a fashion update using our consultants"
+    },
+    {
+      "start": 266.41999999999996,
+      "end": 270.41999999999996,
+      "speaker": "SPEAKER_01",
+      "text": "on fashion and design in Paris and Milan."
+    },
+    {
+      "start": 270.42,
+      "end": 274.42,
+      "speaker": "SPEAKER_01",
+      "text": "So the general findings from that was that in the market trends,"
+    },
+    {
+      "start": 274.42,
+      "end": 278.42,
+      "speaker": "SPEAKER_01",
+      "text": "the most important aspects for remote controls were"
+    },
+    {
+      "start": 278.42,
+      "end": 285.42,
+      "speaker": "SPEAKER_01",
+      "text": "people want a fancy look and feel rather than the current functional look and feel of remote controls."
+    },
+    {
+      "start": 285.42,
+      "end": 290.42,
+      "speaker": "SPEAKER_01",
+      "text": "They also want a remote control to be technologically innovative"
+    },
+    {
+      "start": 290.42,
+      "end": 294.42,
+      "speaker": "SPEAKER_01",
+      "text": "and of course as we predicted that it should be easy to use."
+    },
+    {
+      "start": 294.42,
+      "end": 298.42,
+      "speaker": "SPEAKER_01",
+      "text": "Now I should point out that the first of those findings, fancy look and feel,"
+    },
+    {
+      "start": 298.42,
+      "end": 302.42,
+      "speaker": "SPEAKER_01",
+      "text": "is the most important, as twice as important as the second technologically innovative,"
+    },
+    {
+      "start": 302.42,
+      "end": 307.42,
+      "speaker": "SPEAKER_01",
+      "text": "which is in turn twice as important as being easy to use."
+    },
+    {
+      "start": 307.42,
+      "end": 310.42,
+      "speaker": "SPEAKER_01",
+      "text": "So possibly the feature that we put first is actually third."
+    },
+    {
+      "start": 310.42,
+      "end": 316.42,
+      "speaker": "SPEAKER_01",
+      "text": "It's still important but it's third in order of preference for the subject group we looked at."
+    },
+    {
+      "start": 316.42,
+      "end": 319.42,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 319.42,
+      "end": 324.42,
+      "speaker": "SPEAKER_01",
+      "text": "Now the fashion update which relates to very personal preferences among our subject group."
+    },
+    {
+      "start": 324.42,
+      "end": 330.42,
+      "speaker": "SPEAKER_00",
+      "text": "We found from our consultants in Paris and Milan who attended all the designing fashion fears then,"
+    },
+    {
+      "start": 330.42,
+      "end": 334.42,
+      "speaker": "SPEAKER_00",
+      "text": "but fruit and vegetables are going to be the theme for clothes, shoes and furniture."
+    },
+    {
+      "start": 334.42,
+      "end": 339.42,
+      "speaker": "SPEAKER_01",
+      "text": "So should we be thinking of using something like that in our remote control design too?"
+    },
+    {
+      "start": 339.42,
+      "end": 344.42,
+      "speaker": "SPEAKER_01",
+      "text": "There also seems to be a trend towards a spongy field to materials,"
+    },
+    {
+      "start": 344.42,
+      "end": 347.42,
+      "speaker": "SPEAKER_01",
+      "text": "again in contrast to last year."
+    },
+    {
+      "start": 347.42,
+      "end": 350.42,
+      "speaker": "SPEAKER_01",
+      "text": "So a lot of interesting feedback, they're both from our market research department"
+    },
+    {
+      "start": 350.42,
+      "end": 353.42,
+      "speaker": "SPEAKER_03",
+      "text": "and from our people in Paris and Milan."
+    },
+    {
+      "start": 353.42,
+      "end": 357.42,
+      "speaker": "SPEAKER_00",
+      "text": "We're interesting to see what our design people make of that."
+    },
+    {
+      "start": 357.42,
+      "end": 360.42,
+      "speaker": "SPEAKER_02",
+      "text": "Okay, thank you very much."
+    },
+    {
+      "start": 360.42,
+      "end": 363.42,
+      "speaker": "SPEAKER_02",
+      "text": "Let's start from inside and work our way out."
+    },
+    {
+      "start": 363.42,
+      "end": 365.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yep, okay."
+    },
+    {
+      "start": 365.42,
+      "end": 367.42,
+      "speaker": "SPEAKER_01",
+      "text": "Unless anyone has any questions about that?"
+    },
+    {
+      "start": 367.42,
+      "end": 370.42,
+      "speaker": "SPEAKER_01",
+      "text": "Not yet."
+    },
+    {
+      "start": 370.42,
+      "end": 371.42,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 371.42,
+      "end": 373.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yes."
+    },
+    {
+      "start": 380.42,
+      "end": 390.42,
+      "speaker": "SPEAKER_00",
+      "text": "I hope you've got the things."
+    },
+    {
+      "start": 390.42,
+      "end": 397.42,
+      "speaker": "SPEAKER_00",
+      "text": "Or say if you do them on too tight and you can't get the new page on them to undo them."
+    },
+    {
+      "start": 411.42,
+      "end": 412.42,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 412.42,
+      "end": 422.42,
+      "speaker": "SPEAKER_01",
+      "text": "This is all about the design of the edge components and the availability of the components we have in stock at the moment."
+    },
+    {
+      "start": 422.42,
+      "end": 423.42,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 423.42,
+      "end": 433.42,
+      "speaker": "SPEAKER_01",
+      "text": "First, into the method, the main idea of the whole thing is just so you just press buttons"
+    },
+    {
+      "start": 433.42,
+      "end": 439.42,
+      "speaker": "SPEAKER_01",
+      "text": "and it should activate things on the TV and we discussed last meeting it should be easy to find."
+    },
+    {
+      "start": 439.42,
+      "end": 453.42,
+      "speaker": "SPEAKER_00",
+      "text": "Also in this study, I've looked into the availability of some of the materials because some of the things that we looked at last time aren't unfortunately aren't available."
+    },
+    {
+      "start": 453.42,
+      "end": 455.42,
+      "speaker": "SPEAKER_02",
+      "text": "Findings, I've got my nice little picture there."
+    },
+    {
+      "start": 455.42,
+      "end": 467.42,
+      "speaker": "SPEAKER_01",
+      "text": "This is the chip called the TA-W1-A35, which is what's used in pretty much every remote control because it sends out standard signals based on your input."
+    },
+    {
+      "start": 467.42,
+      "end": 475.42,
+      "speaker": "SPEAKER_01",
+      "text": "And it's pretty much used for all TV remotes at the moment."
+    },
+    {
+      "start": 475.42,
+      "end": 479.42,
+      "speaker": "SPEAKER_01",
+      "text": "And then we're looking into battery options."
+    },
+    {
+      "start": 479.42,
+      "end": 484.42,
+      "speaker": "SPEAKER_01",
+      "text": "There's actually no rechargeable option available."
+    },
+    {
+      "start": 484.42,
+      "end": 493.42,
+      "speaker": "SPEAKER_03",
+      "text": "So I saw the standard AA and AAA, which we thought were a bit too bulky at the moment."
+    },
+    {
+      "start": 493.42,
+      "end": 496.42,
+      "speaker": "SPEAKER_01",
+      "text": "So I thought that was a bit too much for the dynamic charging."
+    },
+    {
+      "start": 496.42,
+      "end": 499.42,
+      "speaker": "SPEAKER_01",
+      "text": "I thought that might be a bit silly to be honest."
+    },
+    {
+      "start": 499.42,
+      "end": 502.42,
+      "speaker": "SPEAKER_01",
+      "text": "It's basically like wind up radio."
+    },
+    {
+      "start": 502.42,
+      "end": 506.42,
+      "speaker": "SPEAKER_01",
+      "text": "So you wind up your remote control before you use it."
+    },
+    {
+      "start": 506.42,
+      "end": 509.42,
+      "speaker": "SPEAKER_01",
+      "text": "What kind of long can you get out of that?"
+    },
+    {
+      "start": 509.42,
+      "end": 513.4200000000001,
+      "speaker": "SPEAKER_00",
+      "text": "Can you pick it up and then wind it for two minutes and then that's it for the night?"
+    },
+    {
+      "start": 513.4200000000001,
+      "end": 517.4200000000001,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, I presume you wouldn't have to wind it for very long."
+    },
+    {
+      "start": 517.42,
+      "end": 527.42,
+      "speaker": "SPEAKER_01",
+      "text": "I don't think it's really necessary when you think of the next two options like the solar charging."
+    },
+    {
+      "start": 527.42,
+      "end": 530.42,
+      "speaker": "SPEAKER_01",
+      "text": "Because most people have the light on in the room anyway."
+    },
+    {
+      "start": 530.42,
+      "end": 533.42,
+      "speaker": "SPEAKER_01",
+      "text": "So they could get when you got to do it."
+    },
+    {
+      "start": 533.42,
+      "end": 535.42,
+      "speaker": "SPEAKER_01",
+      "text": "So the light charges as some light does?"
+    },
+    {
+      "start": 535.42,
+      "end": 536.42,
+      "speaker": "SPEAKER_01",
+      "text": "Is that?"
+    },
+    {
+      "start": 536.42,
+      "end": 537.42,
+      "speaker": "SPEAKER_01",
+      "text": "Is it?"
+    },
+    {
+      "start": 537.42,
+      "end": 538.42,
+      "speaker": "SPEAKER_01",
+      "text": "All right."
+    },
+    {
+      "start": 538.42,
+      "end": 540.42,
+      "speaker": "SPEAKER_01",
+      "text": "It has to be so..."
+    },
+    {
+      "start": 540.42,
+      "end": 546.42,
+      "speaker": "SPEAKER_01",
+      "text": "Regarding those sizes, which one you think will be like because we have to take into consideration size also."
+    },
+    {
+      "start": 546.42,
+      "end": 551.42,
+      "speaker": "SPEAKER_00",
+      "text": "So maybe standard triple A might take less space or dynamo might take more space."
+    },
+    {
+      "start": 551.42,
+      "end": 552.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, it would."
+    },
+    {
+      "start": 552.42,
+      "end": 557.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, the time I would take more space because you actually need a physical, so handled to wind up."
+    },
+    {
+      "start": 557.42,
+      "end": 560.42,
+      "speaker": "SPEAKER_02",
+      "text": "I'm pretty sure that solar is from the sun."
+    },
+    {
+      "start": 560.42,
+      "end": 562.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, I don't think it can."
+    },
+    {
+      "start": 562.42,
+      "end": 566.42,
+      "speaker": "SPEAKER_01",
+      "text": "But I mean, that's not many."
+    },
+    {
+      "start": 566.42,
+      "end": 568.42,
+      "speaker": "SPEAKER_01",
+      "text": "You don't want to limit your market."
+    },
+    {
+      "start": 568.42,
+      "end": 571.42,
+      "speaker": "SPEAKER_01",
+      "text": "I mean, people who live in basements like there's not that many people."
+    },
+    {
+      "start": 571.42,
+      "end": 573.42,
+      "speaker": "SPEAKER_01",
+      "text": "I know, different parts of the world too."
+    },
+    {
+      "start": 573.42,
+      "end": 575.42,
+      "speaker": "SPEAKER_01",
+      "text": "If we're at a marketing internationally."
+    },
+    {
+      "start": 575.42,
+      "end": 580.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, most people, most people also watch TV in the night anyway."
+    },
+    {
+      "start": 580.42,
+      "end": 582.42,
+      "speaker": "SPEAKER_00",
+      "text": "But then it would be charging to the day."
+    },
+    {
+      "start": 582.42,
+      "end": 587.42,
+      "speaker": "SPEAKER_00",
+      "text": "I think the point is it charges to the day and then you've got it charged."
+    },
+    {
+      "start": 587.42,
+      "end": 590.42,
+      "speaker": "SPEAKER_00",
+      "text": "But I think the next one's the best anyway."
+    },
+    {
+      "start": 590.42,
+      "end": 595.42,
+      "speaker": "SPEAKER_00",
+      "text": "The kinetic charging, which is like you get it in wristwatches."
+    },
+    {
+      "start": 595.42,
+      "end": 598.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, and you don't even notice it."
+    },
+    {
+      "start": 598.42,
+      "end": 603.42,
+      "speaker": "SPEAKER_00",
+      "text": "I mean, the amount of probably moving around you'd be doing all the time would charge it up."
+    },
+    {
+      "start": 603.42,
+      "end": 608.42,
+      "speaker": "SPEAKER_00",
+      "text": "I don't think you'd ever need to actually physically start shaking it up to make it work."
+    },
+    {
+      "start": 608.42,
+      "end": 611.42,
+      "speaker": "SPEAKER_00",
+      "text": "And are this like a, what is the life of the kinetic battery?"
+    },
+    {
+      "start": 611.42,
+      "end": 613.42,
+      "speaker": "SPEAKER_00",
+      "text": "It's like it runs for a long time."
+    },
+    {
+      "start": 613.42,
+      "end": 622.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, it charges into some form of, it's a smaller cell, which it charges into."
+    },
+    {
+      "start": 622.42,
+      "end": 628.42,
+      "speaker": "SPEAKER_03",
+      "text": "And the size of a watch battery, because they use them quite frequently and watch it."
+    },
+    {
+      "start": 628.42,
+      "end": 634.42,
+      "speaker": "SPEAKER_03",
+      "text": "And that would last for..."
+    },
+    {
+      "start": 634.42,
+      "end": 639.42,
+      "speaker": "SPEAKER_01",
+      "text": "Well, I don't, I'm not entirely sure how long it would last, but I've never seen one run out."
+    },
+    {
+      "start": 639.42,
+      "end": 645.42,
+      "speaker": "SPEAKER_01",
+      "text": "But then if you think about watch, it's on your wrist, but it's on your body the whole time."
+    },
+    {
+      "start": 645.42,
+      "end": 648.42,
+      "speaker": "SPEAKER_01",
+      "text": "So you're walking around you doing things."
+    },
+    {
+      "start": 648.42,
+      "end": 650.42,
+      "speaker": "SPEAKER_01",
+      "text": "It is moving a lot of the time."
+    },
+    {
+      "start": 650.42,
+      "end": 655.42,
+      "speaker": "SPEAKER_01",
+      "text": "And you switch the TV on and put it on the side, then you pick it up to change it and put it on the side."
+    },
+    {
+      "start": 655.42,
+      "end": 656.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, but then again..."
+    },
+    {
+      "start": 656.42,
+      "end": 657.42,
+      "speaker": "SPEAKER_01",
+      "text": "You're going to be an R."
+    },
+    {
+      "start": 657.42,
+      "end": 663.42,
+      "speaker": "SPEAKER_01",
+      "text": "I think it is, because if you think about it, watch, although it's only a tiny amount,"
+    },
+    {
+      "start": 663.42,
+      "end": 669.42,
+      "speaker": "SPEAKER_01",
+      "text": "it's always moving for the whole day."
+    },
+    {
+      "start": 669.42,
+      "end": 673.42,
+      "speaker": "SPEAKER_00",
+      "text": "And they don't run out overnight when you leave them on the side."
+    },
+    {
+      "start": 673.42,
+      "end": 679.42,
+      "speaker": "SPEAKER_00",
+      "text": "And for the same reason, you're only using it for an incredibly short amount of time,"
+    },
+    {
+      "start": 679.42,
+      "end": 682.42,
+      "speaker": "SPEAKER_01",
+      "text": "just to send the signal, and then you're finished with it."
+    },
+    {
+      "start": 682.42,
+      "end": 683.42,
+      "speaker": "SPEAKER_01",
+      "text": "And you put it on it."
+    },
+    {
+      "start": 683.42,
+      "end": 686.42,
+      "speaker": "SPEAKER_01",
+      "text": "No, no, I don't think the drone will see."
+    },
+    {
+      "start": 686.42,
+      "end": 688.42,
+      "speaker": "SPEAKER_01",
+      "text": "We're referring back to solar charging."
+    },
+    {
+      "start": 688.42,
+      "end": 691.42,
+      "speaker": "SPEAKER_01",
+      "text": "Is that compatible with standard batteries?"
+    },
+    {
+      "start": 691.42,
+      "end": 695.42,
+      "speaker": "SPEAKER_01",
+      "text": "I mean, could people put standard batteries in, but they could leave it in the sunlight for solar charging?"
+    },
+    {
+      "start": 695.42,
+      "end": 697.42,
+      "speaker": "SPEAKER_01",
+      "text": "No, the two things are not compatible."
+    },
+    {
+      "start": 697.42,
+      "end": 702.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, I think you could have a dual power thing,"
+    },
+    {
+      "start": 702.42,
+      "end": 706.42,
+      "speaker": "SPEAKER_01",
+      "text": "and the thing with the solar cells is you would need to put them on the case."
+    },
+    {
+      "start": 706.42,
+      "end": 709.42,
+      "speaker": "SPEAKER_01",
+      "text": "Because if you..."
+    },
+    {
+      "start": 709.42,
+      "end": 714.42,
+      "speaker": "SPEAKER_01",
+      "text": "On a calculator, they're quite big, and they all look identical."
+    },
+    {
+      "start": 714.42,
+      "end": 717.42,
+      "speaker": "SPEAKER_01",
+      "text": "No, expect that we're not really designed for this."
+    },
+    {
+      "start": 717.42,
+      "end": 718.42,
+      "speaker": "SPEAKER_01",
+      "text": "They're expensive."
+    },
+    {
+      "start": 718.42,
+      "end": 719.42,
+      "speaker": "SPEAKER_01",
+      "text": "They're expensive."
+    },
+    {
+      "start": 719.42,
+      "end": 720.42,
+      "speaker": "SPEAKER_01",
+      "text": "They're..."
+    },
+    {
+      "start": 720.42,
+      "end": 721.42,
+      "speaker": "SPEAKER_01",
+      "text": "They're trying to be looking at through a presumed..."
+    },
+    {
+      "start": 721.42,
+      "end": 723.42,
+      "speaker": "SPEAKER_01",
+      "text": "Normal batteries for the cheapest."
+    },
+    {
+      "start": 723.42,
+      "end": 725.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, the normal batteries would be the cheapest."
+    },
+    {
+      "start": 725.42,
+      "end": 729.42,
+      "speaker": "SPEAKER_01",
+      "text": "I presume that then it would actually be the solar charging ones."
+    },
+    {
+      "start": 729.42,
+      "end": 733.42,
+      "speaker": "SPEAKER_01",
+      "text": "But it's..."
+    },
+    {
+      "start": 733.42,
+      "end": 737.42,
+      "speaker": "SPEAKER_01",
+      "text": "I think they're not very resistant to dropping."
+    },
+    {
+      "start": 737.42,
+      "end": 740.42,
+      "speaker": "SPEAKER_01",
+      "text": "Because if you drop stuff, yeah, if you have..."
+    },
+    {
+      "start": 740.42,
+      "end": 744.42,
+      "speaker": "SPEAKER_01",
+      "text": "The size you'd need to charge a remote wouldn't be that big, but..."
+    },
+    {
+      "start": 744.42,
+      "end": 745.42,
+      "speaker": "SPEAKER_01",
+      "text": "I mean, if..."
+    },
+    {
+      "start": 745.42,
+      "end": 748.42,
+      "speaker": "SPEAKER_01",
+      "text": "Remote always gets thrown around and stuff."
+    },
+    {
+      "start": 748.42,
+      "end": 749.42,
+      "speaker": "SPEAKER_01",
+      "text": "So..."
+    },
+    {
+      "start": 749.42,
+      "end": 750.42,
+      "speaker": "SPEAKER_01",
+      "text": "I think..."
+    },
+    {
+      "start": 750.42,
+      "end": 752.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, practically."
+    },
+    {
+      "start": 752.42,
+      "end": 756.42,
+      "speaker": "SPEAKER_01",
+      "text": "I mean, calculators, you don't really throw around a lot."
+    },
+    {
+      "start": 756.42,
+      "end": 758.42,
+      "speaker": "SPEAKER_01",
+      "text": "Whereas, remote's doing..."
+    },
+    {
+      "start": 758.42,
+      "end": 759.42,
+      "speaker": "SPEAKER_01",
+      "text": "They can't..."
+    },
+    {
+      "start": 759.42,
+      "end": 760.42,
+      "speaker": "SPEAKER_01",
+      "text": "They're a bit of a..."
+    },
+    {
+      "start": 760.42,
+      "end": 762.42,
+      "speaker": "SPEAKER_01",
+      "text": "Don't calculate, they just have a battery in the world."
+    },
+    {
+      "start": 762.42,
+      "end": 763.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, they do."
+    },
+    {
+      "start": 763.42,
+      "end": 767.42,
+      "speaker": "SPEAKER_01",
+      "text": "They've got dual things, but the battery is smaller, I think."
+    },
+    {
+      "start": 767.42,
+      "end": 769.42,
+      "speaker": "SPEAKER_01",
+      "text": "The connection is like..."
+    },
+    {
+      "start": 769.42,
+      "end": 771.42,
+      "speaker": "SPEAKER_01",
+      "text": "Which one would last the longest?"
+    },
+    {
+      "start": 771.42,
+      "end": 775.42,
+      "speaker": "SPEAKER_01",
+      "text": "Because we don't want customers to be charging like a mobile phone every day."
+    },
+    {
+      "start": 775.42,
+      "end": 777.42,
+      "speaker": "SPEAKER_01",
+      "text": "A remote control like..."
+    },
+    {
+      "start": 777.42,
+      "end": 778.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, so..."
+    },
+    {
+      "start": 778.42,
+      "end": 779.42,
+      "speaker": "SPEAKER_01",
+      "text": "Look at the life, also."
+    },
+    {
+      "start": 779.42,
+      "end": 780.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, the..."
+    },
+    {
+      "start": 780.42,
+      "end": 783.42,
+      "speaker": "SPEAKER_01",
+      "text": "If you had something, dual..."
+    },
+    {
+      "start": 783.42,
+      "end": 787.42,
+      "speaker": "SPEAKER_01",
+      "text": "Using the standard batteries and the cellular charging..."
+    },
+    {
+      "start": 788.42,
+      "end": 790.42,
+      "speaker": "SPEAKER_01",
+      "text": "I don't think you..."
+    },
+    {
+      "start": 790.42,
+      "end": 792.42,
+      "speaker": "SPEAKER_01",
+      "text": "I think the..."
+    },
+    {
+      "start": 792.42,
+      "end": 796.42,
+      "speaker": "SPEAKER_01",
+      "text": "Well, you know how long the standard double-aids would last in or..."
+    },
+    {
+      "start": 796.42,
+      "end": 799.42,
+      "speaker": "SPEAKER_01",
+      "text": "It would just attract from the attractiveness of the whole feature."
+    },
+    {
+      "start": 799.42,
+      "end": 801.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, I think I would."
+    },
+    {
+      "start": 801.42,
+      "end": 803.42,
+      "speaker": "SPEAKER_01",
+      "text": "Okay, can we add in..."
+    },
+    {
+      "start": 803.42,
+      "end": 806.42,
+      "speaker": "SPEAKER_01",
+      "text": "In the attachment to clothing feature?"
+    },
+    {
+      "start": 806.42,
+      "end": 807.42,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 807.42,
+      "end": 809.42,
+      "speaker": "SPEAKER_01",
+      "text": "Can we think about that?"
+    },
+    {
+      "start": 809.42,
+      "end": 811.42,
+      "speaker": "SPEAKER_01",
+      "text": "Because if we're doing the kinetic thing..."
+    },
+    {
+      "start": 811.42,
+      "end": 812.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah."
+    },
+    {
+      "start": 812.42,
+      "end": 815.42,
+      "speaker": "SPEAKER_01",
+      "text": "Shouldn't we do some market research on that first before we add it in?"
+    },
+    {
+      "start": 815.42,
+      "end": 816.42,
+      "speaker": "SPEAKER_01",
+      "text": "Because I..."
+    },
+    {
+      "start": 816.42,
+      "end": 817.42,
+      "speaker": "SPEAKER_01",
+      "text": "I've never..."
+    },
+    {
+      "start": 817.42,
+      "end": 818.42,
+      "speaker": "SPEAKER_01",
+      "text": "I didn't think about it."
+    },
+    {
+      "start": 818.42,
+      "end": 819.42,
+      "speaker": "SPEAKER_01",
+      "text": "Right, okay."
+    },
+    {
+      "start": 821.42,
+      "end": 822.42,
+      "speaker": "SPEAKER_01",
+      "text": "Because..."
+    },
+    {
+      "start": 822.42,
+      "end": 824.42,
+      "speaker": "SPEAKER_01",
+      "text": "Where am I?"
+    },
+    {
+      "start": 824.42,
+      "end": 826.42,
+      "speaker": "SPEAKER_01",
+      "text": "If it is the kinetic thing..."
+    },
+    {
+      "start": 826.42,
+      "end": 828.42,
+      "speaker": "SPEAKER_01",
+      "text": "And..."
+    },
+    {
+      "start": 828.42,
+      "end": 832.42,
+      "speaker": "SPEAKER_02",
+      "text": "It is small and it is portable and it is a different shape."
+    },
+    {
+      "start": 832.42,
+      "end": 835.42,
+      "speaker": "SPEAKER_02",
+      "text": "Now, the kinetic is something people don't do."
+    },
+    {
+      "start": 835.42,
+      "end": 836.42,
+      "speaker": "SPEAKER_02",
+      "text": "Kind of..."
+    },
+    {
+      "start": 836.42,
+      "end": 838.42,
+      "speaker": "SPEAKER_02",
+      "text": "We're doing something original and different."
+    },
+    {
+      "start": 838.42,
+      "end": 843.42,
+      "speaker": "SPEAKER_02",
+      "text": "But if you wore it, if it's something you could just click on your pocket..."
+    },
+    {
+      "start": 843.42,
+      "end": 845.42,
+      "speaker": "SPEAKER_01",
+      "text": "Then you would have that less."
+    },
+    {
+      "start": 845.42,
+      "end": 848.42,
+      "speaker": "SPEAKER_01",
+      "text": "You wouldn't lose it so much."
+    },
+    {
+      "start": 848.42,
+      "end": 853.42,
+      "speaker": "SPEAKER_01",
+      "text": "But then maybe that's looking at someone who's just sitting on their own rather than..."
+    },
+    {
+      "start": 853.42,
+      "end": 856.42,
+      "speaker": "SPEAKER_01",
+      "text": "The eternal battle for control of it."
+    },
+    {
+      "start": 856.42,
+      "end": 861.42,
+      "speaker": "SPEAKER_01",
+      "text": "It's not something that's come up in any of our focus groups and market research."
+    },
+    {
+      "start": 861.42,
+      "end": 863.42,
+      "speaker": "SPEAKER_01",
+      "text": "It's not a thing that people are looking for."
+    },
+    {
+      "start": 863.42,
+      "end": 864.42,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 864.42,
+      "end": 866.42,
+      "speaker": "SPEAKER_00",
+      "text": "Let me throw it open to the field."
+    },
+    {
+      "start": 866.42,
+      "end": 868.42,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 868.42,
+      "end": 871.42,
+      "speaker": "SPEAKER_03",
+      "text": "There's something to put on the side to think about then."
+    },
+    {
+      "start": 871.42,
+      "end": 872.42,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, right."
+    },
+    {
+      "start": 872.42,
+      "end": 874.42,
+      "speaker": "SPEAKER_03",
+      "text": "Okay, well, I'll move on."
+    },
+    {
+      "start": 874.42,
+      "end": 878.42,
+      "speaker": "SPEAKER_03",
+      "text": "My second part of my findings..."
+    },
+    {
+      "start": 878.42,
+      "end": 886.42,
+      "speaker": "SPEAKER_00",
+      "text": "The most current remates use this silicon PCB board, which..."
+    },
+    {
+      "start": 886.42,
+      "end": 892.42,
+      "speaker": "SPEAKER_00",
+      "text": "Printed Circuit board, which basically has these contacts that are really close together."
+    },
+    {
+      "start": 892.42,
+      "end": 897.42,
+      "speaker": "SPEAKER_02",
+      "text": "And then when you press down on the rubber button, it'll connect the circuit."
+    },
+    {
+      "start": 897.42,
+      "end": 905.42,
+      "speaker": "SPEAKER_03",
+      "text": "Each switch is connected to different legs on the chip and so sends a different message."
+    },
+    {
+      "start": 905.42,
+      "end": 917.42,
+      "speaker": "SPEAKER_01",
+      "text": "And that then gets translated by the chip into a code and then it's fired out of this LED and a sequence of on and off bursts."
+    },
+    {
+      "start": 917.42,
+      "end": 920.42,
+      "speaker": "SPEAKER_01",
+      "text": "What kind of things do we have to consider there?"
+    },
+    {
+      "start": 920.42,
+      "end": 921.42,
+      "speaker": "SPEAKER_01",
+      "text": "Can we..."
+    },
+    {
+      "start": 921.42,
+      "end": 922.42,
+      "speaker": "SPEAKER_01",
+      "text": "What kind of slides..."
+    },
+    {
+      "start": 922.42,
+      "end": 925.42,
+      "speaker": "SPEAKER_01",
+      "text": "Does it come in varying sizes or is it just one size?"
+    },
+    {
+      "start": 925.42,
+      "end": 927.42,
+      "speaker": "SPEAKER_01",
+      "text": "And we would have to fit the..."
+    },
+    {
+      "start": 927.42,
+      "end": 931.42,
+      "speaker": "SPEAKER_01",
+      "text": "The thing about it is..."
+    },
+    {
+      "start": 931.42,
+      "end": 937.42,
+      "speaker": "SPEAKER_01",
+      "text": "They can be as big or as small as you want them to be because you can print a circuit board like that."
+    },
+    {
+      "start": 937.42,
+      "end": 943.42,
+      "speaker": "SPEAKER_01",
+      "text": "It's simply space-like that so you can fit the size of the nine buttons in."
+    },
+    {
+      "start": 943.42,
+      "end": 954.42,
+      "speaker": "SPEAKER_01",
+      "text": "If you see how thin the tracks are, you could put them virtually right next to each other and have a much smaller switch on each one if you wanted to."
+    },
+    {
+      "start": 954.42,
+      "end": 959.42,
+      "speaker": "SPEAKER_02",
+      "text": "But there is an option to do it like that."
+    },
+    {
+      "start": 959.42,
+      "end": 966.42,
+      "speaker": "SPEAKER_01",
+      "text": "Or you could have some sort of array of switches which I'll speak about in the next bit."
+    },
+    {
+      "start": 966.42,
+      "end": 968.42,
+      "speaker": "SPEAKER_01",
+      "text": "So that..."
+    },
+    {
+      "start": 968.42,
+      "end": 971.42,
+      "speaker": "SPEAKER_01",
+      "text": "And then to..."
+    },
+    {
+      "start": 971.42,
+      "end": 976.42,
+      "speaker": "SPEAKER_01",
+      "text": "So to conserve battery life, we're supposed to be in a stand by mode, not being used."
+    },
+    {
+      "start": 976.42,
+      "end": 984.42,
+      "speaker": "SPEAKER_03",
+      "text": "Now what I was thinking about that was because sometimes when you have these things, they've got little lights on behind the buttons."
+    },
+    {
+      "start": 984.42,
+      "end": 986.42,
+      "speaker": "SPEAKER_00",
+      "text": "So you can see what all the buttons are."
+    },
+    {
+      "start": 986.42,
+      "end": 992.42,
+      "speaker": "SPEAKER_01",
+      "text": "Like on a mobile phone, they do it more often than on a TV remote."
+    },
+    {
+      "start": 992.42,
+      "end": 1005.42,
+      "speaker": "SPEAKER_01",
+      "text": "But you could have lights behind the buttons and after like five or ten seconds and not being used, I'd have that turned off if we decided to go for buttons that could light up."
+    },
+    {
+      "start": 1005.42,
+      "end": 1014.42,
+      "speaker": "SPEAKER_00",
+      "text": "And the case material, I've been sent what the factory can actually give us."
+    },
+    {
+      "start": 1014.42,
+      "end": 1023.42,
+      "speaker": "SPEAKER_00",
+      "text": "There's the plastic which I think we were going to go for anyway as the main case housing."
+    },
+    {
+      "start": 1024.42,
+      "end": 1028.42,
+      "speaker": "SPEAKER_03",
+      "text": "The main problems with the..."
+    },
+    {
+      "start": 1028.42,
+      "end": 1032.42,
+      "speaker": "SPEAKER_03",
+      "text": "Well, you could go for wood, but I think it would be a bit impractical."
+    },
+    {
+      "start": 1032.42,
+      "end": 1040.42,
+      "speaker": "SPEAKER_01",
+      "text": "Titanium, very expensive, just the process which to make it is expensive."
+    },
+    {
+      "start": 1040.42,
+      "end": 1047.42,
+      "speaker": "SPEAKER_02",
+      "text": "And rubber, where you're saying that people like this spongy feel this year."
+    },
+    {
+      "start": 1048.42,
+      "end": 1061.42,
+      "speaker": "SPEAKER_03",
+      "text": "Perhaps something made of rubber, but I was thinking more of the buttons because the buttons which they've said that they've put across"
+    },
+    {
+      "start": 1061.42,
+      "end": 1069.42,
+      "speaker": "SPEAKER_01",
+      "text": "are what is used in some stressful manufacture and it's meant to be anti-RSI."
+    },
+    {
+      "start": 1070.42,
+      "end": 1076.42,
+      "speaker": "SPEAKER_02",
+      "text": "I'm not sure how that would work because surely your fingers would still be moving over the short distances."
+    },
+    {
+      "start": 1076.42,
+      "end": 1079.42,
+      "speaker": "SPEAKER_02",
+      "text": "But that's what they said."
+    },
+    {
+      "start": 1079.42,
+      "end": 1087.42,
+      "speaker": "SPEAKER_01",
+      "text": "The problem with the casing is that there's quite..."
+    },
+    {
+      "start": 1087.42,
+      "end": 1094.42,
+      "speaker": "SPEAKER_01",
+      "text": "There's quite a few design restrictions that they've got on the shape of the case."
+    },
+    {
+      "start": 1095.42,
+      "end": 1099.42,
+      "speaker": "SPEAKER_03",
+      "text": "If you go for titanium, they can only do a standard box shape."
+    },
+    {
+      "start": 1099.42,
+      "end": 1103.42,
+      "speaker": "SPEAKER_03",
+      "text": "Whereas if you come to plastic, they can be a little more..."
+    },
+    {
+      "start": 1103.42,
+      "end": 1111.42,
+      "speaker": "SPEAKER_03",
+      "text": "They can do curved shapes, but whether or not, because we'd have it in two separate units."
+    },
+    {
+      "start": 1111.42,
+      "end": 1113.42,
+      "speaker": "SPEAKER_03",
+      "text": "For the flip, fine."
+    },
+    {
+      "start": 1113.42,
+      "end": 1117.42,
+      "speaker": "SPEAKER_03",
+      "text": "The second question is mobile, you can change the cover."
+    },
+    {
+      "start": 1117.42,
+      "end": 1119.42,
+      "speaker": "SPEAKER_03",
+      "text": "Call it a skin or whatever."
+    },
+    {
+      "start": 1119.42,
+      "end": 1122.42,
+      "speaker": "SPEAKER_00",
+      "text": "In this case, you'll be looking at a custom-made change of color from green,"
+    },
+    {
+      "start": 1122.42,
+      "end": 1123.42,
+      "speaker": "SPEAKER_00",
+      "text": "or something like that."
+    },
+    {
+      "start": 1123.42,
+      "end": 1126.42,
+      "speaker": "SPEAKER_03",
+      "text": "Is that feature available in titanium?"
+    },
+    {
+      "start": 1126.42,
+      "end": 1128.42,
+      "speaker": "SPEAKER_00",
+      "text": "Or is it only specific to plastic?"
+    },
+    {
+      "start": 1128.42,
+      "end": 1133.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, in titanium, I don't think it would be available at all really."
+    },
+    {
+      "start": 1133.42,
+      "end": 1137.42,
+      "speaker": "SPEAKER_00",
+      "text": "Well, you could make it available in the titanium."
+    },
+    {
+      "start": 1137.42,
+      "end": 1146.42,
+      "speaker": "SPEAKER_01",
+      "text": "It would be so expensive to buy a new case for it because of the expensive, how much titanium is light and strong,"
+    },
+    {
+      "start": 1146.42,
+      "end": 1151.42,
+      "speaker": "SPEAKER_01",
+      "text": "but I think it should be left for aircraft design rather than for..."
+    },
+    {
+      "start": 1152.42,
+      "end": 1154.42,
+      "speaker": "SPEAKER_01",
+      "text": "It does work quite easily too."
+    },
+    {
+      "start": 1154.42,
+      "end": 1157.42,
+      "speaker": "SPEAKER_00",
+      "text": "If you let it fall, I've got a mobile phone myself, which is titanium,"
+    },
+    {
+      "start": 1157.42,
+      "end": 1160.42,
+      "speaker": "SPEAKER_00",
+      "text": "and it does mark very easily, which is what you're going to do."
+    },
+    {
+      "start": 1160.42,
+      "end": 1163.42,
+      "speaker": "SPEAKER_02",
+      "text": "I was just wondering if we make the basic mold out of plastic,"
+    },
+    {
+      "start": 1163.42,
+      "end": 1166.42,
+      "speaker": "SPEAKER_02",
+      "text": "but have a rubber cover that gives the spongey feel,"
+    },
+    {
+      "start": 1166.42,
+      "end": 1169.42,
+      "speaker": "SPEAKER_02",
+      "text": "that also allows us to have different parts of it."
+    },
+    {
+      "start": 1169.42,
+      "end": 1171.42,
+      "speaker": "SPEAKER_02",
+      "text": "And you can peel them off, yeah."
+    },
+    {
+      "start": 1171.42,
+      "end": 1174.42,
+      "speaker": "SPEAKER_02",
+      "text": "Instead of the fascia that comes off being plastic,"
+    },
+    {
+      "start": 1174.42,
+      "end": 1177.42,
+      "speaker": "SPEAKER_02",
+      "text": "the fascia that comes with the rubber sleeve that we've removed."
+    },
+    {
+      "start": 1178.42,
+      "end": 1180.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, that could be good."
+    },
+    {
+      "start": 1183.42,
+      "end": 1186.42,
+      "speaker": "SPEAKER_02",
+      "text": "Very cheap way of changing the look of it,"
+    },
+    {
+      "start": 1186.42,
+      "end": 1188.42,
+      "speaker": "SPEAKER_02",
+      "text": "and people can just buy a new one."
+    },
+    {
+      "start": 1188.42,
+      "end": 1192.42,
+      "speaker": "SPEAKER_02",
+      "text": "Well, that's been really popular with mobile phones, I don't think so."
+    },
+    {
+      "start": 1192.42,
+      "end": 1193.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1193.42,
+      "end": 1198.42,
+      "speaker": "SPEAKER_02",
+      "text": "Also, just going back to the interface size with the buttons,"
+    },
+    {
+      "start": 1198.42,
+      "end": 1204.42,
+      "speaker": "SPEAKER_02",
+      "text": "we were planning to do some sort of touch screen."
+    },
+    {
+      "start": 1204.42,
+      "end": 1207.42,
+      "speaker": "SPEAKER_02",
+      "text": "Now, what I was saying before about, instead of having,"
+    },
+    {
+      "start": 1207.42,
+      "end": 1212.42,
+      "speaker": "SPEAKER_02",
+      "text": "you could have just a bare PCB circuit board,"
+    },
+    {
+      "start": 1212.42,
+      "end": 1215.42,
+      "speaker": "SPEAKER_02",
+      "text": "and I'm sure you could probably get it in different colours,"
+    },
+    {
+      "start": 1215.42,
+      "end": 1218.42,
+      "speaker": "SPEAKER_02",
+      "text": "and say just by touching it with your finger,"
+    },
+    {
+      "start": 1218.42,
+      "end": 1222.42,
+      "speaker": "SPEAKER_02",
+      "text": "it would make the connection over if you had them close enough."
+    },
+    {
+      "start": 1222.42,
+      "end": 1224.42,
+      "speaker": "SPEAKER_01",
+      "text": "That would be one option."
+    },
+    {
+      "start": 1224.42,
+      "end": 1228.42,
+      "speaker": "SPEAKER_02",
+      "text": "The second option, they offer rubber buttons,"
+    },
+    {
+      "start": 1228.42,
+      "end": 1232.42,
+      "speaker": "SPEAKER_02",
+      "text": "but I thought that an LCD type of screen,"
+    },
+    {
+      "start": 1232.42,
+      "end": 1235.42,
+      "speaker": "SPEAKER_02",
+      "text": "because one, they're incredibly thin,"
+    },
+    {
+      "start": 1235.42,
+      "end": 1238.42,
+      "speaker": "SPEAKER_02",
+      "text": "and don't take on much space,"
+    },
+    {
+      "start": 1238.42,
+      "end": 1243.42,
+      "speaker": "SPEAKER_02",
+      "text": "too, you can have them in a sort of,"
+    },
+    {
+      "start": 1243.42,
+      "end": 1246.42,
+      "speaker": "SPEAKER_02",
+      "text": "a rain, you could arrange the buttons on the screen,"
+    },
+    {
+      "start": 1246.42,
+      "end": 1250.42,
+      "speaker": "SPEAKER_02",
+      "text": "sort of set thing, you could have them like a touch."
+    },
+    {
+      "start": 1250.42,
+      "end": 1253.42,
+      "speaker": "SPEAKER_02",
+      "text": "So I didn't get the last part."
+    },
+    {
+      "start": 1253.42,
+      "end": 1255.42,
+      "speaker": "SPEAKER_02",
+      "text": "What?"
+    },
+    {
+      "start": 1255.42,
+      "end": 1259.42,
+      "speaker": "SPEAKER_02",
+      "text": "Just what you said, I didn't get the meaning of it completely."
+    },
+    {
+      "start": 1259.42,
+      "end": 1263.42,
+      "speaker": "SPEAKER_00",
+      "text": "So on the LCD screen, you could fit it,"
+    },
+    {
+      "start": 1263.42,
+      "end": 1266.42,
+      "speaker": "SPEAKER_00",
+      "text": "the problem with it basically is that it's flat,"
+    },
+    {
+      "start": 1266.42,
+      "end": 1270.42,
+      "speaker": "SPEAKER_00",
+      "text": "and so you can't do lots of curved things with it."
+    },
+    {
+      "start": 1270.42,
+      "end": 1274.42,
+      "speaker": "SPEAKER_00",
+      "text": "But you wouldn't have, with the LCD,"
+    },
+    {
+      "start": 1274.42,
+      "end": 1276.42,
+      "speaker": "SPEAKER_03",
+      "text": "you'd have the wires coming off."
+    },
+    {
+      "start": 1276.42,
+      "end": 1280.42,
+      "speaker": "SPEAKER_03",
+      "text": "You wouldn't have that with the LCD."
+    },
+    {
+      "start": 1280.42,
+      "end": 1283.42,
+      "speaker": "SPEAKER_00",
+      "text": "You'd only have that with the printed circuit board."
+    },
+    {
+      "start": 1283.42,
+      "end": 1285.42,
+      "speaker": "SPEAKER_00",
+      "text": "Also, it's a..."
+    },
+    {
+      "start": 1285.42,
+      "end": 1286.42,
+      "speaker": "SPEAKER_00",
+      "text": "Sorry to interrupt."
+    },
+    {
+      "start": 1286.42,
+      "end": 1288.42,
+      "speaker": "SPEAKER_00",
+      "text": "I don't see why the curved thing is a problem."
+    },
+    {
+      "start": 1288.42,
+      "end": 1291.42,
+      "speaker": "SPEAKER_02",
+      "text": "If we, for example, had a shell,"
+    },
+    {
+      "start": 1291.42,
+      "end": 1294.42,
+      "speaker": "SPEAKER_00",
+      "text": "it could have a flat screen inside."
+    },
+    {
+      "start": 1294.42,
+      "end": 1298.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, but I'm just wondering whether we want an LCD screen inside."
+    },
+    {
+      "start": 1298.42,
+      "end": 1300.42,
+      "speaker": "SPEAKER_02",
+      "text": "It wouldn't be like full color."
+    },
+    {
+      "start": 1300.42,
+      "end": 1302.42,
+      "speaker": "SPEAKER_02",
+      "text": "It would just be black and white."
+    },
+    {
+      "start": 1302.42,
+      "end": 1305.42,
+      "speaker": "SPEAKER_02",
+      "text": "But they'd be touch buttons,"
+    },
+    {
+      "start": 1305.42,
+      "end": 1307.42,
+      "speaker": "SPEAKER_02",
+      "text": "so you wouldn't be pressing down on them."
+    },
+    {
+      "start": 1307.42,
+      "end": 1309.42,
+      "speaker": "SPEAKER_02",
+      "text": "Or we could have rubber buttons,"
+    },
+    {
+      "start": 1309.42,
+      "end": 1312.42,
+      "speaker": "SPEAKER_02",
+      "text": "which are made of this material, which is anti-ISON."
+    },
+    {
+      "start": 1312.42,
+      "end": 1314.42,
+      "speaker": "SPEAKER_02",
+      "text": "I think it would be good to have a contrast between"
+    },
+    {
+      "start": 1314.42,
+      "end": 1316.42,
+      "speaker": "SPEAKER_02",
+      "text": "if the whole thing..."
+    },
+    {
+      "start": 1316.42,
+      "end": 1317.42,
+      "speaker": "SPEAKER_02",
+      "text": "It's rubber."
+    },
+    {
+      "start": 1317.42,
+      "end": 1319.42,
+      "speaker": "SPEAKER_02",
+      "text": "...rubber saying it would be good to open it up"
+    },
+    {
+      "start": 1319.42,
+      "end": 1322.42,
+      "speaker": "SPEAKER_02",
+      "text": "and see something quite fancy with the thing inside."
+    },
+    {
+      "start": 1322.42,
+      "end": 1324.42,
+      "speaker": "SPEAKER_02",
+      "text": "Now, how would you distinguish?"
+    },
+    {
+      "start": 1324.42,
+      "end": 1327.42,
+      "speaker": "SPEAKER_02",
+      "text": "If you had it bare, how'd you distinguish where you had to press?"
+    },
+    {
+      "start": 1327.42,
+      "end": 1330.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, I hadn't really thought so."
+    },
+    {
+      "start": 1330.42,
+      "end": 1331.42,
+      "speaker": "SPEAKER_02",
+      "text": "This is another idea."
+    },
+    {
+      "start": 1331.42,
+      "end": 1332.42,
+      "speaker": "SPEAKER_02",
+      "text": "I don't know if it helps with that,"
+    },
+    {
+      "start": 1332.42,
+      "end": 1334.42,
+      "speaker": "SPEAKER_02",
+      "text": "but just to do with the RSI."
+    },
+    {
+      "start": 1334.42,
+      "end": 1335.42,
+      "speaker": "SPEAKER_02",
+      "text": "Is it possible?"
+    },
+    {
+      "start": 1335.42,
+      "end": 1337.42,
+      "speaker": "SPEAKER_02",
+      "text": "Just as an option, when we open it up,"
+    },
+    {
+      "start": 1337.42,
+      "end": 1339.42,
+      "speaker": "SPEAKER_02",
+      "text": "people can use their fingers to press the button."
+    },
+    {
+      "start": 1339.42,
+      "end": 1341.42,
+      "speaker": "SPEAKER_02",
+      "text": "Or we have inside like a small pointer thing."
+    },
+    {
+      "start": 1341.42,
+      "end": 1343.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, you could have some sort of stylistic thing"
+    },
+    {
+      "start": 1343.42,
+      "end": 1348.42,
+      "speaker": "SPEAKER_00",
+      "text": "to pull out, but I think they could get there easily lost."
+    },
+    {
+      "start": 1348.42,
+      "end": 1351.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, it's a lot easier to replace as well."
+    },
+    {
+      "start": 1351.42,
+      "end": 1353.42,
+      "speaker": "SPEAKER_02",
+      "text": "Somebody who serves very often,"
+    },
+    {
+      "start": 1353.42,
+      "end": 1355.42,
+      "speaker": "SPEAKER_02",
+      "text": "a person who switches channels very often"
+    },
+    {
+      "start": 1355.42,
+      "end": 1357.42,
+      "speaker": "SPEAKER_02",
+      "text": "or does user particular function very often,"
+    },
+    {
+      "start": 1357.42,
+      "end": 1359.42,
+      "speaker": "SPEAKER_02",
+      "text": "will find it very irritating to use earlier."
+    },
+    {
+      "start": 1359.42,
+      "end": 1360.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1360.42,
+      "end": 1362.42,
+      "speaker": "SPEAKER_00",
+      "text": "And he might spoil the touchpad very fast"
+    },
+    {
+      "start": 1362.42,
+      "end": 1364.42,
+      "speaker": "SPEAKER_02",
+      "text": "compared to a button like..."
+    },
+    {
+      "start": 1364.42,
+      "end": 1365.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1365.42,
+      "end": 1367.42,
+      "speaker": "SPEAKER_02",
+      "text": "...if he keeps punching with a point or whatever."
+    },
+    {
+      "start": 1367.42,
+      "end": 1368.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, okay."
+    },
+    {
+      "start": 1368.42,
+      "end": 1369.42,
+      "speaker": "SPEAKER_02",
+      "text": "Just to stop..."
+    },
+    {
+      "start": 1369.42,
+      "end": 1370.42,
+      "speaker": "SPEAKER_01",
+      "text": "They wouldn't actually need one in the queue."
+    },
+    {
+      "start": 1370.42,
+      "end": 1371.42,
+      "speaker": "SPEAKER_01",
+      "text": "Anything they've got,"
+    },
+    {
+      "start": 1371.42,
+      "end": 1372.42,
+      "speaker": "SPEAKER_00",
+      "text": "or they couldn't have pan-sil-a-pan."
+    },
+    {
+      "start": 1372.42,
+      "end": 1374.42,
+      "speaker": "SPEAKER_02",
+      "text": "So they wouldn't really need a..."
+    },
+    {
+      "start": 1374.42,
+      "end": 1376.42,
+      "speaker": "SPEAKER_02",
+      "text": "Okay, we'll talk about that."
+    },
+    {
+      "start": 1376.42,
+      "end": 1377.42,
+      "speaker": "SPEAKER_02",
+      "text": "So if you finish here,"
+    },
+    {
+      "start": 1377.42,
+      "end": 1378.42,
+      "speaker": "SPEAKER_02",
+      "text": "and come back to that."
+    },
+    {
+      "start": 1378.42,
+      "end": 1382.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, that's the end of the solution before your distance."
+    },
+    {
+      "start": 1382.42,
+      "end": 1384.42,
+      "speaker": "SPEAKER_00",
+      "text": "Regarding the circuit since we have having a flip top."
+    },
+    {
+      "start": 1384.42,
+      "end": 1385.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1385.42,
+      "end": 1387.42,
+      "speaker": "SPEAKER_00",
+      "text": "You can customize the two circuits for different type of buttons."
+    },
+    {
+      "start": 1387.42,
+      "end": 1389.42,
+      "speaker": "SPEAKER_02",
+      "text": "Like, we are keeping the standard buttons on the top."
+    },
+    {
+      "start": 1389.42,
+      "end": 1390.42,
+      "speaker": "SPEAKER_02",
+      "text": "Oh, yeah."
+    },
+    {
+      "start": 1390.42,
+      "end": 1391.42,
+      "speaker": "SPEAKER_02",
+      "text": "It's a complex button in the distance,"
+    },
+    {
+      "start": 1391.42,
+      "end": 1393.42,
+      "speaker": "SPEAKER_02",
+      "text": "so we can divide the circuit like that."
+    },
+    {
+      "start": 1393.42,
+      "end": 1394.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, yeah."
+    },
+    {
+      "start": 1394.42,
+      "end": 1395.42,
+      "speaker": "SPEAKER_00",
+      "text": "That would be fairly simple."
+    },
+    {
+      "start": 1395.42,
+      "end": 1398.42,
+      "speaker": "SPEAKER_00",
+      "text": "I mean, you'd actually have two separate..."
+    },
+    {
+      "start": 1398.42,
+      "end": 1400.42,
+      "speaker": "SPEAKER_00",
+      "text": "You'd have two separate circuit boards,"
+    },
+    {
+      "start": 1400.42,
+      "end": 1406.42,
+      "speaker": "SPEAKER_00",
+      "text": "so they'd be joined by wires or like some cabling between them."
+    },
+    {
+      "start": 1406.42,
+      "end": 1411.42,
+      "speaker": "SPEAKER_00",
+      "text": "Because in the actual flip that you'd have some linking."
+    },
+    {
+      "start": 1411.42,
+      "end": 1414.42,
+      "speaker": "SPEAKER_00",
+      "text": "I'll just raise another point."
+    },
+    {
+      "start": 1414.42,
+      "end": 1415.42,
+      "speaker": "SPEAKER_00",
+      "text": "Well, it occurs to me."
+    },
+    {
+      "start": 1415.42,
+      "end": 1417.42,
+      "speaker": "SPEAKER_00",
+      "text": "It kind of applies to both our designers here."
+    },
+    {
+      "start": 1417.42,
+      "end": 1418.42,
+      "speaker": "SPEAKER_00",
+      "text": "It's not sure how it would fit in."
+    },
+    {
+      "start": 1418.42,
+      "end": 1420.42,
+      "speaker": "SPEAKER_00",
+      "text": "If we flip open,"
+    },
+    {
+      "start": 1420.42,
+      "end": 1422.42,
+      "speaker": "SPEAKER_00",
+      "text": "now you know how you've got some midders in nightclubs"
+    },
+    {
+      "start": 1422.42,
+      "end": 1424.42,
+      "speaker": "SPEAKER_00",
+      "text": "that are midders when you turn to them,"
+    },
+    {
+      "start": 1424.42,
+      "end": 1425.42,
+      "speaker": "SPEAKER_00",
+      "text": "and you turn away,"
+    },
+    {
+      "start": 1425.42,
+      "end": 1427.42,
+      "speaker": "SPEAKER_00",
+      "text": "and it gives like an advertising display."
+    },
+    {
+      "start": 1427.42,
+      "end": 1428.42,
+      "speaker": "SPEAKER_00",
+      "text": "You've seen those, you know?"
+    },
+    {
+      "start": 1428.42,
+      "end": 1431.42,
+      "speaker": "SPEAKER_01",
+      "text": "And they kind of respond to the turn of your body."
+    },
+    {
+      "start": 1431.42,
+      "end": 1434.42,
+      "speaker": "SPEAKER_01",
+      "text": "Is it possible that when we open our flip top shell,"
+    },
+    {
+      "start": 1434.42,
+      "end": 1436.42,
+      "speaker": "SPEAKER_01",
+      "text": "it's a little compact mirror,"
+    },
+    {
+      "start": 1436.42,
+      "end": 1437.42,
+      "speaker": "SPEAKER_01",
+      "text": "and when you press a button,"
+    },
+    {
+      "start": 1437.42,
+      "end": 1439.42,
+      "speaker": "SPEAKER_01",
+      "text": "it then goes onto the phone display,"
+    },
+    {
+      "start": 1439.42,
+      "end": 1441.42,
+      "speaker": "SPEAKER_01",
+      "text": "or they're remote control display thing."
+    },
+    {
+      "start": 1441.42,
+      "end": 1445.42,
+      "speaker": "SPEAKER_01",
+      "text": "We're marketing to guys as much as we are to women."
+    },
+    {
+      "start": 1445.42,
+      "end": 1447.42,
+      "speaker": "SPEAKER_01",
+      "text": "I don't look at themself."
+    },
+    {
+      "start": 1447.42,
+      "end": 1448.42,
+      "speaker": "SPEAKER_00",
+      "text": "Just a thought."
+    },
+    {
+      "start": 1448.42,
+      "end": 1449.42,
+      "speaker": "SPEAKER_00",
+      "text": "Well, it's a remote control."
+    },
+    {
+      "start": 1449.42,
+      "end": 1451.42,
+      "speaker": "SPEAKER_00",
+      "text": "You were sitting watching TV."
+    },
+    {
+      "start": 1451.42,
+      "end": 1452.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1452.42,
+      "end": 1454.42,
+      "speaker": "SPEAKER_00",
+      "text": "Are you going to want to sort of open it in the evening?"
+    },
+    {
+      "start": 1454.42,
+      "end": 1455.42,
+      "speaker": "SPEAKER_00",
+      "text": "I know what you mean."
+    },
+    {
+      "start": 1455.42,
+      "end": 1457.42,
+      "speaker": "SPEAKER_00",
+      "text": "It's because I'm not sharing mobile phones with my hair."
+    },
+    {
+      "start": 1457.42,
+      "end": 1459.42,
+      "speaker": "SPEAKER_00",
+      "text": "So they're using the ideas from mobile phones."
+    },
+    {
+      "start": 1459.42,
+      "end": 1461.42,
+      "speaker": "SPEAKER_00",
+      "text": "I've got a fact on to that, I think."
+    },
+    {
+      "start": 1461.42,
+      "end": 1462.42,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1462.42,
+      "end": 1464.42,
+      "speaker": "SPEAKER_00",
+      "text": "What is trying to think about other features we can build in"
+    },
+    {
+      "start": 1464.42,
+      "end": 1465.42,
+      "speaker": "SPEAKER_01",
+      "text": "that wouldn't cost too much,"
+    },
+    {
+      "start": 1465.42,
+      "end": 1467.42,
+      "speaker": "SPEAKER_01",
+      "text": "but one would be like that one on the side."
+    },
+    {
+      "start": 1467.42,
+      "end": 1468.42,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah."
+    },
+    {
+      "start": 1468.42,
+      "end": 1469.42,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 1469.42,
+      "end": 1470.42,
+      "speaker": "SPEAKER_01",
+      "text": "I mean, you can't."
+    },
+    {
+      "start": 1470.42,
+      "end": 1471.42,
+      "speaker": "SPEAKER_01",
+      "text": "You could do it."
+    },
+    {
+      "start": 1471.42,
+      "end": 1472.42,
+      "speaker": "SPEAKER_02",
+      "text": "You could have a..."
+    },
+    {
+      "start": 1472.42,
+      "end": 1476.42,
+      "speaker": "SPEAKER_02",
+      "text": "Because if you just put the full charge through an LCD display"
+    },
+    {
+      "start": 1476.42,
+      "end": 1478.42,
+      "speaker": "SPEAKER_02",
+      "text": "or completely blank it out,"
+    },
+    {
+      "start": 1478.42,
+      "end": 1481.42,
+      "speaker": "SPEAKER_03",
+      "text": "but I don't know if you could get any mirror effect on it."
+    },
+    {
+      "start": 1481.42,
+      "end": 1482.42,
+      "speaker": "SPEAKER_03",
+      "text": "I think I'll be forget about the mirror."
+    },
+    {
+      "start": 1482.42,
+      "end": 1484.42,
+      "speaker": "SPEAKER_00",
+      "text": "That was just a very quick passing thought."
+    },
+    {
+      "start": 1484.42,
+      "end": 1485.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1485.42,
+      "end": 1486.42,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1486.42,
+      "end": 1492.42,
+      "speaker": "SPEAKER_03",
+      "text": "I would like to share something which I did here."
+    },
+    {
+      "start": 1492.42,
+      "end": 1494.42,
+      "speaker": "SPEAKER_01",
+      "text": "First thing is basically on design,"
+    },
+    {
+      "start": 1494.42,
+      "end": 1496.42,
+      "speaker": "SPEAKER_01",
+      "text": "we just took the input from the previous meeting,"
+    },
+    {
+      "start": 1496.42,
+      "end": 1498.42,
+      "speaker": "SPEAKER_00",
+      "text": "especially from the marketing and industrial design"
+    },
+    {
+      "start": 1498.42,
+      "end": 1502.42,
+      "speaker": "SPEAKER_01",
+      "text": "to check on the customer needs and feasibility."
+    },
+    {
+      "start": 1502.42,
+      "end": 1504.42,
+      "speaker": "SPEAKER_00",
+      "text": "Second is we checked into competitors."
+    },
+    {
+      "start": 1504.42,
+      "end": 1506.42,
+      "speaker": "SPEAKER_00",
+      "text": "The picture here shows what are the standard models offered by"
+    },
+    {
+      "start": 1506.42,
+      "end": 1507.42,
+      "speaker": "SPEAKER_00",
+      "text": "competitors here."
+    },
+    {
+      "start": 1507.42,
+      "end": 1510.42,
+      "speaker": "SPEAKER_00",
+      "text": "So you generally see there is not much of variety."
+    },
+    {
+      "start": 1510.42,
+      "end": 1512.42,
+      "speaker": "SPEAKER_00",
+      "text": "And like marketing teams said,"
+    },
+    {
+      "start": 1512.42,
+      "end": 1513.42,
+      "speaker": "SPEAKER_00",
+      "text": "people need 20."
+    },
+    {
+      "start": 1513.42,
+      "end": 1515.42,
+      "speaker": "SPEAKER_00",
+      "text": "They are bored of black and white."
+    },
+    {
+      "start": 1515.42,
+      "end": 1517.42,
+      "speaker": "SPEAKER_00",
+      "text": "So you generally see rectangular shape,"
+    },
+    {
+      "start": 1517.42,
+      "end": 1522.42,
+      "speaker": "SPEAKER_00",
+      "text": "very monotonous kind of designs here."
+    },
+    {
+      "start": 1522.42,
+      "end": 1526.42,
+      "speaker": "SPEAKER_01",
+      "text": "And second thing is there is too much of confusion here."
+    },
+    {
+      "start": 1526.42,
+      "end": 1530.42,
+      "speaker": "SPEAKER_00",
+      "text": "No particular remote is standard."
+    },
+    {
+      "start": 1530.42,
+      "end": 1534.42,
+      "speaker": "SPEAKER_01",
+      "text": "Like some people have here."
+    },
+    {
+      "start": 1534.42,
+      "end": 1535.42,
+      "speaker": "SPEAKER_01",
+      "text": "You see this?"
+    },
+    {
+      "start": 1535.42,
+      "end": 1536.42,
+      "speaker": "SPEAKER_00",
+      "text": "This is all..."
+    },
+    {
+      "start": 1536.42,
+      "end": 1541.42,
+      "speaker": "SPEAKER_03",
+      "text": "I found out that the only common feature is the channel control"
+    },
+    {
+      "start": 1541.42,
+      "end": 1542.42,
+      "speaker": "SPEAKER_00",
+      "text": "and the volume control."
+    },
+    {
+      "start": 1542.42,
+      "end": 1545.42,
+      "speaker": "SPEAKER_01",
+      "text": "There are other buttons there in a very disorganized"
+    },
+    {
+      "start": 1545.42,
+      "end": 1548.42,
+      "speaker": "SPEAKER_01",
+      "text": "and they are not consistent with other models."
+    },
+    {
+      "start": 1548.42,
+      "end": 1549.42,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1549.42,
+      "end": 1551.42,
+      "speaker": "SPEAKER_00",
+      "text": "And second, as I already discussed with William,"
+    },
+    {
+      "start": 1551.42,
+      "end": 1555.42,
+      "speaker": "SPEAKER_02",
+      "text": "we are going to have maybe a GUI interface"
+    },
+    {
+      "start": 1555.42,
+      "end": 1557.42,
+      "speaker": "SPEAKER_02",
+      "text": "in the middle of the flip top."
+    },
+    {
+      "start": 1557.42,
+      "end": 1558.42,
+      "speaker": "SPEAKER_02",
+      "text": "Sorry, what is the search term?"
+    },
+    {
+      "start": 1558.42,
+      "end": 1560.42,
+      "speaker": "SPEAKER_02",
+      "text": "Graphic user interface."
+    },
+    {
+      "start": 1560.42,
+      "end": 1562.42,
+      "speaker": "SPEAKER_02",
+      "text": "Basically which is what we do in computer."
+    },
+    {
+      "start": 1562.42,
+      "end": 1564.42,
+      "speaker": "SPEAKER_03",
+      "text": "Have icons or touchpad over to..."
+    },
+    {
+      "start": 1564.42,
+      "end": 1568.42,
+      "speaker": "SPEAKER_03",
+      "text": "If you have like buttons that appear on the screen and the LCD screen."
+    },
+    {
+      "start": 1568.42,
+      "end": 1571.42,
+      "speaker": "SPEAKER_03",
+      "text": "Like you have an icon or something,"
+    },
+    {
+      "start": 1571.42,
+      "end": 1572.42,
+      "speaker": "SPEAKER_03",
+      "text": "you have..."
+    },
+    {
+      "start": 1572.42,
+      "end": 1575.42,
+      "speaker": "SPEAKER_03",
+      "text": "It is a good example of GUI, Graphic user interface."
+    },
+    {
+      "start": 1575.42,
+      "end": 1580.42,
+      "speaker": "SPEAKER_00",
+      "text": "So basically a person need not point or click or press any particular device."
+    },
+    {
+      "start": 1580.42,
+      "end": 1582.42,
+      "speaker": "SPEAKER_00",
+      "text": "He just has to click on that particular icon."
+    },
+    {
+      "start": 1582.42,
+      "end": 1583.42,
+      "speaker": "SPEAKER_00",
+      "text": "That is simplified."
+    },
+    {
+      "start": 1583.42,
+      "end": 1588.42,
+      "speaker": "SPEAKER_00",
+      "text": "And on the top, repetitive buttons which are like volume or channel changing"
+    },
+    {
+      "start": 1588.42,
+      "end": 1590.42,
+      "speaker": "SPEAKER_00",
+      "text": "and all could be on the pointing device."
+    },
+    {
+      "start": 1590.42,
+      "end": 1592.42,
+      "speaker": "SPEAKER_00",
+      "text": "That means use of button."
+    },
+    {
+      "start": 1592.42,
+      "end": 1595.42,
+      "speaker": "SPEAKER_00",
+      "text": "So he need not use a pointer to keep changing the channel."
+    },
+    {
+      "start": 1595.42,
+      "end": 1598.42,
+      "speaker": "SPEAKER_00",
+      "text": "A person is frequent so..."
+    },
+    {
+      "start": 1598.42,
+      "end": 1600.42,
+      "speaker": "SPEAKER_00",
+      "text": "So we are having a combination of both."
+    },
+    {
+      "start": 1600.42,
+      "end": 1603.42,
+      "speaker": "SPEAKER_00",
+      "text": "So on this simpler board on the top,"
+    },
+    {
+      "start": 1603.42,
+      "end": 1608.42,
+      "speaker": "SPEAKER_03",
+      "text": "we have this button, rubber buttons to keep frequently changing the channels."
+    },
+    {
+      "start": 1608.42,
+      "end": 1610.42,
+      "speaker": "SPEAKER_03",
+      "text": "Can we swap that round?"
+    },
+    {
+      "start": 1610.42,
+      "end": 1614.42,
+      "speaker": "SPEAKER_03",
+      "text": "So the one that we use all the time on the bottom part?"
+    },
+    {
+      "start": 1614.42,
+      "end": 1615.42,
+      "speaker": "SPEAKER_03",
+      "text": "In fact..."
+    },
+    {
+      "start": 1615.42,
+      "end": 1617.42,
+      "speaker": "SPEAKER_03",
+      "text": "If you think about holding it,"
+    },
+    {
+      "start": 1617.42,
+      "end": 1620.42,
+      "speaker": "SPEAKER_03",
+      "text": "you would be using your thumbs to press."
+    },
+    {
+      "start": 1620.42,
+      "end": 1622.42,
+      "speaker": "SPEAKER_00",
+      "text": "Just like a mobile phone."
+    },
+    {
+      "start": 1622.42,
+      "end": 1625.42,
+      "speaker": "SPEAKER_00",
+      "text": "You would flip it open and you'd be..."
+    },
+    {
+      "start": 1625.42,
+      "end": 1627.42,
+      "speaker": "SPEAKER_00",
+      "text": "Wouldn't you?"
+    },
+    {
+      "start": 1627.42,
+      "end": 1628.42,
+      "speaker": "SPEAKER_00",
+      "text": "Isn't that the idea?"
+    },
+    {
+      "start": 1628.42,
+      "end": 1631.42,
+      "speaker": "SPEAKER_00",
+      "text": "If we just use the shell as an example again,"
+    },
+    {
+      "start": 1631.42,
+      "end": 1634.42,
+      "speaker": "SPEAKER_00",
+      "text": "you open that, you've got your LCD display there and you've got the buttons there."
+    },
+    {
+      "start": 1634.42,
+      "end": 1635.42,
+      "speaker": "SPEAKER_00",
+      "text": "She holds it in the bottom."
+    },
+    {
+      "start": 1635.42,
+      "end": 1636.42,
+      "speaker": "SPEAKER_00",
+      "text": "That's what I was saying."
+    },
+    {
+      "start": 1636.42,
+      "end": 1638.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, but you can't do it in the thumb line."
+    },
+    {
+      "start": 1638.42,
+      "end": 1640.42,
+      "speaker": "SPEAKER_00",
+      "text": "And then have the LCD at the top."
+    },
+    {
+      "start": 1640.42,
+      "end": 1643.42,
+      "speaker": "SPEAKER_00",
+      "text": "And then be able to touch that for the other..."
+    },
+    {
+      "start": 1643.42,
+      "end": 1644.42,
+      "speaker": "SPEAKER_03",
+      "text": "Okay, try to..."
+    },
+    {
+      "start": 1644.42,
+      "end": 1645.42,
+      "speaker": "SPEAKER_03",
+      "text": "And you mean to the..."
+    },
+    {
+      "start": 1645.42,
+      "end": 1649.42,
+      "speaker": "SPEAKER_03",
+      "text": "To have the volume and the program, things like that."
+    },
+    {
+      "start": 1649.42,
+      "end": 1650.42,
+      "speaker": "SPEAKER_03",
+      "text": "And the lower."
+    },
+    {
+      "start": 1650.42,
+      "end": 1651.42,
+      "speaker": "SPEAKER_03",
+      "text": "On the lower."
+    },
+    {
+      "start": 1651.42,
+      "end": 1652.42,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 1653.42,
+      "end": 1657.42,
+      "speaker": "SPEAKER_00",
+      "text": "So the findings are too many clouded buttons."
+    },
+    {
+      "start": 1657.42,
+      "end": 1659.42,
+      "speaker": "SPEAKER_00",
+      "text": "Repetition of certain buttons,"
+    },
+    {
+      "start": 1659.42,
+      "end": 1660.42,
+      "speaker": "SPEAKER_00",
+      "text": "which I already explained."
+    },
+    {
+      "start": 1660.42,
+      "end": 1662.42,
+      "speaker": "SPEAKER_00",
+      "text": "Example the volume and channel control buttons."
+    },
+    {
+      "start": 1662.42,
+      "end": 1665.42,
+      "speaker": "SPEAKER_00",
+      "text": "All are confusing and inconsistent."
+    },
+    {
+      "start": 1665.42,
+      "end": 1668.42,
+      "speaker": "SPEAKER_03",
+      "text": "Okay, we had a latest finding of voice recognition."
+    },
+    {
+      "start": 1668.42,
+      "end": 1674.42,
+      "speaker": "SPEAKER_03",
+      "text": "There was a mail which mentioned that our division has developed a new speech recognition feature."
+    },
+    {
+      "start": 1674.42,
+      "end": 1678.42,
+      "speaker": "SPEAKER_00",
+      "text": "We have to check into the financial feasibility,"
+    },
+    {
+      "start": 1679.42,
+      "end": 1682.42,
+      "speaker": "SPEAKER_00",
+      "text": "whether we can incorporate this at a low cost."
+    },
+    {
+      "start": 1682.42,
+      "end": 1690.42,
+      "speaker": "SPEAKER_00",
+      "text": "But for like we had response from the customer that they would like to have the feature of finding it."
+    },
+    {
+      "start": 1690.42,
+      "end": 1694.42,
+      "speaker": "SPEAKER_02",
+      "text": "So it could be like, where is the remote and the remote answers, I am here."
+    },
+    {
+      "start": 1694.42,
+      "end": 1695.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1695.42,
+      "end": 1699.42,
+      "speaker": "SPEAKER_01",
+      "text": "Some kind of thing or it gives a blip sound or some kind of sound."
+    },
+    {
+      "start": 1699.42,
+      "end": 1702.42,
+      "speaker": "SPEAKER_01",
+      "text": "And if this can be incorporated, this would be more..."
+    },
+    {
+      "start": 1702.42,
+      "end": 1707.42,
+      "speaker": "SPEAKER_00",
+      "text": "You can say trendy also and technologically innovative also."
+    },
+    {
+      "start": 1708.42,
+      "end": 1709.42,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah."
+    },
+    {
+      "start": 1709.42,
+      "end": 1715.42,
+      "speaker": "SPEAKER_03",
+      "text": "So we can check into the financial feasibility of incorporating this."
+    },
+    {
+      "start": 1715.42,
+      "end": 1721.42,
+      "speaker": "SPEAKER_03",
+      "text": "My personal preferences would be like, as already highlighted by the marketing department,"
+    },
+    {
+      "start": 1721.42,
+      "end": 1723.42,
+      "speaker": "SPEAKER_03",
+      "text": "they want something to do with fruit."
+    },
+    {
+      "start": 1723.42,
+      "end": 1725.42,
+      "speaker": "SPEAKER_03",
+      "text": "So I wouldn't say the design should be like a fruit."
+    },
+    {
+      "start": 1725.42,
+      "end": 1729.42,
+      "speaker": "SPEAKER_03",
+      "text": "But yeah, we can take inspiration from fruit colors like the vibrant colors,"
+    },
+    {
+      "start": 1729.42,
+      "end": 1730.42,
+      "speaker": "SPEAKER_02",
+      "text": "red chili,"
+    },
+    {
+      "start": 1730.42,
+      "end": 1731.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1731.42,
+      "end": 1734.42,
+      "speaker": "SPEAKER_02",
+      "text": "Two-mato red or whatever."
+    },
+    {
+      "start": 1734.42,
+      "end": 1738.42,
+      "speaker": "SPEAKER_02",
+      "text": "And second thing is certain standard buttons we should have."
+    },
+    {
+      "start": 1738.42,
+      "end": 1741.42,
+      "speaker": "SPEAKER_03",
+      "text": "Like for example, if you see the previous slide,"
+    },
+    {
+      "start": 1741.42,
+      "end": 1743.42,
+      "speaker": "SPEAKER_03",
+      "text": "wow."
+    },
+    {
+      "start": 1743.42,
+      "end": 1745.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1745.42,
+      "end": 1750.42,
+      "speaker": "SPEAKER_02",
+      "text": "I think most of the users would now be well acquainted with this central pattern here."
+    },
+    {
+      "start": 1750.42,
+      "end": 1751.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1751.42,
+      "end": 1757.42,
+      "speaker": "SPEAKER_00",
+      "text": "So we would not change that particular pattern because this is the most consistent thing in all remote controls."
+    },
+    {
+      "start": 1757.42,
+      "end": 1758.42,
+      "speaker": "SPEAKER_03",
+      "text": "I can't see that."
+    },
+    {
+      "start": 1758.42,
+      "end": 1759.42,
+      "speaker": "SPEAKER_03",
+      "text": "That play and stop."
+    },
+    {
+      "start": 1759.42,
+      "end": 1760.42,
+      "speaker": "SPEAKER_03",
+      "text": "This is central one."
+    },
+    {
+      "start": 1760.42,
+      "end": 1761.42,
+      "speaker": "SPEAKER_00",
+      "text": "The one you..."
+    },
+    {
+      "start": 1761.42,
+      "end": 1762.42,
+      "speaker": "SPEAKER_00",
+      "text": "I play volume and..."
+    },
+    {
+      "start": 1762.42,
+      "end": 1763.42,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, volume and channel."
+    },
+    {
+      "start": 1764.42,
+      "end": 1769.42,
+      "speaker": "SPEAKER_03",
+      "text": "So keep that standardize because that's the most common feature across all models."
+    },
+    {
+      "start": 1769.42,
+      "end": 1772.42,
+      "speaker": "SPEAKER_03",
+      "text": "If you look at all the models, it's here."
+    },
+    {
+      "start": 1772.42,
+      "end": 1774.42,
+      "speaker": "SPEAKER_03",
+      "text": "This."
+    },
+    {
+      "start": 1780.42,
+      "end": 1782.42,
+      "speaker": "SPEAKER_00",
+      "text": "Voice recognition."
+    },
+    {
+      "start": 1782.42,
+      "end": 1783.42,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1787.42,
+      "end": 1788.42,
+      "speaker": "SPEAKER_00",
+      "text": "Right."
+    },
+    {
+      "start": 1788.42,
+      "end": 1789.42,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1790.42,
+      "end": 1794.42,
+      "speaker": "SPEAKER_00",
+      "text": "I'm not sure how long we've got left,"
+    },
+    {
+      "start": 1794.42,
+      "end": 1802.42,
+      "speaker": "SPEAKER_03",
+      "text": "but we need to make a decision about things we discussed."
+    },
+    {
+      "start": 1802.42,
+      "end": 1807.42,
+      "speaker": "SPEAKER_01",
+      "text": "So, we agree on..."
+    },
+    {
+      "start": 1807.42,
+      "end": 1809.42,
+      "speaker": "SPEAKER_00",
+      "text": "Do we agree on the battery?"
+    },
+    {
+      "start": 1809.42,
+      "end": 1810.42,
+      "speaker": "SPEAKER_00",
+      "text": "Kinetic."
+    },
+    {
+      "start": 1810.42,
+      "end": 1811.42,
+      "speaker": "SPEAKER_00",
+      "text": "Kinetic."
+    },
+    {
+      "start": 1811.42,
+      "end": 1812.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1812.42,
+      "end": 1818.42,
+      "speaker": "SPEAKER_00",
+      "text": "And that means that there's no function for the port."
+    },
+    {
+      "start": 1818.42,
+      "end": 1821.42,
+      "speaker": "SPEAKER_00",
+      "text": "You know that it sits in the impression but not having."
+    },
+    {
+      "start": 1821.42,
+      "end": 1823.42,
+      "speaker": "SPEAKER_00",
+      "text": "So we could incorporate voice recognition."
+    },
+    {
+      "start": 1823.42,
+      "end": 1826.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, I think it's a gadget."
+    },
+    {
+      "start": 1826.42,
+      "end": 1830.42,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, it is quite a cool feature to have."
+    },
+    {
+      "start": 1830.42,
+      "end": 1835.42,
+      "speaker": "SPEAKER_00",
+      "text": "And also, if they've got it, if they've got these parts already in stock,"
+    },
+    {
+      "start": 1835.42,
+      "end": 1838.42,
+      "speaker": "SPEAKER_00",
+      "text": "then it won't be cheap to remanufacture them."
+    },
+    {
+      "start": 1838.42,
+      "end": 1841.42,
+      "speaker": "SPEAKER_00",
+      "text": "Or it will be cheap, so to remanufacture them."
+    },
+    {
+      "start": 1841.42,
+      "end": 1844.42,
+      "speaker": "SPEAKER_00",
+      "text": "So do you recommend to get idea of that?"
+    },
+    {
+      "start": 1844.42,
+      "end": 1845.42,
+      "speaker": "SPEAKER_02",
+      "text": "Where's the remote?"
+    },
+    {
+      "start": 1845.42,
+      "end": 1846.42,
+      "speaker": "SPEAKER_02",
+      "text": "I'm here thing."
+    },
+    {
+      "start": 1846.42,
+      "end": 1847.42,
+      "speaker": "SPEAKER_00",
+      "text": "I think that would be quite fun."
+    },
+    {
+      "start": 1847.42,
+      "end": 1854.42,
+      "speaker": "SPEAKER_00",
+      "text": "I think the only pitfall that we would have would be how much it can cost."
+    },
+    {
+      "start": 1854.42,
+      "end": 1857.42,
+      "speaker": "Unknown",
+      "text": "That means we have to cut down somewhere else."
+    },
+    {
+      "start": 1857.42,
+      "end": 1862.42,
+      "speaker": "Unknown",
+      "text": "But I think pretty much we use cheap,"
+    },
+    {
+      "start": 1862.42,
+      "end": 1864.42,
+      "speaker": "Unknown",
+      "text": "relatively cheap and simple things."
+    },
+    {
+      "start": 1864.42,
+      "end": 1866.42,
+      "speaker": "Unknown",
+      "text": "The LCD is not cheap."
+    },
+    {
+      "start": 1866.42,
+      "end": 1871.42,
+      "speaker": "Unknown",
+      "text": "Well, it's not as expensive as it would be if it was full colour."
+    },
+    {
+      "start": 1871.42,
+      "end": 1873.42,
+      "speaker": "Unknown",
+      "text": "Because if we just got a black and white one,"
+    },
+    {
+      "start": 1873.42,
+      "end": 1875.42,
+      "speaker": "Unknown",
+      "text": "I mean they used them in calculators."
+    },
+    {
+      "start": 1876.42,
+      "end": 1879.42,
+      "speaker": "Unknown",
+      "text": "Maybe we could start with the black and white."
+    },
+    {
+      "start": 1879.42,
+      "end": 1880.42,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1880.42,
+      "end": 1881.42,
+      "speaker": "Unknown",
+      "text": "That would be good."
+    },
+    {
+      "start": 1881.42,
+      "end": 1882.42,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1882.42,
+      "end": 1883.42,
+      "speaker": "Unknown",
+      "text": "Upgrade later on."
+    },
+    {
+      "start": 1883.42,
+      "end": 1885.42,
+      "speaker": "Unknown",
+      "text": "We talked about kinetic charging."
+    },
+    {
+      "start": 1885.42,
+      "end": 1887.42,
+      "speaker": "Unknown",
+      "text": "We seem to have decided on that."
+    },
+    {
+      "start": 1887.42,
+      "end": 1889.42,
+      "speaker": "Unknown",
+      "text": "Did we decide on doubly or triple e batteries?"
+    },
+    {
+      "start": 1889.42,
+      "end": 1890.42,
+      "speaker": "Unknown",
+      "text": "What?"
+    },
+    {
+      "start": 1890.42,
+      "end": 1893.42,
+      "speaker": "Unknown",
+      "text": "Do you want like a backup?"
+    },
+    {
+      "start": 1893.42,
+      "end": 1896.42,
+      "speaker": "Unknown",
+      "text": "No, one of the decisions we had to make was whether we had doubly or triple e batteries."
+    },
+    {
+      "start": 1896.42,
+      "end": 1898.42,
+      "speaker": "Unknown",
+      "text": "Because they've still got to be charged this way, haven't they?"
+    },
+    {
+      "start": 1898.42,
+      "end": 1902.42,
+      "speaker": "Unknown",
+      "text": "No, the kinetic one has come with the sort of watch,"
+    },
+    {
+      "start": 1902.42,
+      "end": 1904.42,
+      "speaker": "Unknown",
+      "text": "a battery that goes in the watch."
+    },
+    {
+      "start": 1904.42,
+      "end": 1905.42,
+      "speaker": "Unknown",
+      "text": "Right, okay."
+    },
+    {
+      "start": 1905.42,
+      "end": 1907.42,
+      "speaker": "Unknown",
+      "text": "So it's a lot smaller than that."
+    },
+    {
+      "start": 1907.42,
+      "end": 1908.42,
+      "speaker": "Unknown",
+      "text": "So it's got your own that, okay."
+    },
+    {
+      "start": 1913.42,
+      "end": 1915.42,
+      "speaker": "Unknown",
+      "text": "Okay, got battery."
+    },
+    {
+      "start": 1915.42,
+      "end": 1920.42,
+      "speaker": "Unknown",
+      "text": "The inside component is pretty standardised across the board, isn't it?"
+    },
+    {
+      "start": 1920.42,
+      "end": 1921.42,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1921.42,
+      "end": 1924.42,
+      "speaker": "Unknown",
+      "text": "So there's not really a decision to be made there."
+    },
+    {
+      "start": 1927.42,
+      "end": 1928.42,
+      "speaker": "Unknown",
+      "text": "The buttons."
+    },
+    {
+      "start": 1928.42,
+      "end": 1930.42,
+      "speaker": "Unknown",
+      "text": "What did you give us as a zone?"
+    },
+    {
+      "start": 1934.42,
+      "end": 1936.42,
+      "speaker": "Unknown",
+      "text": "The bareboard LCD."
+    },
+    {
+      "start": 1936.42,
+      "end": 1939.42,
+      "speaker": "Unknown",
+      "text": "Yeah, I think we're going for the LCD on that one."
+    },
+    {
+      "start": 1939.42,
+      "end": 1941.42,
+      "speaker": "Unknown",
+      "text": "On the buttons."
+    },
+    {
+      "start": 1941.42,
+      "end": 1944.42,
+      "speaker": "Unknown",
+      "text": "On the top one."
+    },
+    {
+      "start": 1944.42,
+      "end": 1945.42,
+      "speaker": "Unknown",
+      "text": "On the top one, okay."
+    },
+    {
+      "start": 1945.42,
+      "end": 1946.42,
+      "speaker": "Unknown",
+      "text": "You've got the touch."
+    },
+    {
+      "start": 1946.42,
+      "end": 1947.42,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1947.42,
+      "end": 1948.42,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1948.42,
+      "end": 1949.42,
+      "speaker": "Unknown",
+      "text": "And then..."
+    },
+    {
+      "start": 1949.42,
+      "end": 1955.42,
+      "speaker": "Unknown",
+      "text": "On the bottom we're going to have to rub the anti-ISI ones."
+    },
+    {
+      "start": 1955.42,
+      "end": 1957.42,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1957.42,
+      "end": 1958.42,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1958.42,
+      "end": 1961.42,
+      "speaker": "Unknown",
+      "text": "Sorry, could you repeat that last part?"
+    },
+    {
+      "start": 1962.42,
+      "end": 1964.42,
+      "speaker": "Unknown",
+      "text": "Okay, on the flip screen."
+    },
+    {
+      "start": 1964.42,
+      "end": 1965.42,
+      "speaker": "Unknown",
+      "text": "The flip screen."
+    },
+    {
+      "start": 1965.42,
+      "end": 1970.42,
+      "speaker": "Unknown",
+      "text": "The top one is going to be the LCD and the bottom one is going to be the rubberized button."
+    },
+    {
+      "start": 1970.42,
+      "end": 1971.42,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1971.42,
+      "end": 1973.42,
+      "speaker": "Unknown",
+      "text": "And for the..."
+    },
+    {
+      "start": 1973.42,
+      "end": 1976.42,
+      "speaker": "Unknown",
+      "text": "No."
+    },
+    {
+      "start": 1976.42,
+      "end": 1979.42,
+      "speaker": "Unknown",
+      "text": "For the body design, I think, plastic."
+    },
+    {
+      "start": 1979.42,
+      "end": 1980.42,
+      "speaker": "Unknown",
+      "text": "Plastic."
+    },
+    {
+      "start": 1980.42,
+      "end": 1981.42,
+      "speaker": "Unknown",
+      "text": "Yeah, okay."
+    },
+    {
+      "start": 1981.42,
+      "end": 1983.42,
+      "speaker": "Unknown",
+      "text": "If you put the inside for the inside end."
+    },
+    {
+      "start": 1983.42,
+      "end": 1984.42,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1984.42,
+      "end": 1988.42,
+      "speaker": "Unknown",
+      "text": "Rubber as a padding or for the grip, something like to add to the design."
+    },
+    {
+      "start": 1989.42,
+      "end": 1993.42,
+      "speaker": "Unknown",
+      "text": "So we decided on a rubber casing for the plastic shell and the right to designs."
+    },
+    {
+      "start": 1993.42,
+      "end": 1994.42,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1995.42,
+      "end": 1998.42,
+      "speaker": "Unknown",
+      "text": "And it is just a always rubberized and spongy."
+    },
+    {
+      "start": 1998.42,
+      "end": 2001.42,
+      "speaker": "Unknown",
+      "text": "Apart from that, we're just going to go for sort of vegetable and fruit colors."
+    },
+    {
+      "start": 2001.42,
+      "end": 2006.42,
+      "speaker": "Unknown",
+      "text": "We're not going to try and make it actually a vegetable or fruit design or anything else in the shell."
+    },
+    {
+      "start": 2006.42,
+      "end": 2008.42,
+      "speaker": "Unknown",
+      "text": "We discussed just going to college."
+    },
+    {
+      "start": 2008.42,
+      "end": 2010.42,
+      "speaker": "Unknown",
+      "text": "No, I think it's going to be tacky."
+    },
+    {
+      "start": 2010.42,
+      "end": 2011.42,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2011.42,
+      "end": 2013.42,
+      "speaker": "Unknown",
+      "text": "Different shape, anyway."
+    },
+    {
+      "start": 2014.42,
+      "end": 2018.42,
+      "speaker": "Unknown",
+      "text": "The material that we would be using would be cheap."
+    },
+    {
+      "start": 2018.42,
+      "end": 2023.42,
+      "speaker": "Unknown",
+      "text": "We could make it red, we could make it psychedelic."
+    },
+    {
+      "start": 2023.42,
+      "end": 2027.42,
+      "speaker": "Unknown",
+      "text": "You know, we could make it black and white, there are stripes."
+    },
+    {
+      "start": 2027.42,
+      "end": 2031.42,
+      "speaker": "Unknown",
+      "text": "But that's not really what we're focusing on, what we're focusing on."
+    },
+    {
+      "start": 2031.42,
+      "end": 2032.42,
+      "speaker": "Unknown",
+      "text": "The feel."
+    },
+    {
+      "start": 2032.42,
+      "end": 2033.42,
+      "speaker": "Unknown",
+      "text": "Yes."
+    },
+    {
+      "start": 2033.42,
+      "end": 2037.42,
+      "speaker": "Unknown",
+      "text": "So we could just pick anything."
+    },
+    {
+      "start": 2037.42,
+      "end": 2041.42,
+      "speaker": "Unknown",
+      "text": "Is that going to be the image I've got in my head of something kind of shaped like that?"
+    },
+    {
+      "start": 2042.42,
+      "end": 2044.42,
+      "speaker": "Unknown",
+      "text": "Maybe about that size."
+    },
+    {
+      "start": 2044.42,
+      "end": 2049.42,
+      "speaker": "Unknown",
+      "text": "Made of plastic fits into the palm of the hand, rubberized cover that's spongy."
+    },
+    {
+      "start": 2049.42,
+      "end": 2055.42,
+      "speaker": "Unknown",
+      "text": "Is that really going to fit fancy looking feel, which was the major thing that people wanted market research?"
+    },
+    {
+      "start": 2055.42,
+      "end": 2057.42,
+      "speaker": "Unknown",
+      "text": "Is that slightly different?"
+    },
+    {
+      "start": 2057.42,
+      "end": 2059.42,
+      "speaker": "Unknown",
+      "text": "It's just different from everything else."
+    },
+    {
+      "start": 2059.42,
+      "end": 2068.42,
+      "speaker": "Unknown",
+      "text": "I mean, I'm trying to imagine clean looking houses sort of beige and black."
+    },
+    {
+      "start": 2068.42,
+      "end": 2072.42,
+      "speaker": "Unknown",
+      "text": "Do you either want something that goes with that, which is what's on the market anyway,"
+    },
+    {
+      "start": 2072.42,
+      "end": 2080.42,
+      "speaker": "Unknown",
+      "text": "or you want something that contrasts as you get clocks now that are more of a talking point than actual clocks?"
+    },
+    {
+      "start": 2080.42,
+      "end": 2081.42,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2081.42,
+      "end": 2082.42,
+      "speaker": "Unknown",
+      "text": "Because they're so interesting."
+    },
+    {
+      "start": 2082.42,
+      "end": 2085.42,
+      "speaker": "Unknown",
+      "text": "I'm just kind of pushing it that way to see if you came out with anything else."
+    },
+    {
+      "start": 2085.42,
+      "end": 2086.42,
+      "speaker": "Unknown",
+      "text": "But I totally agree."
+    },
+    {
+      "start": 2086.42,
+      "end": 2087.42,
+      "speaker": "Unknown",
+      "text": "We looked at those emotes."
+    },
+    {
+      "start": 2087.42,
+      "end": 2090.42,
+      "speaker": "Unknown",
+      "text": "I mean, there are kind of anonymous, very similar looking things."
+    },
+    {
+      "start": 2090.42,
+      "end": 2092.42,
+      "speaker": "Unknown",
+      "text": "This would definitely be different enough."
+    },
+    {
+      "start": 2092.42,
+      "end": 2094.42,
+      "speaker": "Unknown",
+      "text": "I just wanted if anybody could come up with something."
+    },
+    {
+      "start": 2094.42,
+      "end": 2099.42,
+      "speaker": "Unknown",
+      "text": "And you would just have a cross that you would have so many different options you could do."
+    },
+    {
+      "start": 2099.42,
+      "end": 2102.42,
+      "speaker": "Unknown",
+      "text": "You could have a plain black one."
+    },
+    {
+      "start": 2102.42,
+      "end": 2104.42,
+      "speaker": "Unknown",
+      "text": "You could have sparkly pink."
+    },
+    {
+      "start": 2104.42,
+      "end": 2108.42,
+      "speaker": "Unknown",
+      "text": "Well, the things that rubberized covers are going to be serratively cheap to produce."
+    },
+    {
+      "start": 2108.42,
+      "end": 2112.42,
+      "speaker": "Unknown",
+      "text": "If in a year's time we get feedback from the design fears that show something else is coming out,"
+    },
+    {
+      "start": 2112.42,
+      "end": 2115.42,
+      "speaker": "Unknown",
+      "text": "it's so easy to be arrested as a producer that can be slipped on."
+    },
+    {
+      "start": 2115.42,
+      "end": 2117.42,
+      "speaker": "Unknown",
+      "text": "And what is another beauty of it?"
+    },
+    {
+      "start": 2117.42,
+      "end": 2120.42,
+      "speaker": "Unknown",
+      "text": "The ones that have rubbery spikes."
+    },
+    {
+      "start": 2120.42,
+      "end": 2125.42,
+      "speaker": "Unknown",
+      "text": "You know, you just go so far with it, like a puffer face."
+    },
+    {
+      "start": 2125.42,
+      "end": 2127.42,
+      "speaker": "Unknown",
+      "text": "You could just take it wherever."
+    },
+    {
+      "start": 2127.42,
+      "end": 2130.42,
+      "speaker": "Unknown",
+      "text": "So I think that's quite flexible."
+    },
+    {
+      "start": 2130.42,
+      "end": 2132.42,
+      "speaker": "Unknown",
+      "text": "And finally, the body should be detachable."
+    },
+    {
+      "start": 2132.42,
+      "end": 2136.42,
+      "speaker": "Unknown",
+      "text": "Maybe you can change the body of the case kissing the case outside."
+    },
+    {
+      "start": 2136.42,
+      "end": 2141.42,
+      "speaker": "Unknown",
+      "text": "Yeah, it should be more loaded with the design in such a way you can change it every time."
+    },
+    {
+      "start": 2141.42,
+      "end": 2146.42,
+      "speaker": "Unknown",
+      "text": "Yeah, yeah, with these rubberized, not the actual."
+    },
+    {
+      "start": 2146.42,
+      "end": 2149.42,
+      "speaker": "Unknown",
+      "text": "Plastic outside case, just the rubber."
+    },
+    {
+      "start": 2149.42,
+      "end": 2150.42,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2150.42,
+      "end": 2153.42,
+      "speaker": "Unknown",
+      "text": "Okay, we've got five minutes."
+    },
+    {
+      "start": 2153.42,
+      "end": 2157.42,
+      "speaker": "Unknown",
+      "text": "Or that might have been up for a while."
+    },
+    {
+      "start": 2157.42,
+      "end": 2159.42,
+      "speaker": "Unknown",
+      "text": "So can I just recap, Sarah?"
+    },
+    {
+      "start": 2159.42,
+      "end": 2161.42,
+      "speaker": "Unknown",
+      "text": "For the decisions that we've made,"
+    },
+    {
+      "start": 2161.42,
+      "end": 2166.42,
+      "speaker": "Unknown",
+      "text": "kinetic charging, the watch type batteries, LCD display,"
+    },
+    {
+      "start": 2166.42,
+      "end": 2170.42,
+      "speaker": "Unknown",
+      "text": "the top side of the flip top, rubberized buttons on the bottom side."
+    },
+    {
+      "start": 2170.42,
+      "end": 2175.42,
+      "speaker": "Unknown",
+      "text": "We're going to use fruit and vegetable colors for the rubber to cover the case itself as plastic."
+    },
+    {
+      "start": 2175.42,
+      "end": 2180.42,
+      "speaker": "Unknown",
+      "text": "That's so far where you've got what else do we have to add to our decisions here?"
+    },
+    {
+      "start": 2180.42,
+      "end": 2183.42,
+      "speaker": "Unknown",
+      "text": "Fine, we're talking of a voice recognition also."
+    },
+    {
+      "start": 2183.42,
+      "end": 2190.42,
+      "speaker": "Unknown",
+      "text": "Because we have not addressed the issue of how to locate a remote control if it's lost."
+    },
+    {
+      "start": 2190.42,
+      "end": 2194.42,
+      "speaker": "Unknown",
+      "text": "Yeah, we're just a cost issue with that, but it's a good idea."
+    },
+    {
+      "start": 2194.42,
+      "end": 2196.42,
+      "speaker": "Unknown",
+      "text": "We just need to check on the cost."
+    },
+    {
+      "start": 2196.42,
+      "end": 2198.42,
+      "speaker": "Unknown",
+      "text": "Maybe like William was suggesting the last thing."
+    },
+    {
+      "start": 2198.42,
+      "end": 2201.42,
+      "speaker": "Unknown",
+      "text": "Some devices you put on keychains."
+    },
+    {
+      "start": 2201.42,
+      "end": 2203.42,
+      "speaker": "Unknown",
+      "text": "Oh, yeah, yeah, the whistle ones."
+    },
+    {
+      "start": 2203.42,
+      "end": 2206.42,
+      "speaker": "Unknown",
+      "text": "So we can financially voice recognition is not visible."
+    },
+    {
+      "start": 2206.42,
+      "end": 2209.42,
+      "speaker": "Unknown",
+      "text": "We could go for a whistle."
+    },
+    {
+      "start": 2216.42,
+      "end": 2219.42,
+      "speaker": "Unknown",
+      "text": "And incorporating the company logo?"
+    },
+    {
+      "start": 2219.42,
+      "end": 2220.42,
+      "speaker": "Unknown",
+      "text": "Yep."
+    },
+    {
+      "start": 2220.42,
+      "end": 2222.42,
+      "speaker": "Unknown",
+      "text": "Have you..."
+    },
+    {
+      "start": 2222.42,
+      "end": 2223.42,
+      "speaker": "Unknown",
+      "text": "Sorry, I mentioned that."
+    },
+    {
+      "start": 2223.42,
+      "end": 2226.42,
+      "speaker": "Unknown",
+      "text": "But we'll be incorporating on the design."
+    },
+    {
+      "start": 2226.42,
+      "end": 2230.42,
+      "speaker": "Unknown",
+      "text": "Because I took it from the feedback you gave in the last meeting from your report."
+    },
+    {
+      "start": 2230.42,
+      "end": 2233.42,
+      "speaker": "Unknown",
+      "text": "It's not just a case of having a little RR hidden somewhere."
+    },
+    {
+      "start": 2233.42,
+      "end": 2235.42,
+      "speaker": "Unknown",
+      "text": "They do want it to be obvious that it's our product."
+    },
+    {
+      "start": 2235.42,
+      "end": 2238.42,
+      "speaker": "Unknown",
+      "text": "Well, they do, but I think we can..."
+    },
+    {
+      "start": 2238.42,
+      "end": 2241.42,
+      "speaker": "Unknown",
+      "text": "Since it's the only one of its kind on the market, it's obviously going to be a..."
+    },
+    {
+      "start": 2241.42,
+      "end": 2242.42,
+      "speaker": "Unknown",
+      "text": "Well, it is."
+    },
+    {
+      "start": 2242.42,
+      "end": 2245.42,
+      "speaker": "Unknown",
+      "text": "I think you just addressed that with advertising."
+    },
+    {
+      "start": 2245.42,
+      "end": 2248.42,
+      "speaker": "Unknown",
+      "text": "You associate the name with the individual product, but it is."
+    },
+    {
+      "start": 2248.42,
+      "end": 2249.42,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2249.42,
+      "end": 2250.42,
+      "speaker": "Unknown",
+      "text": "And that doesn't work for you."
+    },
+    {
+      "start": 2250.42,
+      "end": 2252.42,
+      "speaker": "Unknown",
+      "text": "Obviously you'll have a logo on it just like everything."
+    },
+    {
+      "start": 2252.42,
+      "end": 2254.42,
+      "speaker": "Unknown",
+      "text": "But everything else has a logo on it."
+    },
+    {
+      "start": 2254.42,
+      "end": 2257.42,
+      "speaker": "Unknown",
+      "text": "The point is that it's got to stand out somehow differently."
+    },
+    {
+      "start": 2257.42,
+      "end": 2258.42,
+      "speaker": "Unknown",
+      "text": "I think it does."
+    },
+    {
+      "start": 2258.42,
+      "end": 2259.42,
+      "speaker": "Unknown",
+      "text": "Without that."
+    },
+    {
+      "start": 2259.42,
+      "end": 2261.42,
+      "speaker": "Unknown",
+      "text": "So I'm not worried about that."
+    },
+    {
+      "start": 2261.42,
+      "end": 2262.42,
+      "speaker": "Unknown",
+      "text": "Did we..."
+    },
+    {
+      "start": 2262.42,
+      "end": 2264.42,
+      "speaker": "Unknown",
+      "text": "I know at the last meeting we spoke about a beeper."
+    },
+    {
+      "start": 2264.42,
+      "end": 2266.42,
+      "speaker": "Unknown",
+      "text": "I think that was you talked about a beeper for a location."
+    },
+    {
+      "start": 2266.42,
+      "end": 2268.42,
+      "speaker": "Unknown",
+      "text": "Have we just rejected that and be the voice recognition?"
+    },
+    {
+      "start": 2268.42,
+      "end": 2270.42,
+      "speaker": "Unknown",
+      "text": "Depending on how..."
+    },
+    {
+      "start": 2270.42,
+      "end": 2271.42,
+      "speaker": "Unknown",
+      "text": "Yeah, depending on the expense of it."
+    },
+    {
+      "start": 2271.42,
+      "end": 2276.42,
+      "speaker": "Unknown",
+      "text": "I mean, we've got this memo saying that it's something that the company is looking into."
+    },
+    {
+      "start": 2276.42,
+      "end": 2278.42,
+      "speaker": "Unknown",
+      "text": "I've got in stocks."
+    },
+    {
+      "start": 2278.42,
+      "end": 2280.42,
+      "speaker": "Unknown",
+      "text": "That seems to make sense."
+    },
+    {
+      "start": 2280.42,
+      "end": 2283.42,
+      "speaker": "Unknown",
+      "text": "But if it turns out that it's hugely expensive, we'd have to cut down somewhere else."
+    },
+    {
+      "start": 2283.42,
+      "end": 2286.42,
+      "speaker": "Unknown",
+      "text": "Then it's worth thinking about."
+    },
+    {
+      "start": 2286.42,
+      "end": 2291.42,
+      "speaker": "Unknown",
+      "text": "But I think we'll find out more about the market afterwards."
+    },
+    {
+      "start": 2291.42,
+      "end": 2292.42,
+      "speaker": "Unknown",
+      "text": "Right."
+    },
+    {
+      "start": 2292.42,
+      "end": 2295.42,
+      "speaker": "Unknown",
+      "text": "I'm going to wrap this up saying."
+    },
+    {
+      "start": 2295.42,
+      "end": 2298.42,
+      "speaker": "Unknown",
+      "text": "I've got an end meeting now, right?"
+    },
+    {
+      "start": 2298.42,
+      "end": 2299.42,
+      "speaker": "Unknown",
+      "text": "Did it?"
+    },
+    {
+      "start": 2299.42,
+      "end": 2300.42,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2300.42,
+      "end": 2301.42,
+      "speaker": "Unknown",
+      "text": "Sorry."
+    },
+    {
+      "start": 2301.42,
+      "end": 2304.42,
+      "speaker": "Unknown",
+      "text": "I've been a bushing here, huh?"
+    },
+    {
+      "start": 2304.42,
+      "end": 2306.42,
+      "speaker": "Unknown",
+      "text": "So I think we've probably got..."
+    },
+    {
+      "start": 2306.42,
+      "end": 2309.42,
+      "speaker": "Unknown",
+      "text": "Instead of going to the same thing we have 40 minutes."
+    },
+    {
+      "start": 2309.42,
+      "end": 2313.42,
+      "speaker": "Unknown",
+      "text": "So I think we've probably got about that time before we come back."
+    },
+    {
+      "start": 2314.42,
+      "end": 2316.42,
+      "speaker": "Unknown",
+      "text": "See that that our..."
+    },
+    {
+      "start": 2316.42,
+      "end": 2319.42,
+      "speaker": "Unknown",
+      "text": "We only had 40 minutes to discuss what we've been discussing."
+    },
+    {
+      "start": 2319.42,
+      "end": 2321.42,
+      "speaker": "Unknown",
+      "text": "I don't know how long that took."
+    },
+    {
+      "start": 2321.42,
+      "end": 2325.42,
+      "speaker": "Unknown",
+      "text": "I think we're pretty going in a clear direction now."
+    },
+    {
+      "start": 2325.42,
+      "end": 2328.42,
+      "speaker": "Unknown",
+      "text": "Is everyone happy?"
+    },
+    {
+      "start": 2328.42,
+      "end": 2330.42,
+      "speaker": "Unknown",
+      "text": "That's good."
+    },
+    {
+      "start": 2330.42,
+      "end": 2331.42,
+      "speaker": "Unknown",
+      "text": "Okay."
+    }
+  ],
+  "action_items": [],
+  "num_speakers": 4
+}

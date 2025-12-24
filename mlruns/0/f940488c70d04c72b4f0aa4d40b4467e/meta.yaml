@@ -1,0 +1,14 @@
+artifact_uri: file:///d:/AURA/mlruns/0/f940488c70d04c72b4f0aa4d40b4467e/artifacts
+end_time: 1762916248468
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f940488c70d04c72b4f0aa4d40b4467e
+run_name: models\bart-samsum-summarizer
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762889673779
+status: 3
+tags: []
+user_id: pavit

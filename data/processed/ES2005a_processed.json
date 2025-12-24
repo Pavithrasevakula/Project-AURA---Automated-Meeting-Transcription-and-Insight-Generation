@@ -1,0 +1,693 @@
+{
+  "meeting_id": "ES2005a",
+  "audio_path": "data\\raw\\ES2005a\\ES2005a.wav",
+  "whisper_transcript": " making a profit of 50 million euros. So it's going to have to be pretty out-candy. All your remote controls I use usually come with the television. Yeah, fairly basic. Yeah, I was thinking that as well. I think the only ones that I've seen that you buy are the sort of one for all type thing. Yeah, the Universal ones. So presumably that might be an idea too. But the source. 25 new lot of neat features. Yeah. Yeah, because I mean what? The 25 euros that's about 15 pounds or so. And that's quite a lot for a more control. Well, my first source would be most remote controls are grey or black as you said they come with a TV so it's normally just your basic grey black remote controls as a function. So maybe we could think about colour. That might make it a bit different from the rest at least. And as you say, we need to have some kind of gimmick. So I thought maybe something like if you lose it and you can whistle, you know that? Look at the key. Because we always lose our own egg char. Okay, let's go. Yeah, being as a marketing expert I would like to say like before deciding the cost of this remote control or and other things we must see the market potential for this product like what is the competition in the market? What are the available prices of the other remote controls in the prices? What specialty our remote controls are having? And how complicated it is to use this remote controls as compared to other remote controls available in the market? So before deciding or before finalizing this project we must discuss all these things. And apart from this, it should be having a good look also. Because people really like to play with it when they are watching movies or playing with or playing with their CD player, MP3 player like any electronic devices. They really want to have something good having a good design in their hands. So yes, all this. So we're looking for. What do we think the size would be for this? Sorry. Because as you add more buttons to their modes sometimes it gets so big and clunky. Yeah. There's like a hundred buttons on it. Or you could have a really small slim one but they can lose it easily. They need to lose it. Yeah. Kind of maybe more like a pda kind of just handhelds like or for a member who are trying to make it for 12 years or 50. Yeah. I wasn't thinking of the screen. I'm like I'm thinking of the screen. Well, we'll have to have an army in a half an hour. So we're still looking to a bit actually, no, well, I'll keep. So you do the looking around at other remote controls. Yes. If you could maybe come up with sort of shapes and suggested shades or whatever. And you could look into basically how it's made. I like how you make it all in one. How what sort of materials are available to you. Whatever. And obviously other instructions have come from the personal code. Right. Which are probably just dessert-wise. So you want me to look at shapes and everything. Shapes and colors. Okay. Basically how to make it attractive. Design. And you like it competition. Yeah. Do they? Go. Okay. So we have wait for emails. Okay. Okay. Gritty. And now that we'll get. Oh no. I'm sorry. Okay. We'll get warnings for next meetings as well. Okay. Cool. Okay. I show. I can't imagine these methods. I'm working with them. Okay. Fashioned out. Okay. Yeah. Oops. Yeah. Just do it. Okay. Let's go. I guess I'm really going to do it. Um. By the way. How likes it. Yeah, it is. What did you get then? I'm on the desktop. So if you minimize that one, I'll just click on the internet explorer. It should take you to our corporate website. Cool. Looks like we've done neat things. Space shuttles and trains. Coffee makers. Oh dear. I'm just meeting there. I'm just already. Once paid we are done. We justallas and trains\u2014",
+  "aligned_transcript": [
+    {
+      "start": 0.0,
+      "end": 2.8000000000000003,
+      "speaker": "SPEAKER_00",
+      "text": "making a profit of 50 million euros."
+    },
+    {
+      "start": 4.8,
+      "end": 7.36,
+      "speaker": "SPEAKER_00",
+      "text": "So it's going to have to be pretty out-candy."
+    },
+    {
+      "start": 7.36,
+      "end": 10.4,
+      "speaker": "SPEAKER_00",
+      "text": "All your remote controls I use usually come with the television."
+    },
+    {
+      "start": 10.88,
+      "end": 12.24,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, fairly basic."
+    },
+    {
+      "start": 13.68,
+      "end": 14.8,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, I was thinking that as well."
+    },
+    {
+      "start": 14.8,
+      "end": 20.080000000000002,
+      "speaker": "SPEAKER_00",
+      "text": "I think the only ones that I've seen that you buy are the sort of one for all type thing."
+    },
+    {
+      "start": 20.080000000000002,
+      "end": 21.68,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, the Universal ones."
+    },
+    {
+      "start": 22.400000000000002,
+      "end": 24.72,
+      "speaker": "SPEAKER_00",
+      "text": "So presumably that might be an idea too."
+    },
+    {
+      "start": 25.52,
+      "end": 26.72,
+      "speaker": "SPEAKER_00",
+      "text": "But the source."
+    },
+    {
+      "start": 26.72,
+      "end": 30.4,
+      "speaker": "SPEAKER_00",
+      "text": "25 new lot of neat features."
+    },
+    {
+      "start": 30.4,
+      "end": 30.88,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 30.88,
+      "end": 33.04,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, because I mean what?"
+    },
+    {
+      "start": 33.04,
+      "end": 37.44,
+      "speaker": "SPEAKER_00",
+      "text": "The 25 euros that's about 15 pounds or so."
+    },
+    {
+      "start": 38.56,
+      "end": 40.32,
+      "speaker": "SPEAKER_03",
+      "text": "And that's quite a lot for a more control."
+    },
+    {
+      "start": 43.04,
+      "end": 49.04,
+      "speaker": "SPEAKER_03",
+      "text": "Well, my first source would be most remote controls are grey or black as you said they come with a"
+    },
+    {
+      "start": 49.04,
+      "end": 52.879999999999995,
+      "speaker": "SPEAKER_03",
+      "text": "TV so it's normally just your basic grey black remote controls as a function."
+    },
+    {
+      "start": 52.88,
+      "end": 55.440000000000005,
+      "speaker": "SPEAKER_03",
+      "text": "So maybe we could think about colour."
+    },
+    {
+      "start": 56.480000000000004,
+      "end": 59.6,
+      "speaker": "SPEAKER_03",
+      "text": "That might make it a bit different from the rest at least."
+    },
+    {
+      "start": 61.6,
+      "end": 65.04,
+      "speaker": "SPEAKER_03",
+      "text": "And as you say, we need to have some kind of gimmick."
+    },
+    {
+      "start": 65.04,
+      "end": 71.12,
+      "speaker": "SPEAKER_02",
+      "text": "So I thought maybe something like if you lose it and you can whistle, you know that?"
+    },
+    {
+      "start": 71.12,
+      "end": 72.32000000000001,
+      "speaker": "SPEAKER_02",
+      "text": "Look at the key."
+    },
+    {
+      "start": 72.32000000000001,
+      "end": 73.92,
+      "speaker": "SPEAKER_02",
+      "text": "Because we always lose our own egg char."
+    },
+    {
+      "start": 74.56,
+      "end": 75.6,
+      "speaker": "SPEAKER_02",
+      "text": "Okay, let's go."
+    },
+    {
+      "start": 77.12,
+      "end": 81.84,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, being as a marketing expert I would like to say like"
+    },
+    {
+      "start": 82.8,
+      "end": 88.0,
+      "speaker": "SPEAKER_02",
+      "text": "before deciding the cost of this remote control or and other things we must see the market"
+    },
+    {
+      "start": 88.0,
+      "end": 91.84,
+      "speaker": "SPEAKER_02",
+      "text": "potential for this product like what is the competition in the market?"
+    },
+    {
+      "start": 91.84,
+      "end": 95.68,
+      "speaker": "SPEAKER_02",
+      "text": "What are the available prices of the other remote controls in the prices?"
+    },
+    {
+      "start": 95.68,
+      "end": 98.72,
+      "speaker": "SPEAKER_02",
+      "text": "What specialty our remote controls are having?"
+    },
+    {
+      "start": 99.44,
+      "end": 105.04,
+      "speaker": "SPEAKER_02",
+      "text": "And how complicated it is to use this remote controls as compared to other remote controls"
+    },
+    {
+      "start": 105.04,
+      "end": 106.72,
+      "speaker": "SPEAKER_02",
+      "text": "available in the market?"
+    },
+    {
+      "start": 106.72,
+      "end": 112.08,
+      "speaker": "SPEAKER_02",
+      "text": "So before deciding or before finalizing this project we must discuss all these things."
+    },
+    {
+      "start": 112.88,
+      "end": 117.52,
+      "speaker": "SPEAKER_02",
+      "text": "And apart from this, it should be having a good look also."
+    },
+    {
+      "start": 117.52,
+      "end": 122.32,
+      "speaker": "SPEAKER_02",
+      "text": "Because people really like to play with it when they are watching movies or playing with"
+    },
+    {
+      "start": 123.12,
+      "end": 127.52,
+      "speaker": "SPEAKER_00",
+      "text": "or playing with their CD player, MP3 player like any electronic devices."
+    },
+    {
+      "start": 127.52,
+      "end": 130.96,
+      "speaker": "SPEAKER_00",
+      "text": "They really want to have something good having a good design in their hands."
+    },
+    {
+      "start": 131.6,
+      "end": 133.44,
+      "speaker": "SPEAKER_03",
+      "text": "So yes, all this."
+    },
+    {
+      "start": 134.07999999999998,
+      "end": 136.0,
+      "speaker": "SPEAKER_03",
+      "text": "So we're looking for."
+    },
+    {
+      "start": 139.76,
+      "end": 141.6,
+      "speaker": "SPEAKER_00",
+      "text": "What do we think the size would be for this?"
+    },
+    {
+      "start": 143.84,
+      "end": 144.24,
+      "speaker": "SPEAKER_03",
+      "text": "Sorry."
+    },
+    {
+      "start": 144.24,
+      "end": 148.88,
+      "speaker": "SPEAKER_00",
+      "text": "Because as you add more buttons to their modes sometimes it gets so big and clunky."
+    },
+    {
+      "start": 148.88,
+      "end": 149.35999999999999,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 149.35999999999999,
+      "end": 150.64,
+      "speaker": "SPEAKER_00",
+      "text": "There's like a hundred buttons on it."
+    },
+    {
+      "start": 151.28,
+      "end": 154.0,
+      "speaker": "SPEAKER_00",
+      "text": "Or you could have a really small slim one but they can lose it easily."
+    },
+    {
+      "start": 154.0,
+      "end": 154.8,
+      "speaker": "SPEAKER_00",
+      "text": "They need to lose it."
+    },
+    {
+      "start": 154.8,
+      "end": 155.68,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 155.68,
+      "end": 161.44,
+      "speaker": "SPEAKER_00",
+      "text": "Kind of maybe more like a pda kind of just handhelds like"
+    },
+    {
+      "start": 162.4,
+      "end": 167.2,
+      "speaker": "SPEAKER_00",
+      "text": "or for a member who are trying to make it for 12 years or 50."
+    },
+    {
+      "start": 167.2,
+      "end": 168.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 168.0,
+      "end": 170.0,
+      "speaker": "SPEAKER_00",
+      "text": "I wasn't thinking of the screen."
+    },
+    {
+      "start": 170.0,
+      "end": 170.72,
+      "speaker": "SPEAKER_00",
+      "text": "I'm like I'm thinking of the screen."
+    },
+    {
+      "start": 170.72,
+      "end": 175.44,
+      "speaker": "SPEAKER_00",
+      "text": "Well, we'll have to have an army in a half an hour."
+    },
+    {
+      "start": 175.44,
+      "end": 182.8,
+      "speaker": "SPEAKER_00",
+      "text": "So we're still looking to a bit actually, no, well, I'll keep."
+    },
+    {
+      "start": 182.8,
+      "end": 186.48,
+      "speaker": "SPEAKER_00",
+      "text": "So you do the looking around at other remote controls."
+    },
+    {
+      "start": 186.48,
+      "end": 187.12,
+      "speaker": "SPEAKER_00",
+      "text": "Yes."
+    },
+    {
+      "start": 187.84,
+      "end": 193.68,
+      "speaker": "SPEAKER_00",
+      "text": "If you could maybe come up with sort of shapes and suggested shades or whatever."
+    },
+    {
+      "start": 194.64000000000001,
+      "end": 204.0,
+      "speaker": "SPEAKER_01",
+      "text": "And you could look into basically how it's made."
+    },
+    {
+      "start": 204.0,
+      "end": 206.32,
+      "speaker": "SPEAKER_01",
+      "text": "I like how you make it all in one."
+    },
+    {
+      "start": 206.32,
+      "end": 209.52,
+      "speaker": "SPEAKER_00",
+      "text": "How what sort of materials are available to you."
+    },
+    {
+      "start": 209.52,
+      "end": 209.84,
+      "speaker": "SPEAKER_00",
+      "text": "Whatever."
+    },
+    {
+      "start": 210.4,
+      "end": 214.08,
+      "speaker": "SPEAKER_00",
+      "text": "And obviously other instructions have come from the personal code."
+    },
+    {
+      "start": 214.72,
+      "end": 215.52,
+      "speaker": "SPEAKER_01",
+      "text": "Right."
+    },
+    {
+      "start": 215.60000000000002,
+      "end": 217.52,
+      "speaker": "SPEAKER_01",
+      "text": "Which are probably just dessert-wise."
+    },
+    {
+      "start": 217.52,
+      "end": 219.28,
+      "speaker": "SPEAKER_01",
+      "text": "So you want me to look at shapes and everything."
+    },
+    {
+      "start": 219.28,
+      "end": 220.4,
+      "speaker": "SPEAKER_00",
+      "text": "Shapes and colors."
+    },
+    {
+      "start": 220.4,
+      "end": 220.88000000000002,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 221.92000000000002,
+      "end": 223.76000000000002,
+      "speaker": "SPEAKER_00",
+      "text": "Basically how to make it attractive."
+    },
+    {
+      "start": 225.92000000000002,
+      "end": 226.4,
+      "speaker": "SPEAKER_01",
+      "text": "Design."
+    },
+    {
+      "start": 228.88,
+      "end": 230.72,
+      "speaker": "SPEAKER_01",
+      "text": "And you like it competition."
+    },
+    {
+      "start": 230.72,
+      "end": 231.20000000000002,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah."
+    },
+    {
+      "start": 231.60000000000002,
+      "end": 232.0,
+      "speaker": "SPEAKER_01",
+      "text": "Do they?"
+    },
+    {
+      "start": 234.56,
+      "end": 234.8,
+      "speaker": "SPEAKER_01",
+      "text": "Go."
+    },
+    {
+      "start": 234.8,
+      "end": 236.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 237.28,
+      "end": 240.64000000000001,
+      "speaker": "SPEAKER_01",
+      "text": "So we have wait for emails."
+    },
+    {
+      "start": 276.47999999999996,
+      "end": 277.52,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 279.52,
+      "end": 279.84,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 279.84,
+      "end": 280.15999999999997,
+      "speaker": "SPEAKER_01",
+      "text": "Gritty."
+    },
+    {
+      "start": 281.84,
+      "end": 283.03999999999996,
+      "speaker": "SPEAKER_00",
+      "text": "And now that we'll get."
+    },
+    {
+      "start": 283.76,
+      "end": 284.24,
+      "speaker": "SPEAKER_00",
+      "text": "Oh no."
+    },
+    {
+      "start": 284.24,
+      "end": 285.2,
+      "speaker": "SPEAKER_01",
+      "text": "I'm sorry."
+    },
+    {
+      "start": 285.2,
+      "end": 286.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 286.0,
+      "end": 288.79999999999995,
+      "speaker": "SPEAKER_01",
+      "text": "We'll get warnings for next meetings as well."
+    },
+    {
+      "start": 289.84,
+      "end": 290.15999999999997,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 290.15999999999997,
+      "end": 290.47999999999996,
+      "speaker": "Unknown",
+      "text": "Cool."
+    },
+    {
+      "start": 291.91999999999996,
+      "end": 292.32,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 293.59999999999997,
+      "end": 294.71999999999997,
+      "speaker": "Unknown",
+      "text": "I show."
+    },
+    {
+      "start": 294.96,
+      "end": 296.88,
+      "speaker": "Unknown",
+      "text": "I can't imagine these methods."
+    },
+    {
+      "start": 296.88,
+      "end": 298.15999999999997,
+      "speaker": "Unknown",
+      "text": "I'm working with them."
+    },
+    {
+      "start": 300.32,
+      "end": 300.56,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 302.4,
+      "end": 303.59999999999997,
+      "speaker": "Unknown",
+      "text": "Fashioned out."
+    },
+    {
+      "start": 305.59999999999997,
+      "end": 306.4,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 310.4,
+      "end": 310.64,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 312.88,
+      "end": 313.12,
+      "speaker": "Unknown",
+      "text": "Oops."
+    },
+    {
+      "start": 319.44,
+      "end": 319.91999999999996,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 323.84,
+      "end": 324.64,
+      "speaker": "Unknown",
+      "text": "Just do it."
+    },
+    {
+      "start": 326.79999999999995,
+      "end": 327.28,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 327.28,
+      "end": 327.84,
+      "speaker": "Unknown",
+      "text": "Let's go."
+    },
+    {
+      "start": 329.59999999999997,
+      "end": 331.28,
+      "speaker": "Unknown",
+      "text": "I guess I'm really going to do it."
+    },
+    {
+      "start": 365.68,
+      "end": 366.64,
+      "speaker": "Unknown",
+      "text": "Um."
+    },
+    {
+      "start": 389.68,
+      "end": 390.47999999999996,
+      "speaker": "Unknown",
+      "text": "By the way."
+    },
+    {
+      "start": 391.91999999999996,
+      "end": 392.64,
+      "speaker": "Unknown",
+      "text": "How likes it."
+    },
+    {
+      "start": 392.64,
+      "end": 393.76,
+      "speaker": "Unknown",
+      "text": "Yeah, it is."
+    },
+    {
+      "start": 395.52,
+      "end": 419.76,
+      "speaker": "Unknown",
+      "text": "What did you get then?"
+    },
+    {
+      "start": 419.76,
+      "end": 421.76,
+      "speaker": "Unknown",
+      "text": "I'm on the desktop."
+    },
+    {
+      "start": 421.76,
+      "end": 426.76,
+      "speaker": "Unknown",
+      "text": "So if you minimize that one, I'll just click on the internet explorer."
+    },
+    {
+      "start": 426.76,
+      "end": 429.76,
+      "speaker": "Unknown",
+      "text": "It should take you to our corporate website."
+    },
+    {
+      "start": 429.76,
+      "end": 431.76,
+      "speaker": "Unknown",
+      "text": "Cool."
+    },
+    {
+      "start": 431.76,
+      "end": 433.76,
+      "speaker": "Unknown",
+      "text": "Looks like we've done neat things."
+    },
+    {
+      "start": 433.76,
+      "end": 435.76,
+      "speaker": "Unknown",
+      "text": "Space shuttles and trains."
+    },
+    {
+      "start": 435.76,
+      "end": 438.76,
+      "speaker": "Unknown",
+      "text": "Coffee makers."
+    },
+    {
+      "start": 438.76,
+      "end": 439.76,
+      "speaker": "Unknown",
+      "text": "Oh dear."
+    },
+    {
+      "start": 439.76,
+      "end": 441.76,
+      "speaker": "Unknown",
+      "text": "I'm just meeting there."
+    },
+    {
+      "start": 441.76,
+      "end": 443.76,
+      "speaker": "Unknown",
+      "text": "I'm just already."
+    },
+    {
+      "start": 449.76,
+      "end": 459.76,
+      "speaker": "Unknown",
+      "text": "Once paid we are done."
+    },
+    {
+      "start": 459.76,
+      "end": 469.71999999999997,
+      "speaker": "Unknown",
+      "text": "We justallas and trains\u2014"
+    }
+  ],
+  "action_items": [],
+  "num_speakers": 4
+}

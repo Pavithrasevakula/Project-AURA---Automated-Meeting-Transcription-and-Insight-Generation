@@ -1,0 +1,3713 @@
+{
+  "meeting_id": "ES2002b",
+  "audio_path": "data\\raw\\ES2002b\\ES2002b.wav",
+  "whisper_transcript": " Oh yes, I forgot about that. Okay. So, all right now. Okay. That's cool. Someone turned these on. Sorry? Did someone turn these on? Great. Okay, everybody, I'll start the meeting. Okay, we've got half an hour for this one. To discuss the functional design. Thanks. Already to go. Okay. So, hopefully, it was been working away. And I've put the minutes of the last meeting in the project folder. So, I guess just to recap on what we did last time. I've gotten each other a little bit and I've got familiar with all the equipment. And started to discuss a bit about the project. You've caused why it's so much money we had to spend. I just want to tell you that we have three new requirements. Which is the first one. Is that the company has decided that teletext is outdated because of how popular the internet is. Nobody uses teletext very much anymore. So, we don't really need to consider that in the functionality of the remote control. They've also suggested that we only use the remote control to control the television. Not the VCR or DVD or anything else. I think the worry is that if the project becomes too complex, it will affect how long it takes us to get it into production the time to market. So, we're just going to keep it simple and it will just control the TV. And the other thing was that the company wants the corporate color and slogan to be implemented in the new design. I'm not entirely sure what the corporate color is. It might be yellow because there seems to be a lot of yellow everywhere. And the slogan like the actual written slogan or just to embody the idea of the slogan? Well, that's the thing. I'm not sure. Because on the company website, what does it say? That's putting the fashion in electronics. Yeah, I mean, do they... is that something they want to actually written on? Because it's quite long. Or, yeah, just the idea that I'm not sure. Is that something we can discuss as well? So, there's the three things. It's not to worry about teletext only control the TV and incorporate the color and slogan of the company. So, is everybody okay with any of that? Or do you want me to recap at all? That time for presentations and he would like to go first. I'll go first. Okay, cool. All right, can I still listen to the back of your laptop? Oh, yeah, of course. Go ahead. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. So, the technical function design. Right, I'm to do the design. I have... I've had a look on mine. I've had a look at the homepage, which is given a Samsung Association from PBS products. I've had a look at the PBS products to see what they offer. And I would like to ask you guys for your ideas about the design at the end of the meeting. Unfortunately, we're not allowed to talk outside the meeting. Okay. I'll have a look at the existing products. I found out that it tends to come into two extremes. There's either a very complicated one that's got lots of buttons, lots of colors, very confusing. You don't know what you're doing. In that case, the labeling tends to be very bad. There's an example of the end. I'll show you now. There's an ATM button there and there. This one's broke. Sorry. That one's broke. And it doesn't really tell you what it does. I'm not sure if you had a look at the other control on that example. It's a very simple one. It's got only the basic functions. But the same size as the hard to use one. And it's a bit clunky. It's very big and not very much used for either buttons. And it's very hard to access the advanced functions. There's nothing, for instance, for a slow motion button. My own preference is I prefer the clunky one. It's very easy to use. But it does like the advanced functions, which I quite like having on the controls. So I believe that the advanced functions should maybe be hidden in the drawer. I don't know if it could open the bottom of it. I've got few references. I'm not sure how long we'll go. Why would we come to chat away for five minutes or so, I think? At most, it's a couple of minutes anyway. Yeah, a lot of what I've read and prepared for this meeting fits in really closely with what Craig's just gone over. So in part, I could give you some of my personal preferences, but I could also add some to this, which is just about market research. But anyway, we'll stick to your area. The clunky one is the one in the right. Clunky in what sense? Like heavier, larger? I think it's supposed to be the same size, but it's got much fewer buttons. It's ISIS, it's more spread out of bacon. Yeah. You get the idea of this size. Yeah, got very few buttons on it. Sure. Well, I think, to that other point, I mean, the one on the left looks quite complicated. It's not PRG, PR OG thing. It's incredibly confusing. So, see why you might prefer the simpler design, but yeah, you don't want to lose sight on what it does. So maybe, you know, you get a lot of remote controls where you kind of feel the thing open. I think that's a good idea. I think it's a good idea. Do we have any functions that we'd want on it? So far, I've got an island off, so it's the channel up and down, and the volume up and down. It's the very basic you can use by TV. Uh-huh. And then actual numbers for channels as well, yeah. You see that's how the required one are requested one. Which was that? The channels, like the numbers. The numbers are the up, yeah. But I would say that's required. I mean, there's no way anybody's going to buy a remote control these days, so if she can't actually get into TV select channels, I mean, would anybody disagree with that? Um, what else? Uh, so don't need to worry about teletext, don't need to worry about PCR. Uh, any kind of like display controls at all? Do you think we need to worry about, you know, like brightness and contrast? Well, I think, essentially what we're doing right now is we're categorizing. We're saying, well, we want this to be a product that offers all the sort of more tricky features, but we want them to be in another area. Is that right? Is that what we're doing? We're kind of like sorting them. Or we actually eliminating things we just don't want the product to have. I think are you, are you moving kind of thinking what we absolutely have to have and what would be nice? To start with, um, to our bit, both. Um, we need to find the exact that we have to have. Um, not that we can add things at the possible. Okay. Right. Well, do you want to maybe just at this point decide on what we absolutely must have as a function of this? Um, so so far, just to recap, we've got volume and channel control. One in general and skipped certain channels with the numbers. Right. Okay. Um, Well, one one way I would look at this, um, be that we approach the different controls in terms of, um, like control types so that for the user, it's very clear what they want to do, where they go. Um, and also think maybe a little bit about what we just want to be easily accessible. For example, if we had audio controls, those could be something people set up very rarely. Maybe they're, they're, they're in a little area, but covered up. Um, things like channel and volume, um, are used all the time. So we just have them right out on top, um, very, just very sort of self explanatory. Um, so maybe we need to think about having three or more groupings of controls, you know, like one which are just the, the habitual ones that should be right within your natural grip and others that are, also available and then others that are concealed. Okay. Um, we're just to wrap up quickly on this little section. I think it's lost. Um, do you think maybe that's the only kind of, uh, essential requirements and there may be just things that would be nice if it could do, would be things like audio, set up and display, set up and things like that, maybe like a mute button. That's really saying any of the infant data that at all? No. Okay. Right. Um, okay, if we can move on to the next presentation then please. Sure. Um, can this, can this reach, can this plug come across? Probably not actually. So why don't I just pick up and. Yeah. Yeah. Yeah. Yeah. Um, can you go behind me? It's complicated. I'm all in the line. Everything was wireless in it. Okay. Right. Um, so I can, I can say already, I don't know whether this is for good or for bad, but there'll be a lot of kind of redundancy in the, in the issues and the. Oh, like overlap between what you said. Oh, well, you know, it's not necessarily a bad thing, but what I've already started doing is created a slide in my presentation here. Um, so that we kind of think what's the cumulative effect of what we've taken from your ideas and, and mine because certainly I have a hard time separating, separating things completely. I'm hard to know what you're just told me where you've just told me impacts a lot on what, um, like market research that I've been. So how do I, how do I get this up? I put, yeah, I put function in F8. Okay. Right. So. F8. Oh, and I think. Okay. Okay. Okay. Again, the way in the back might be this. Okay. Oh, here we go. Okay. Okay. Just before I bring this up, what I'll just say is, um, what I've, what I've done is tried to collect some information so that I can then relay this to you guys so that it's now becomes a collective thing. And then kind of lead us in the direction of deciding, okay, what, what are our options? What should we decide? And do you know what I mean? So. Um, okay. Okay. Right. Can you? Okay. Okay. All right. Okay. So, um, something sense. What I basically, God, is I've just looked into some information and sort of tried to think about how we could review it. Now we could, and what kind of decisions we could take away from it. And then maybe by the end of just looking at some of these things, we can think about what are our priorities. Because certainly there's lots of different information to go through. So, um, I'm thinking here about primarily about customer needs that we start with the customer and what they want and what are issues with, um, existing products. I just think about trends and also about trying to connect that as you see with the company vision, which is about fashion and electronics. Um, and then as I say, we'd like to prioritize our design features from this. Okay. Um, so this is what I've found here. A lot of this is new to me. So we'll just read two together. Um, users dislike the look and feel of current remote control. So, if I find them ugly, most people find them ugly. The vast majority would spend more money for it to look fancy as well. We'll see later, vast majority people would spend more money for slightly more intuitive controls such as voice recognition. Okay. I'm going to look at that in a second. Most people use only a very slim portion of all the controls. So I guess what we're looking at here is people want this technology. They tend to use the most simple controls and overall they find remote controls to be something they don't, doesn't really appeal to them. So I think what we're doing is we're trying to take like, for me this is sort of like three different, different, um, inspirations. One is that we want something that's high tech, but we want it to seem easy. And in spite of the primitive side of it and the very high tech side, we want it to just be an appealing piece of equipment in people's hand. Frustrations, they get lost a lot as it came up in our last meeting. Takes time to learn how to use them. This is why I mentioned Craig was showing us some ideas that we actually try and group control. It doesn't just look like a big panel, kind of like when you look at, you know, a new computer keyboard or something that it's quite explanatory. If you want audio, if you want visual, and you have those. And I will admit I don't know what RSI stands for. What headed Australian. Is installing the remote control from the network people? No, that did not come up at all. So here, here's another, sort of a review here of the main things I also found that most people would adults at least would pay more for voice recognition. Now, apparently we do have access to all the tech cutting edge technology and remote control. So I don't know if that's possible. We might consider getting into it. And again, here as we sort of move. We sort of think about how we want to sell and market this. I think a recurring theme here is the company wants us to make something that's fashionable and sleek and trendy. People additionally aren't liking the appearance of their products. So we want to think about as we take all the techy features, how we can put that into a unit which people like. They like the aesthetics and the ergonomics. Once and yet looks good and is easy to use. Big priorities. Yeah, so you know, just looking at what Craig. Craig's ideas there sort of tell me that maybe what we want to do is try and. Separate the different things that we want to include in this. If we do say, well, we want there to be all the technology, what we try and make that almost be like optional technology. Like I find a lot of TVs these days, something really nice about them is. If you want to just turn them on and off you can. But they have little panels where you click and there's just like tons of features. So we want to grip all the different kind of types of functions together. You know, that's. That's sort of. But I. I hope here is that I'm putting out this information so we can then say, okay, well, how do we collectively move on with that? I haven't brought out one specific marketing idea, although my sense is that what we should try and think about is what are the current trends and materials and shapes and styles and then use that but not let that. Confine us technologically. Right. All right. Any comments on all of that? Well, one of the things that we have to decide on by the end of the meeting is who we're going to be. Who's our target audience or target market? Yeah. So if we want something that looks good and it's easy to use but has is fairly powerful product, whatever, who do we really want to aim that out? Okay. Where's the money? Yeah, who would have the money to spend? If like 25 euro is our selling price and you can imagine, well, I don't I'm not really sure how much that would retail at. But you want somebody who's not going to just use the remote that comes with their tally, I suppose they're going to actually go out and buy one. So who do you think we're aiming this up? I think it'll be the mid-range to the high end market in terms of people because 25 euros for remote. How much is that? About 16-17 pounds I think? Is that a lot of money to buy an extra remote for a remote? Okay. So maybe not the high end range but maybe middle, middle upish. Okay. I know. You know how much? I don't know, I guess you'd be worth. Ten. Ten. Like a simple replacement. I mean, if you've lost your remote and the first thing you just want to go on yet. This kind of touches on your comments, David. These are the age groups which we have information on. And these are, this is a table of what people would pay more for a certain feature. Just give us a rough idea of where the will to spend money on TV equipment is. Mostly focused around the 25 age group. Yeah. So do you think we're aiming at a fairly young market then? Sort of young professional. Yeah. Okay. Do you think then voice recognition is something we should be able to do? Yes. It does fit with the market that we're sort of identifying. In terms of that. I think we are going to have to narrow it down. So let's target these people and give them what they want. Because you know, it needs to be some kind of selling point to it. So anybody who has a certain kind of talent or talent or talent, is going to be able to do something that's really difficult to do. And you know, if you're going to have to get a certain amount of money, then you're going to have to get a certain amount of money. So selling point to it. So anybody, anything to add just kind of young professionals, like if we are going to include speech recognition, it's kind of between 15 and 35. It seems to be like a really high response to that. So we could say that was our target. Five to 35 is fair to add that in. Yeah. Because that's more than half a group of people who are willing to eat at least five years. Okay, so 15 to 35 look fairly young. Yeah. You know, they have a bit of expandable income to spend on this sort of thing. I think perhaps that age group is significant as well. Because those are people who use the computer, who are familiar with computers in their everyday work. I think people who are baby books. I wouldn't say 35, but people are on a foundation above now, would not be so dependent and reliant on it. They're mobile phone or something like that. So people who are gadgety, right? Yeah. Growing up used to, you know, in schools and universities, and they got into their working life. Yeah. So the notch not shy away from something quite high tech. That's a good point. Okay. So, so, shall we make the decision to include speech recognition? If we can. If we can. I think one thing we should try not to avoid is not to say we have to use speech recognition right now. Okay. Why is that? Based on what you've got everybody saying that you want something simple, you want basic stuff, and you want something that's easy to use speech recognition might not be the simplest thing. Right. Okay. Could it be an on-off thing? Like, if you want it. We can act today and deactivate it. Yeah. We're kind of locked ourselves into a particular kind of technology. Yeah. Other than focusing on exactly what other features that we're going to say. Okay. Sure. Say, speech recognition is good for this. Speech recognition is not good for this. Sure. I suggest that we think about speech recognition. Sure. It's something that can be used to fulfill our functions. Uh-huh. And then, you know, the day we don't look at the technology, we'll get the function first. Okay. Okay. Well, do you want to give us your presentation, and then we can... I don't mind if you need good ideas, set all deliver our presentations and then discuss, but this is a hybrid. Good to get ideas out while the direction mind. Exactly. And suddenly it's just occurred to me as well as if we make it speech recognition. Speech recognition, if we incorporate speech recognition, that's appealing to people, maybe with physical disability as well. Yeah. And not losing, and also it helps in terms of people not losing this, you know, they're saying, oh, I lose it in the couch. Yeah. Like, we're kind of... We're sort of getting into here as mating different design features together. Okay. One problem is speech recognition is, I've actually seen one of them used, and the technology it was in that one wasn't particularly amazing. So you end up yelling control for hours, scratching all up. I really have seen one before. Do you think maybe we need, like, further advances in that kind of area until it's worthwhile to incorporate it? It could probably be quite expensive to... Of course, yes. There you go. Nice. Well, this is just the working design. Well, this is just how I would go about it. I guess I try to define what we're doing now. We're trying to define what we're trying to get done. I think in a practical way, we kind of know what it is. We've used it with the familiar with it, but we can't... If we have a narrowed down exactly what are the things we're trying to fulfill, like, design the basics. I think back in the back of our minds, we know what the basics are. This is a change channel, just a change volume, but in specific swear... Which one of the basics are you trying to target? Are there certain parts of the basics that are more important or less important than the basics? I mean, the idea is just to get everybody to... I usually have a design as a basic. So, you know, things that just start everything going. But I guess everybody does have some ideas and I think you can use that. Okay, this finding thing is a little bit confusing, so I'll go into the diagram. It just explains how the process goes through. From the basic technology point of view, the basic steps that you need in the diagram, this, like, copy works better. Okay, you need some power source, the battery is on the computer. And that power source is important because it ties you down to how long the device will last. It ties you down perhaps a bit later on in terms of technologies. How far you can transmit the signal or the complexity of the functions that you want. Like, for example, voice recognition, right? That might be constrained because you might need to power a microphone, or you might need to power other things, and that's one perhaps constraint. Okay, the basic thing is, there's a user interface where people punch a button or talk into it or smile to it, blink their eyes, whatever. And that picks up an input from the user. A series of logic has to decide what the user is telling the device, and the device has to, based on push button A, so I would do something with button A to maybe button A as a power button. And then it needs to be able to send this signal to the device itself, which is the receiver here. I think that's good. It's fairly general. And I guess the purpose of this is also not to restrict you. In the way you're thinking like voice recognition, that if it's something which is important, then we just add more power. Rather than having a thing that we don't have enough power, so it's not going to be constrained in that sense. But these are, you know, the needs, what? Okay. So I guess the rest of it, I think we should maybe want to go back to what the functions are. I think that's one of the most difficult. Well, do you want to finish up your presentation? Are you all done? Oh, it's just putting the rest of it into words, but it's essentially something you have a time later. Okay. So, like on the, I mean, since we're on the topic of the technology, are there any like what are our options? What's what is in? Is this the only way that we go about it? Are there other? These on technology options in that sense, this is just the basic principle of principles and basic components that I need it. For example, if you needed, if needed to add a voice recognition, the user interface would be spoken down more than that. So it's just how we're kind of modularizing the whole thing. So each component represents one function. But I think the basic functions are the logic, the transmitter, and the receiver, and the power are things that you won't have to care about. And those are things that, based on what your user interface requires, they will add more functionality to it. There might be one other consideration which would be the transmission between the remote control and the TV, for example. Okay. Are we going to restrict ourselves to using the traditional technologies and then the data? Okay. Because that's something you need to actually be physically pointing to. Right. Well, a way that was expressed in the new requirements was that if we made this too complex, it would affect how long it took us to get this to market. As a suspect, it might be a good idea to restrict our kind of creative influence on this on the user interface and not worry so much about how we transmit it. Because I mean, it's tried and tested and for add. There might be a little problem with the transmission. In particular, right now, since we're talking about voice recognition. If somebody's going to talk to the device, you really want them to hold it to them. You may not require that. You know, it's something very natural, I guess, to hold it, signal to the user and push a button maybe to start talking about it. Then you need to send a signal out. So if you're using infrared, the line of sight, I'll say the TV is at that chair and I'm standing in front of here and I'm transmitting it to you. I'll block it. Okay. So in that sense, there's not really a restriction, but there's something you may have to think about later on in the process. Okay. And just a clarification before we finish this, is our controller, have the option of being on a standard frequency as all of the other equipment so that the one controller can control several pieces of equipment? Specific information, but I think that one indication of infrared means that you just target an individual device. Yeah. Because infrared is something you should have been having. Well, we've in the new requirements spec, they said just to focus on a TV, so that's what we should do for now, I think. Something I was wondering about with the power, is it worth considering having a charging unit as opposed to just regular batteries? I mean, is that something really want to go into to think or should we just consider running on regular batteries? From the component point of view, there's added complexity. Uh-huh. You add cost to it. Uh-huh. And then there should probably be the fact that you need another physical component, you need a docking cradle. Yeah. Put it into charge. Okay. You need to get the user to plug it in. Okay, so. Most users already use the right of buying batteries and putting it into the solar panel. Unless the controller is going to consume a lot of batteries, like, it's going to run through like, the batteries a month, then I don't think you charge about something. Okay, so just stick to regular, okay. Um, right. So, busy, the, um, I'm just going to just recap what I said at the start was that, um, the, the whole point of this meeting was to absolutely finalize who we're going to aim this at. And what exactly the product is going to do. So, um, just to recap on, are we all happy about the idea of, um, aiming the product at, um, the 15 to 35. Yeah. Um, and also the, the, the actual functions of what it's going to do, do you want to recap on that Craig? Um, I think we used to say that it was going to be the most basic stuff possible. Um, on and off, up and down channel, up and down volume. And skip to the channel. Okay. Is it going to include any of the, uh, more advanced features? Are we going to eliminate those? Um, I think we can include you, but apart from that, um, I think you just go for the simplest. Okay. Is it, is it, is it, is it not an option still that we include some things just as a sort of under, like sort of under a door? Yeah, it's as optional function. What, what I might be a bit worried about is if someone was had previously developed habits of expecting to control surround sound or this and that with their controller. And then, and then they, you know, they get ours. It doesn't, it doesn't have that. I don't know if that'd be a problem. Another thing that you're saying about tele guys and people, maybe I could suggest to be big and bad news, be simple categories. Yeah. One would be audio control. One would be video control. Okay. You know, the device, um, this may not met very well to advanced functionality, especially. But I think that, um, from a manufacturer, a point of view, a person designing the device, but I think from the point of view of a person using it, by, you know, a TV or something they see and something they hear, um, and something they do, but those things do, like, turn it on and turn it off. Yeah. Yeah. So what we could have is like two buckets, where you could scroll things into, like, if you want this feature, that's where it ends. Yeah. And then from there, this item is basic, but non basic. Okay, okay. Okay. Okay. Um, okay. Well, I've got a kind of got five minutes to wrap up now. And next thing we're doing seven months. And then we're going to have 30 minutes of working on the next stage. Um, so I'll be pulling the minutes of this, uh, this meeting into the project documents folder. Um, so, uh, I guess just to, just to confirm that we need to be able to do this. Um, so, uh, I guess just to confirm that we know what we're doing in the next, well, in the 30 minutes after lunch anyway. Um, for, uh, our industrial designer, you're going to be thinking about the components concept, um, user-in-fist designer. You're going to be thinking about our user interface and marketing. You're going to be thinking what trend watching, um, and you'll all get specific instructions as well. So, um, I know just, just to ask now if you've got anything else you thought about while we've been talking. And do you want to start with David, then I'll just say it all. No, okay. Um, yeah, just, I just wanted to ask then before we wrap up, should we agree for sake of, um, sort of clarity and when we, when we resume that we'll use this idea, David's proposal, we think of these three sort of buckets. Yeah, yeah, I think that's definitely a good idea. Okay, we're talking about this. Uh-huh. Yeah. Okay, great. Just about the three buckets. Um, what would go on there to device functions one? Um, things like on-off. Because they don't have anything to do with what you see. Yeah. I mean, in terms of picture and the entertainment value. Okay. So, uh, in, in channel. In channel. Because the on-off also goes, you know, like on off like power, not on off sound. Yeah. Although you don't turn off some stereo on your TV, but, um, you might want to, you know, turn off the sound so you want to pick up the phone and mute button. Okay. You have, you have a choice of putting it onto, um, others or device. Device is basically anything which we can't categorize. Okay, so you're going to have, um, audio, which is going to be like, you know, your bass settings and actual volume. I think to do with what you hear, right? Okay. Okay. And then visual. There's anything that you can see. Okay. So brightness, contrast, things like that. And then just actual device things like what channel you're watching, training on and off. Stuff like that. Okay. Um, I suppose quite likely what would happen is in the device category, there might be some which are just like the habitual standard and then others which are maybe a bit more random, which we can go other place to push. Okay. Somewhere there. Okay. Even if it doesn't matter very clearly what happens is that people at least have some in their mind. It's easy to use. I think that's one thing that, um, and I guess from the corner point of view, as well. Okay. Okay. Okay. Um, so yeah, I guess just things to think about are, you know, like the fact that's got to look good because if you were it were, you know, targeting this up. Um, something maybe kind of quirky and design, maybe make it kind of ergonomic kind of to hold, you know, things like that. Um, so I guess, I guess that's it. Right. The meeting over. Woohoo. Yes. Now we get to go find out what was picked up for lunch for us. Yes. Okay. You You You",
+  "aligned_transcript": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "speaker": "SPEAKER_00",
+      "text": "Oh yes, I forgot about that."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 8.0,
+      "end": 15.0,
+      "speaker": "SPEAKER_01",
+      "text": "So, all right now."
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "speaker": "SPEAKER_01",
+      "text": "That's cool."
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "speaker": "SPEAKER_01",
+      "text": "Someone turned these on."
+    },
+    {
+      "start": 18.0,
+      "end": 19.0,
+      "speaker": "SPEAKER_01",
+      "text": "Sorry?"
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "speaker": "SPEAKER_01",
+      "text": "Did someone turn these on?"
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "speaker": "SPEAKER_00",
+      "text": "Great."
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay, everybody, I'll start the meeting."
+    },
+    {
+      "start": 24.0,
+      "end": 27.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay, we've got half an hour for this one."
+    },
+    {
+      "start": 27.0,
+      "end": 34.0,
+      "speaker": "SPEAKER_01",
+      "text": "To discuss the functional design."
+    },
+    {
+      "start": 34.0,
+      "end": 35.0,
+      "speaker": "SPEAKER_01",
+      "text": "Thanks."
+    },
+    {
+      "start": 35.0,
+      "end": 36.0,
+      "speaker": "SPEAKER_01",
+      "text": "Already to go."
+    },
+    {
+      "start": 36.0,
+      "end": 37.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 37.0,
+      "end": 40.0,
+      "speaker": "SPEAKER_01",
+      "text": "So, hopefully, it was been working away."
+    },
+    {
+      "start": 40.0,
+      "end": 45.0,
+      "speaker": "SPEAKER_01",
+      "text": "And I've put the minutes of the last meeting in the project folder."
+    },
+    {
+      "start": 45.0,
+      "end": 51.0,
+      "speaker": "SPEAKER_01",
+      "text": "So, I guess just to recap on what we did last time."
+    },
+    {
+      "start": 51.0,
+      "end": 56.0,
+      "speaker": "SPEAKER_01",
+      "text": "I've gotten each other a little bit and I've got familiar with all the equipment."
+    },
+    {
+      "start": 56.0,
+      "end": 60.0,
+      "speaker": "SPEAKER_01",
+      "text": "And started to discuss a bit about the project."
+    },
+    {
+      "start": 60.0,
+      "end": 64.0,
+      "speaker": "SPEAKER_01",
+      "text": "You've caused why it's so much money we had to spend."
+    },
+    {
+      "start": 86.0,
+      "end": 104.0,
+      "speaker": "SPEAKER_01",
+      "text": "I just want to tell you that we have three new requirements."
+    },
+    {
+      "start": 104.0,
+      "end": 107.0,
+      "speaker": "SPEAKER_01",
+      "text": "Which is the first one."
+    },
+    {
+      "start": 107.0,
+      "end": 114.0,
+      "speaker": "SPEAKER_01",
+      "text": "Is that the company has decided that teletext is outdated because of how popular the internet is."
+    },
+    {
+      "start": 115.0,
+      "end": 117.0,
+      "speaker": "SPEAKER_01",
+      "text": "Nobody uses teletext very much anymore."
+    },
+    {
+      "start": 117.0,
+      "end": 122.0,
+      "speaker": "SPEAKER_01",
+      "text": "So, we don't really need to consider that in the functionality of the remote control."
+    },
+    {
+      "start": 122.0,
+      "end": 128.0,
+      "speaker": "SPEAKER_01",
+      "text": "They've also suggested that we only use the remote control to control the television."
+    },
+    {
+      "start": 128.0,
+      "end": 131.0,
+      "speaker": "SPEAKER_01",
+      "text": "Not the VCR or DVD or anything else."
+    },
+    {
+      "start": 131.0,
+      "end": 141.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think the worry is that if the project becomes too complex, it will affect how long it takes us to get it into production the time to market."
+    },
+    {
+      "start": 141.0,
+      "end": 145.0,
+      "speaker": "SPEAKER_00",
+      "text": "So, we're just going to keep it simple and it will just control the TV."
+    },
+    {
+      "start": 145.0,
+      "end": 151.0,
+      "speaker": "SPEAKER_00",
+      "text": "And the other thing was that the company wants the corporate color and slogan to be implemented in the new design."
+    },
+    {
+      "start": 151.0,
+      "end": 155.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'm not entirely sure what the corporate color is."
+    },
+    {
+      "start": 155.0,
+      "end": 158.0,
+      "speaker": "SPEAKER_00",
+      "text": "It might be yellow because there seems to be a lot of yellow everywhere."
+    },
+    {
+      "start": 158.0,
+      "end": 163.0,
+      "speaker": "SPEAKER_02",
+      "text": "And the slogan like the actual written slogan or just to embody the idea of the slogan?"
+    },
+    {
+      "start": 163.0,
+      "end": 167.0,
+      "speaker": "SPEAKER_02",
+      "text": "Well, that's the thing. I'm not sure."
+    },
+    {
+      "start": 167.0,
+      "end": 172.0,
+      "speaker": "SPEAKER_02",
+      "text": "Because on the company website, what does it say?"
+    },
+    {
+      "start": 172.0,
+      "end": 174.0,
+      "speaker": "SPEAKER_02",
+      "text": "That's putting the fashion in electronics."
+    },
+    {
+      "start": 174.0,
+      "end": 178.0,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, I mean, do they... is that something they want to actually written on?"
+    },
+    {
+      "start": 178.0,
+      "end": 180.0,
+      "speaker": "SPEAKER_02",
+      "text": "Because it's quite long."
+    },
+    {
+      "start": 180.0,
+      "end": 182.0,
+      "speaker": "SPEAKER_02",
+      "text": "Or, yeah, just the idea that I'm not sure."
+    },
+    {
+      "start": 182.0,
+      "end": 184.0,
+      "speaker": "SPEAKER_02",
+      "text": "Is that something we can discuss as well?"
+    },
+    {
+      "start": 184.0,
+      "end": 185.0,
+      "speaker": "SPEAKER_02",
+      "text": "So, there's the three things."
+    },
+    {
+      "start": 185.0,
+      "end": 196.0,
+      "speaker": "SPEAKER_02",
+      "text": "It's not to worry about teletext only control the TV and incorporate the color and slogan of the company."
+    },
+    {
+      "start": 196.0,
+      "end": 201.0,
+      "speaker": "SPEAKER_02",
+      "text": "So, is everybody okay with any of that?"
+    },
+    {
+      "start": 201.0,
+      "end": 204.0,
+      "speaker": "SPEAKER_02",
+      "text": "Or do you want me to recap at all?"
+    },
+    {
+      "start": 204.0,
+      "end": 209.0,
+      "speaker": "SPEAKER_02",
+      "text": "That time for presentations and he would like to go first."
+    },
+    {
+      "start": 209.0,
+      "end": 211.0,
+      "speaker": "SPEAKER_02",
+      "text": "I'll go first."
+    },
+    {
+      "start": 211.0,
+      "end": 216.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay, cool."
+    },
+    {
+      "start": 216.0,
+      "end": 220.0,
+      "speaker": "SPEAKER_02",
+      "text": "All right, can I still listen to the back of your laptop?"
+    },
+    {
+      "start": 220.0,
+      "end": 221.0,
+      "speaker": "SPEAKER_02",
+      "text": "Oh, yeah, of course."
+    },
+    {
+      "start": 221.0,
+      "end": 223.0,
+      "speaker": "SPEAKER_02",
+      "text": "Go ahead."
+    },
+    {
+      "start": 226.0,
+      "end": 229.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 229.0,
+      "end": 232.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 232.0,
+      "end": 236.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 236.0,
+      "end": 240.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 240.0,
+      "end": 244.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 244.0,
+      "end": 249.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 249.0,
+      "end": 253.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 253.0,
+      "end": 258.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 258.0,
+      "end": 265.0,
+      "speaker": "SPEAKER_03",
+      "text": "So, the technical function design."
+    },
+    {
+      "start": 265.0,
+      "end": 268.0,
+      "speaker": "SPEAKER_02",
+      "text": "Right, I'm to do the design."
+    },
+    {
+      "start": 268.0,
+      "end": 269.0,
+      "speaker": "SPEAKER_01",
+      "text": "I have..."
+    },
+    {
+      "start": 269.0,
+      "end": 270.0,
+      "speaker": "SPEAKER_01",
+      "text": "I've had a look on mine."
+    },
+    {
+      "start": 270.0,
+      "end": 274.0,
+      "speaker": "SPEAKER_03",
+      "text": "I've had a look at the homepage, which is given a Samsung Association from PBS products."
+    },
+    {
+      "start": 274.0,
+      "end": 278.0,
+      "speaker": "SPEAKER_02",
+      "text": "I've had a look at the PBS products to see what they offer."
+    },
+    {
+      "start": 278.0,
+      "end": 284.0,
+      "speaker": "SPEAKER_02",
+      "text": "And I would like to ask you guys for your ideas about the design at the end of the meeting."
+    },
+    {
+      "start": 284.0,
+      "end": 287.0,
+      "speaker": "SPEAKER_02",
+      "text": "Unfortunately, we're not allowed to talk outside the meeting."
+    },
+    {
+      "start": 287.0,
+      "end": 290.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 290.0,
+      "end": 292.0,
+      "speaker": "SPEAKER_01",
+      "text": "I'll have a look at the existing products."
+    },
+    {
+      "start": 292.0,
+      "end": 295.0,
+      "speaker": "SPEAKER_01",
+      "text": "I found out that it tends to come into two extremes."
+    },
+    {
+      "start": 295.0,
+      "end": 300.0,
+      "speaker": "SPEAKER_01",
+      "text": "There's either a very complicated one that's got lots of buttons, lots of colors, very confusing."
+    },
+    {
+      "start": 300.0,
+      "end": 302.0,
+      "speaker": "SPEAKER_01",
+      "text": "You don't know what you're doing."
+    },
+    {
+      "start": 302.0,
+      "end": 305.0,
+      "speaker": "SPEAKER_01",
+      "text": "In that case, the labeling tends to be very bad."
+    },
+    {
+      "start": 305.0,
+      "end": 308.0,
+      "speaker": "SPEAKER_01",
+      "text": "There's an example of the end."
+    },
+    {
+      "start": 308.0,
+      "end": 311.0,
+      "speaker": "SPEAKER_01",
+      "text": "I'll show you now."
+    },
+    {
+      "start": 311.0,
+      "end": 319.0,
+      "speaker": "SPEAKER_02",
+      "text": "There's an ATM button there and there."
+    },
+    {
+      "start": 319.0,
+      "end": 320.0,
+      "speaker": "SPEAKER_02",
+      "text": "This one's broke."
+    },
+    {
+      "start": 320.0,
+      "end": 321.0,
+      "speaker": "SPEAKER_02",
+      "text": "Sorry."
+    },
+    {
+      "start": 321.0,
+      "end": 322.0,
+      "speaker": "SPEAKER_01",
+      "text": "That one's broke."
+    },
+    {
+      "start": 322.0,
+      "end": 326.0,
+      "speaker": "SPEAKER_02",
+      "text": "And it doesn't really tell you what it does."
+    },
+    {
+      "start": 326.0,
+      "end": 338.0,
+      "speaker": "SPEAKER_01",
+      "text": "I'm not sure if you had a look at the other control on that example."
+    },
+    {
+      "start": 338.0,
+      "end": 340.0,
+      "speaker": "SPEAKER_01",
+      "text": "It's a very simple one."
+    },
+    {
+      "start": 340.0,
+      "end": 342.0,
+      "speaker": "SPEAKER_01",
+      "text": "It's got only the basic functions."
+    },
+    {
+      "start": 342.0,
+      "end": 347.0,
+      "speaker": "SPEAKER_01",
+      "text": "But the same size as the hard to use one."
+    },
+    {
+      "start": 347.0,
+      "end": 349.0,
+      "speaker": "SPEAKER_01",
+      "text": "And it's a bit clunky."
+    },
+    {
+      "start": 349.0,
+      "end": 353.0,
+      "speaker": "SPEAKER_03",
+      "text": "It's very big and not very much used for either buttons."
+    },
+    {
+      "start": 354.0,
+      "end": 357.0,
+      "speaker": "SPEAKER_03",
+      "text": "And it's very hard to access the advanced functions."
+    },
+    {
+      "start": 357.0,
+      "end": 362.0,
+      "speaker": "SPEAKER_03",
+      "text": "There's nothing, for instance, for a slow motion button."
+    },
+    {
+      "start": 362.0,
+      "end": 366.0,
+      "speaker": "SPEAKER_03",
+      "text": "My own preference is I prefer the clunky one."
+    },
+    {
+      "start": 366.0,
+      "end": 368.0,
+      "speaker": "SPEAKER_03",
+      "text": "It's very easy to use."
+    },
+    {
+      "start": 368.0,
+      "end": 374.0,
+      "speaker": "SPEAKER_01",
+      "text": "But it does like the advanced functions, which I quite like having on the controls."
+    },
+    {
+      "start": 374.0,
+      "end": 377.0,
+      "speaker": "SPEAKER_02",
+      "text": "So I believe that the advanced functions should maybe be hidden in the drawer."
+    },
+    {
+      "start": 377.0,
+      "end": 382.0,
+      "speaker": "SPEAKER_01",
+      "text": "I don't know if it could open the bottom of it."
+    },
+    {
+      "start": 382.0,
+      "end": 384.0,
+      "speaker": "SPEAKER_01",
+      "text": "I've got few references."
+    },
+    {
+      "start": 384.0,
+      "end": 388.0,
+      "speaker": "SPEAKER_01",
+      "text": "I'm not sure how long we'll go."
+    },
+    {
+      "start": 388.0,
+      "end": 392.0,
+      "speaker": "SPEAKER_02",
+      "text": "Why would we come to chat away for five minutes or so, I think?"
+    },
+    {
+      "start": 392.0,
+      "end": 394.0,
+      "speaker": "SPEAKER_01",
+      "text": "At most, it's a couple of minutes anyway."
+    },
+    {
+      "start": 394.0,
+      "end": 403.0,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah, a lot of what I've read and prepared for this meeting fits in really closely with what Craig's just gone over."
+    },
+    {
+      "start": 403.0,
+      "end": 407.0,
+      "speaker": "SPEAKER_03",
+      "text": "So in part, I could give you some of my personal preferences, but I could also add some to this,"
+    },
+    {
+      "start": 407.0,
+      "end": 411.0,
+      "speaker": "SPEAKER_03",
+      "text": "which is just about market research."
+    },
+    {
+      "start": 411.0,
+      "end": 415.0,
+      "speaker": "SPEAKER_03",
+      "text": "But anyway, we'll stick to your area."
+    },
+    {
+      "start": 415.0,
+      "end": 417.0,
+      "speaker": "SPEAKER_03",
+      "text": "The clunky one is the one in the right."
+    },
+    {
+      "start": 417.0,
+      "end": 419.0,
+      "speaker": "SPEAKER_03",
+      "text": "Clunky in what sense?"
+    },
+    {
+      "start": 419.0,
+      "end": 421.0,
+      "speaker": "SPEAKER_03",
+      "text": "Like heavier, larger?"
+    },
+    {
+      "start": 421.0,
+      "end": 425.0,
+      "speaker": "SPEAKER_03",
+      "text": "I think it's supposed to be the same size, but it's got much fewer buttons."
+    },
+    {
+      "start": 425.0,
+      "end": 428.0,
+      "speaker": "SPEAKER_03",
+      "text": "It's ISIS, it's more spread out of bacon."
+    },
+    {
+      "start": 428.0,
+      "end": 429.0,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah."
+    },
+    {
+      "start": 429.0,
+      "end": 431.0,
+      "speaker": "SPEAKER_03",
+      "text": "You get the idea of this size."
+    },
+    {
+      "start": 431.0,
+      "end": 433.0,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah, got very few buttons on it."
+    },
+    {
+      "start": 433.0,
+      "end": 434.0,
+      "speaker": "SPEAKER_03",
+      "text": "Sure."
+    },
+    {
+      "start": 434.0,
+      "end": 440.0,
+      "speaker": "SPEAKER_03",
+      "text": "Well, I think, to that other point, I mean, the one on the left looks quite complicated."
+    },
+    {
+      "start": 440.0,
+      "end": 442.0,
+      "speaker": "SPEAKER_03",
+      "text": "It's not PRG, PR OG thing."
+    },
+    {
+      "start": 442.0,
+      "end": 444.0,
+      "speaker": "SPEAKER_02",
+      "text": "It's incredibly confusing."
+    },
+    {
+      "start": 444.0,
+      "end": 452.0,
+      "speaker": "SPEAKER_01",
+      "text": "So, see why you might prefer the simpler design, but yeah, you don't want to lose sight on what it does."
+    },
+    {
+      "start": 452.0,
+      "end": 456.0,
+      "speaker": "SPEAKER_01",
+      "text": "So maybe, you know, you get a lot of remote controls where you kind of feel the thing open."
+    },
+    {
+      "start": 456.0,
+      "end": 458.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think that's a good idea."
+    },
+    {
+      "start": 458.0,
+      "end": 461.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think it's a good idea."
+    },
+    {
+      "start": 461.0,
+      "end": 464.0,
+      "speaker": "SPEAKER_01",
+      "text": "Do we have any functions that we'd want on it?"
+    },
+    {
+      "start": 464.0,
+      "end": 469.0,
+      "speaker": "SPEAKER_01",
+      "text": "So far, I've got an island off, so it's the channel up and down, and the volume up and down."
+    },
+    {
+      "start": 469.0,
+      "end": 471.0,
+      "speaker": "SPEAKER_01",
+      "text": "It's the very basic you can use by TV."
+    },
+    {
+      "start": 471.0,
+      "end": 475.0,
+      "speaker": "SPEAKER_03",
+      "text": "Uh-huh. And then actual numbers for channels as well, yeah."
+    },
+    {
+      "start": 475.0,
+      "end": 478.0,
+      "speaker": "SPEAKER_03",
+      "text": "You see that's how the required one are requested one."
+    },
+    {
+      "start": 478.0,
+      "end": 479.0,
+      "speaker": "SPEAKER_03",
+      "text": "Which was that?"
+    },
+    {
+      "start": 479.0,
+      "end": 481.0,
+      "speaker": "SPEAKER_02",
+      "text": "The channels, like the numbers."
+    },
+    {
+      "start": 481.0,
+      "end": 483.0,
+      "speaker": "SPEAKER_00",
+      "text": "The numbers are the up, yeah."
+    },
+    {
+      "start": 483.0,
+      "end": 485.0,
+      "speaker": "SPEAKER_00",
+      "text": "But I would say that's required."
+    },
+    {
+      "start": 485.0,
+      "end": 489.0,
+      "speaker": "SPEAKER_00",
+      "text": "I mean, there's no way anybody's going to buy a remote control these days, so if she can't actually"
+    },
+    {
+      "start": 489.0,
+      "end": 493.0,
+      "speaker": "SPEAKER_00",
+      "text": "get into TV select channels, I mean, would anybody disagree with that?"
+    },
+    {
+      "start": 493.0,
+      "end": 495.0,
+      "speaker": "SPEAKER_01",
+      "text": "Um, what else?"
+    },
+    {
+      "start": 495.0,
+      "end": 501.0,
+      "speaker": "SPEAKER_01",
+      "text": "Uh, so don't need to worry about teletext, don't need to worry about PCR."
+    },
+    {
+      "start": 501.0,
+      "end": 505.0,
+      "speaker": "SPEAKER_03",
+      "text": "Uh, any kind of like display controls at all?"
+    },
+    {
+      "start": 505.0,
+      "end": 509.0,
+      "speaker": "SPEAKER_03",
+      "text": "Do you think we need to worry about, you know, like brightness and contrast?"
+    },
+    {
+      "start": 509.0,
+      "end": 511.0,
+      "speaker": "SPEAKER_03",
+      "text": "Well, I think, essentially what we're doing right now is we're categorizing."
+    },
+    {
+      "start": 511.0,
+      "end": 516.0,
+      "speaker": "SPEAKER_03",
+      "text": "We're saying, well, we want this to be a product that offers all the sort of more tricky features,"
+    },
+    {
+      "start": 516.0,
+      "end": 518.0,
+      "speaker": "SPEAKER_03",
+      "text": "but we want them to be in another area."
+    },
+    {
+      "start": 518.0,
+      "end": 520.0,
+      "speaker": "SPEAKER_03",
+      "text": "Is that right? Is that what we're doing?"
+    },
+    {
+      "start": 520.0,
+      "end": 522.0,
+      "speaker": "SPEAKER_03",
+      "text": "We're kind of like sorting them."
+    },
+    {
+      "start": 522.0,
+      "end": 526.0,
+      "speaker": "SPEAKER_03",
+      "text": "Or we actually eliminating things we just don't want the product to have."
+    },
+    {
+      "start": 526.0,
+      "end": 530.0,
+      "speaker": "SPEAKER_03",
+      "text": "I think are you, are you moving kind of thinking what we absolutely have to have and what would be nice?"
+    },
+    {
+      "start": 530.0,
+      "end": 532.0,
+      "speaker": "SPEAKER_02",
+      "text": "To start with, um, to our bit, both."
+    },
+    {
+      "start": 532.0,
+      "end": 534.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, we need to find the exact that we have to have."
+    },
+    {
+      "start": 534.0,
+      "end": 537.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, not that we can add things at the possible."
+    },
+    {
+      "start": 537.0,
+      "end": 539.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay. Right."
+    },
+    {
+      "start": 539.0,
+      "end": 545.0,
+      "speaker": "SPEAKER_02",
+      "text": "Well, do you want to maybe just at this point decide on what we absolutely must have as a function of this?"
+    },
+    {
+      "start": 545.0,
+      "end": 550.0,
+      "speaker": "SPEAKER_02",
+      "text": "Um, so so far, just to recap, we've got volume and channel control."
+    },
+    {
+      "start": 550.0,
+      "end": 553.0,
+      "speaker": "SPEAKER_02",
+      "text": "One in general and skipped certain channels with the numbers."
+    },
+    {
+      "start": 553.0,
+      "end": 554.0,
+      "speaker": "SPEAKER_02",
+      "text": "Right. Okay."
+    },
+    {
+      "start": 554.0,
+      "end": 557.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um,"
+    },
+    {
+      "start": 559.0,
+      "end": 566.0,
+      "speaker": "SPEAKER_03",
+      "text": "Well, one one way I would look at this, um, be that we approach the different controls in terms of,"
+    },
+    {
+      "start": 566.0,
+      "end": 572.0,
+      "speaker": "SPEAKER_03",
+      "text": "um, like control types so that for the user, it's very clear what they want to do, where they go."
+    },
+    {
+      "start": 572.0,
+      "end": 578.0,
+      "speaker": "SPEAKER_01",
+      "text": "Um, and also think maybe a little bit about what we just want to be easily accessible."
+    },
+    {
+      "start": 578.0,
+      "end": 582.0,
+      "speaker": "SPEAKER_03",
+      "text": "For example, if we had audio controls, those could be something people set up very rarely."
+    },
+    {
+      "start": 582.0,
+      "end": 586.0,
+      "speaker": "SPEAKER_03",
+      "text": "Maybe they're, they're, they're in a little area, but covered up."
+    },
+    {
+      "start": 586.0,
+      "end": 593.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, things like channel and volume, um, are used all the time."
+    },
+    {
+      "start": 593.0,
+      "end": 600.0,
+      "speaker": "SPEAKER_03",
+      "text": "So we just have them right out on top, um, very, just very sort of self explanatory."
+    },
+    {
+      "start": 600.0,
+      "end": 608.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, so maybe we need to think about having three or more groupings of controls, you know, like one which are just the,"
+    },
+    {
+      "start": 608.0,
+      "end": 616.0,
+      "speaker": "SPEAKER_03",
+      "text": "the habitual ones that should be right within your natural grip and others that are, also available and then others that are concealed."
+    },
+    {
+      "start": 616.0,
+      "end": 617.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 617.0,
+      "end": 621.0,
+      "speaker": "SPEAKER_00",
+      "text": "Um, we're just to wrap up quickly on this little section."
+    },
+    {
+      "start": 621.0,
+      "end": 622.0,
+      "speaker": "SPEAKER_03",
+      "text": "I think it's lost."
+    },
+    {
+      "start": 622.0,
+      "end": 626.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, do you think maybe that's the only kind of, uh,"
+    },
+    {
+      "start": 626.0,
+      "end": 631.0,
+      "speaker": "SPEAKER_03",
+      "text": "essential requirements and there may be just things that would be nice if it could do,"
+    },
+    {
+      "start": 631.0,
+      "end": 637.0,
+      "speaker": "SPEAKER_03",
+      "text": "would be things like audio, set up and display, set up and things like that, maybe like a mute button."
+    },
+    {
+      "start": 637.0,
+      "end": 641.0,
+      "speaker": "SPEAKER_03",
+      "text": "That's really saying any of the infant data that at all?"
+    },
+    {
+      "start": 641.0,
+      "end": 642.0,
+      "speaker": "SPEAKER_03",
+      "text": "No."
+    },
+    {
+      "start": 642.0,
+      "end": 644.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 644.0,
+      "end": 645.0,
+      "speaker": "SPEAKER_03",
+      "text": "Right."
+    },
+    {
+      "start": 645.0,
+      "end": 650.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, okay, if we can move on to the next presentation then please."
+    },
+    {
+      "start": 650.0,
+      "end": 651.0,
+      "speaker": "SPEAKER_03",
+      "text": "Sure."
+    },
+    {
+      "start": 651.0,
+      "end": 655.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, can this, can this reach, can this plug come across?"
+    },
+    {
+      "start": 655.0,
+      "end": 658.0,
+      "speaker": "SPEAKER_03",
+      "text": "Probably not actually."
+    },
+    {
+      "start": 658.0,
+      "end": 661.0,
+      "speaker": "SPEAKER_03",
+      "text": "So why don't I just pick up and."
+    },
+    {
+      "start": 661.0,
+      "end": 662.0,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah."
+    },
+    {
+      "start": 662.0,
+      "end": 663.0,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah."
+    },
+    {
+      "start": 663.0,
+      "end": 665.0,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah."
+    },
+    {
+      "start": 665.0,
+      "end": 667.0,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah."
+    },
+    {
+      "start": 667.0,
+      "end": 684.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, can you go behind me?"
+    },
+    {
+      "start": 684.0,
+      "end": 687.0,
+      "speaker": "SPEAKER_03",
+      "text": "It's complicated."
+    },
+    {
+      "start": 687.0,
+      "end": 688.0,
+      "speaker": "SPEAKER_03",
+      "text": "I'm all in the line."
+    },
+    {
+      "start": 688.0,
+      "end": 690.0,
+      "speaker": "SPEAKER_03",
+      "text": "Everything was wireless in it."
+    },
+    {
+      "start": 690.0,
+      "end": 691.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 691.0,
+      "end": 693.0,
+      "speaker": "SPEAKER_03",
+      "text": "Right."
+    },
+    {
+      "start": 693.0,
+      "end": 708.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, so I can, I can say already, I don't know whether this is for good or for bad, but there'll be a lot of kind of redundancy in the, in the issues and the."
+    },
+    {
+      "start": 708.0,
+      "end": 710.0,
+      "speaker": "SPEAKER_00",
+      "text": "Oh, like overlap between what you said."
+    },
+    {
+      "start": 710.0,
+      "end": 717.0,
+      "speaker": "SPEAKER_03",
+      "text": "Oh, well, you know, it's not necessarily a bad thing, but what I've already started doing is created a slide in my presentation here."
+    },
+    {
+      "start": 717.0,
+      "end": 730.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, so that we kind of think what's the cumulative effect of what we've taken from your ideas and, and mine because certainly I have a hard time separating, separating things completely."
+    },
+    {
+      "start": 730.0,
+      "end": 738.0,
+      "speaker": "SPEAKER_03",
+      "text": "I'm hard to know what you're just told me where you've just told me impacts a lot on what, um, like market research that I've been."
+    },
+    {
+      "start": 738.0,
+      "end": 740.0,
+      "speaker": "SPEAKER_03",
+      "text": "So how do I, how do I get this up?"
+    },
+    {
+      "start": 740.0,
+      "end": 743.0,
+      "speaker": "SPEAKER_03",
+      "text": "I put, yeah, I put function in F8."
+    },
+    {
+      "start": 743.0,
+      "end": 745.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 745.0,
+      "end": 747.0,
+      "speaker": "SPEAKER_03",
+      "text": "Right."
+    },
+    {
+      "start": 747.0,
+      "end": 749.0,
+      "speaker": "SPEAKER_03",
+      "text": "So."
+    },
+    {
+      "start": 751.0,
+      "end": 753.0,
+      "speaker": "SPEAKER_03",
+      "text": "F8."
+    },
+    {
+      "start": 753.0,
+      "end": 756.0,
+      "speaker": "SPEAKER_03",
+      "text": "Oh, and I think."
+    },
+    {
+      "start": 756.0,
+      "end": 758.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 758.0,
+      "end": 765.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 765.0,
+      "end": 773.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 773.0,
+      "end": 776.0,
+      "speaker": "SPEAKER_03",
+      "text": "Again, the way in the back might be this."
+    },
+    {
+      "start": 776.0,
+      "end": 779.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 779.0,
+      "end": 780.0,
+      "speaker": "SPEAKER_03",
+      "text": "Oh, here we go."
+    },
+    {
+      "start": 780.0,
+      "end": 782.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 782.0,
+      "end": 783.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 783.0,
+      "end": 793.0,
+      "speaker": "SPEAKER_03",
+      "text": "Just before I bring this up, what I'll just say is, um, what I've, what I've done is tried to collect some information so that I can then relay this to you guys so that it's now becomes a collective thing."
+    },
+    {
+      "start": 793.0,
+      "end": 798.0,
+      "speaker": "SPEAKER_01",
+      "text": "And then kind of lead us in the direction of deciding, okay, what, what are our options? What should we decide?"
+    },
+    {
+      "start": 798.0,
+      "end": 800.0,
+      "speaker": "SPEAKER_03",
+      "text": "And do you know what I mean?"
+    },
+    {
+      "start": 800.0,
+      "end": 801.0,
+      "speaker": "SPEAKER_03",
+      "text": "So."
+    },
+    {
+      "start": 801.0,
+      "end": 805.0,
+      "speaker": "SPEAKER_03",
+      "text": "Um, okay."
+    },
+    {
+      "start": 805.0,
+      "end": 807.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 807.0,
+      "end": 810.0,
+      "speaker": "SPEAKER_03",
+      "text": "Right."
+    },
+    {
+      "start": 810.0,
+      "end": 814.0,
+      "speaker": "SPEAKER_03",
+      "text": "Can you?"
+    },
+    {
+      "start": 814.0,
+      "end": 815.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 815.0,
+      "end": 816.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 816.0,
+      "end": 817.0,
+      "speaker": "SPEAKER_03",
+      "text": "All right."
+    },
+    {
+      "start": 817.0,
+      "end": 818.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 818.0,
+      "end": 821.0,
+      "speaker": "SPEAKER_00",
+      "text": "So, um, something sense."
+    },
+    {
+      "start": 821.0,
+      "end": 827.0,
+      "speaker": "SPEAKER_01",
+      "text": "What I basically, God, is I've just looked into some information and sort of tried to think about how we could review it."
+    },
+    {
+      "start": 827.0,
+      "end": 830.0,
+      "speaker": "SPEAKER_01",
+      "text": "Now we could, and what kind of decisions we could take away from it."
+    },
+    {
+      "start": 830.0,
+      "end": 835.0,
+      "speaker": "SPEAKER_01",
+      "text": "And then maybe by the end of just looking at some of these things, we can think about what are our priorities."
+    },
+    {
+      "start": 835.0,
+      "end": 838.0,
+      "speaker": "SPEAKER_01",
+      "text": "Because certainly there's lots of different information to go through."
+    },
+    {
+      "start": 838.0,
+      "end": 847.0,
+      "speaker": "SPEAKER_01",
+      "text": "So, um, I'm thinking here about primarily about customer needs that we start with the customer and what they want and what are issues with, um,"
+    },
+    {
+      "start": 847.0,
+      "end": 848.0,
+      "speaker": "SPEAKER_01",
+      "text": "existing products."
+    },
+    {
+      "start": 848.0,
+      "end": 855.0,
+      "speaker": "SPEAKER_01",
+      "text": "I just think about trends and also about trying to connect that as you see with the company vision, which is about fashion and electronics."
+    },
+    {
+      "start": 855.0,
+      "end": 861.0,
+      "speaker": "SPEAKER_01",
+      "text": "Um, and then as I say, we'd like to prioritize our design features from this."
+    },
+    {
+      "start": 861.0,
+      "end": 865.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 865.0,
+      "end": 869.0,
+      "speaker": "SPEAKER_00",
+      "text": "Um, so this is what I've found here."
+    },
+    {
+      "start": 869.0,
+      "end": 871.0,
+      "speaker": "SPEAKER_01",
+      "text": "A lot of this is new to me."
+    },
+    {
+      "start": 871.0,
+      "end": 873.0,
+      "speaker": "SPEAKER_00",
+      "text": "So we'll just read two together."
+    },
+    {
+      "start": 873.0,
+      "end": 878.0,
+      "speaker": "SPEAKER_00",
+      "text": "Um, users dislike the look and feel of current remote control."
+    },
+    {
+      "start": 878.0,
+      "end": 882.0,
+      "speaker": "SPEAKER_00",
+      "text": "So, if I find them ugly, most people find them ugly."
+    },
+    {
+      "start": 882.0,
+      "end": 886.0,
+      "speaker": "SPEAKER_00",
+      "text": "The vast majority would spend more money for it to look fancy as well."
+    },
+    {
+      "start": 886.0,
+      "end": 893.0,
+      "speaker": "SPEAKER_03",
+      "text": "We'll see later, vast majority people would spend more money for slightly more intuitive controls such as voice recognition."
+    },
+    {
+      "start": 893.0,
+      "end": 896.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay. I'm going to look at that in a second."
+    },
+    {
+      "start": 896.0,
+      "end": 901.0,
+      "speaker": "SPEAKER_03",
+      "text": "Most people use only a very slim portion of all the controls."
+    },
+    {
+      "start": 901.0,
+      "end": 905.0,
+      "speaker": "SPEAKER_03",
+      "text": "So I guess what we're looking at here is people want this technology."
+    },
+    {
+      "start": 905.0,
+      "end": 912.0,
+      "speaker": "SPEAKER_01",
+      "text": "They tend to use the most simple controls and overall they find remote controls to be something they don't, doesn't really appeal to them."
+    },
+    {
+      "start": 912.0,
+      "end": 920.0,
+      "speaker": "SPEAKER_01",
+      "text": "So I think what we're doing is we're trying to take like, for me this is sort of like three different, different, um, inspirations."
+    },
+    {
+      "start": 920.0,
+      "end": 925.0,
+      "speaker": "SPEAKER_02",
+      "text": "One is that we want something that's high tech, but we want it to seem easy."
+    },
+    {
+      "start": 925.0,
+      "end": 934.0,
+      "speaker": "SPEAKER_01",
+      "text": "And in spite of the primitive side of it and the very high tech side, we want it to just be an appealing piece of equipment in people's hand."
+    },
+    {
+      "start": 934.0,
+      "end": 940.0,
+      "speaker": "SPEAKER_01",
+      "text": "Frustrations, they get lost a lot as it came up in our last meeting."
+    },
+    {
+      "start": 940.0,
+      "end": 942.0,
+      "speaker": "SPEAKER_01",
+      "text": "Takes time to learn how to use them."
+    },
+    {
+      "start": 942.0,
+      "end": 947.0,
+      "speaker": "SPEAKER_01",
+      "text": "This is why I mentioned Craig was showing us some ideas that we actually try and group control."
+    },
+    {
+      "start": 947.0,
+      "end": 954.0,
+      "speaker": "SPEAKER_01",
+      "text": "It doesn't just look like a big panel, kind of like when you look at, you know, a new computer keyboard or something that it's quite explanatory."
+    },
+    {
+      "start": 954.0,
+      "end": 960.0,
+      "speaker": "SPEAKER_00",
+      "text": "If you want audio, if you want visual, and you have those."
+    },
+    {
+      "start": 960.0,
+      "end": 963.0,
+      "speaker": "SPEAKER_01",
+      "text": "And I will admit I don't know what RSI stands for."
+    },
+    {
+      "start": 963.0,
+      "end": 965.0,
+      "speaker": "SPEAKER_01",
+      "text": "What headed Australian."
+    },
+    {
+      "start": 965.0,
+      "end": 968.0,
+      "speaker": "SPEAKER_01",
+      "text": "Is installing the remote control from the network people?"
+    },
+    {
+      "start": 968.0,
+      "end": 972.0,
+      "speaker": "SPEAKER_00",
+      "text": "No, that did not come up at all."
+    },
+    {
+      "start": 972.0,
+      "end": 983.0,
+      "speaker": "SPEAKER_00",
+      "text": "So here, here's another, sort of a review here of the main things I also found that most people would adults at least would pay more for voice recognition."
+    },
+    {
+      "start": 983.0,
+      "end": 987.0,
+      "speaker": "SPEAKER_00",
+      "text": "Now, apparently we do have access to all the tech cutting edge technology and remote control."
+    },
+    {
+      "start": 987.0,
+      "end": 989.0,
+      "speaker": "SPEAKER_00",
+      "text": "So I don't know if that's possible."
+    },
+    {
+      "start": 989.0,
+      "end": 994.0,
+      "speaker": "SPEAKER_01",
+      "text": "We might consider getting into it."
+    },
+    {
+      "start": 994.0,
+      "end": 998.0,
+      "speaker": "SPEAKER_01",
+      "text": "And again, here as we sort of move."
+    },
+    {
+      "start": 998.0,
+      "end": 1001.0,
+      "speaker": "SPEAKER_01",
+      "text": "We sort of think about how we want to sell and market this."
+    },
+    {
+      "start": 1001.0,
+      "end": 1008.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think a recurring theme here is the company wants us to make something that's fashionable and sleek and trendy."
+    },
+    {
+      "start": 1008.0,
+      "end": 1013.0,
+      "speaker": "SPEAKER_00",
+      "text": "People additionally aren't liking the appearance of their products."
+    },
+    {
+      "start": 1013.0,
+      "end": 1022.0,
+      "speaker": "SPEAKER_00",
+      "text": "So we want to think about as we take all the techy features, how we can put that into a unit which people like."
+    },
+    {
+      "start": 1022.0,
+      "end": 1024.0,
+      "speaker": "SPEAKER_00",
+      "text": "They like the aesthetics and the ergonomics."
+    },
+    {
+      "start": 1024.0,
+      "end": 1027.0,
+      "speaker": "SPEAKER_00",
+      "text": "Once and yet looks good and is easy to use."
+    },
+    {
+      "start": 1027.0,
+      "end": 1028.0,
+      "speaker": "SPEAKER_00",
+      "text": "Big priorities."
+    },
+    {
+      "start": 1028.0,
+      "end": 1032.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, so you know, just looking at what Craig."
+    },
+    {
+      "start": 1032.0,
+      "end": 1039.0,
+      "speaker": "SPEAKER_00",
+      "text": "Craig's ideas there sort of tell me that maybe what we want to do is try and."
+    },
+    {
+      "start": 1039.0,
+      "end": 1042.0,
+      "speaker": "SPEAKER_00",
+      "text": "Separate the different things that we want to include in this."
+    },
+    {
+      "start": 1042.0,
+      "end": 1049.0,
+      "speaker": "SPEAKER_01",
+      "text": "If we do say, well, we want there to be all the technology, what we try and make that almost be like optional technology."
+    },
+    {
+      "start": 1049.0,
+      "end": 1054.0,
+      "speaker": "SPEAKER_01",
+      "text": "Like I find a lot of TVs these days, something really nice about them is."
+    },
+    {
+      "start": 1054.0,
+      "end": 1056.0,
+      "speaker": "SPEAKER_01",
+      "text": "If you want to just turn them on and off you can."
+    },
+    {
+      "start": 1056.0,
+      "end": 1060.0,
+      "speaker": "SPEAKER_01",
+      "text": "But they have little panels where you click and there's just like tons of features."
+    },
+    {
+      "start": 1060.0,
+      "end": 1064.0,
+      "speaker": "SPEAKER_01",
+      "text": "So we want to grip all the different kind of types of functions together."
+    },
+    {
+      "start": 1064.0,
+      "end": 1067.0,
+      "speaker": "SPEAKER_01",
+      "text": "You know, that's."
+    },
+    {
+      "start": 1067.0,
+      "end": 1070.0,
+      "speaker": "SPEAKER_03",
+      "text": "That's sort of."
+    },
+    {
+      "start": 1070.0,
+      "end": 1071.0,
+      "speaker": "SPEAKER_03",
+      "text": "But I."
+    },
+    {
+      "start": 1071.0,
+      "end": 1077.0,
+      "speaker": "SPEAKER_03",
+      "text": "I hope here is that I'm putting out this information so we can then say, okay, well, how do we collectively move on with that?"
+    },
+    {
+      "start": 1077.0,
+      "end": 1090.0,
+      "speaker": "SPEAKER_02",
+      "text": "I haven't brought out one specific marketing idea, although my sense is that what we should try and think about is what are the current trends and materials and shapes and styles and then use that but not let that."
+    },
+    {
+      "start": 1090.0,
+      "end": 1094.0,
+      "speaker": "SPEAKER_03",
+      "text": "Confine us technologically."
+    },
+    {
+      "start": 1094.0,
+      "end": 1095.0,
+      "speaker": "SPEAKER_01",
+      "text": "Right."
+    },
+    {
+      "start": 1095.0,
+      "end": 1096.0,
+      "speaker": "SPEAKER_01",
+      "text": "All right."
+    },
+    {
+      "start": 1096.0,
+      "end": 1100.0,
+      "speaker": "SPEAKER_02",
+      "text": "Any comments on all of that?"
+    },
+    {
+      "start": 1100.0,
+      "end": 1105.0,
+      "speaker": "SPEAKER_00",
+      "text": "Well, one of the things that we have to decide on by the end of the meeting is who we're going to be."
+    },
+    {
+      "start": 1105.0,
+      "end": 1108.0,
+      "speaker": "SPEAKER_00",
+      "text": "Who's our target audience or target market?"
+    },
+    {
+      "start": 1108.0,
+      "end": 1109.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1109.0,
+      "end": 1120.0,
+      "speaker": "SPEAKER_00",
+      "text": "So if we want something that looks good and it's easy to use but has is fairly powerful product, whatever, who do we really want to aim that out?"
+    },
+    {
+      "start": 1120.0,
+      "end": 1121.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1121.0,
+      "end": 1123.0,
+      "speaker": "SPEAKER_00",
+      "text": "Where's the money?"
+    },
+    {
+      "start": 1123.0,
+      "end": 1126.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, who would have the money to spend?"
+    },
+    {
+      "start": 1126.0,
+      "end": 1133.0,
+      "speaker": "SPEAKER_00",
+      "text": "If like 25 euro is our selling price and you can imagine, well, I don't I'm not really sure how much that would retail at."
+    },
+    {
+      "start": 1133.0,
+      "end": 1139.0,
+      "speaker": "SPEAKER_00",
+      "text": "But you want somebody who's not going to just use the remote that comes with their tally, I suppose they're going to actually go out and buy one."
+    },
+    {
+      "start": 1139.0,
+      "end": 1144.0,
+      "speaker": "SPEAKER_00",
+      "text": "So who do you think we're aiming this up?"
+    },
+    {
+      "start": 1144.0,
+      "end": 1150.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think it'll be the mid-range to the high end market in terms of people because 25 euros for remote."
+    },
+    {
+      "start": 1150.0,
+      "end": 1152.0,
+      "speaker": "SPEAKER_00",
+      "text": "How much is that?"
+    },
+    {
+      "start": 1152.0,
+      "end": 1154.0,
+      "speaker": "SPEAKER_00",
+      "text": "About 16-17 pounds I think?"
+    },
+    {
+      "start": 1154.0,
+      "end": 1158.0,
+      "speaker": "SPEAKER_00",
+      "text": "Is that a lot of money to buy an extra remote for a remote?"
+    },
+    {
+      "start": 1158.0,
+      "end": 1159.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1159.0,
+      "end": 1165.0,
+      "speaker": "SPEAKER_00",
+      "text": "So maybe not the high end range but maybe middle, middle upish."
+    },
+    {
+      "start": 1165.0,
+      "end": 1166.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1166.0,
+      "end": 1167.0,
+      "speaker": "SPEAKER_00",
+      "text": "I know."
+    },
+    {
+      "start": 1167.0,
+      "end": 1168.0,
+      "speaker": "SPEAKER_00",
+      "text": "You know how much?"
+    },
+    {
+      "start": 1168.0,
+      "end": 1170.0,
+      "speaker": "SPEAKER_00",
+      "text": "I don't know, I guess you'd be worth."
+    },
+    {
+      "start": 1170.0,
+      "end": 1171.0,
+      "speaker": "SPEAKER_00",
+      "text": "Ten."
+    },
+    {
+      "start": 1171.0,
+      "end": 1172.0,
+      "speaker": "SPEAKER_00",
+      "text": "Ten."
+    },
+    {
+      "start": 1172.0,
+      "end": 1174.0,
+      "speaker": "SPEAKER_00",
+      "text": "Like a simple replacement."
+    },
+    {
+      "start": 1174.0,
+      "end": 1177.0,
+      "speaker": "SPEAKER_00",
+      "text": "I mean, if you've lost your remote and the first thing you just want to go on yet."
+    },
+    {
+      "start": 1177.0,
+      "end": 1179.0,
+      "speaker": "SPEAKER_00",
+      "text": "This kind of touches on your comments, David."
+    },
+    {
+      "start": 1179.0,
+      "end": 1182.0,
+      "speaker": "SPEAKER_00",
+      "text": "These are the age groups which we have information on."
+    },
+    {
+      "start": 1182.0,
+      "end": 1186.0,
+      "speaker": "SPEAKER_00",
+      "text": "And these are, this is a table of what people would pay more for a certain feature."
+    },
+    {
+      "start": 1186.0,
+      "end": 1191.0,
+      "speaker": "SPEAKER_00",
+      "text": "Just give us a rough idea of where the will to spend money on TV equipment is."
+    },
+    {
+      "start": 1191.0,
+      "end": 1194.0,
+      "speaker": "SPEAKER_00",
+      "text": "Mostly focused around the 25 age group."
+    },
+    {
+      "start": 1194.0,
+      "end": 1195.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1195.0,
+      "end": 1198.0,
+      "speaker": "SPEAKER_00",
+      "text": "So do you think we're aiming at a fairly young market then?"
+    },
+    {
+      "start": 1198.0,
+      "end": 1200.0,
+      "speaker": "SPEAKER_00",
+      "text": "Sort of young professional."
+    },
+    {
+      "start": 1200.0,
+      "end": 1201.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1201.0,
+      "end": 1202.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1202.0,
+      "end": 1206.0,
+      "speaker": "SPEAKER_00",
+      "text": "Do you think then voice recognition is something we should be able to do?"
+    },
+    {
+      "start": 1206.0,
+      "end": 1207.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yes."
+    },
+    {
+      "start": 1207.0,
+      "end": 1209.0,
+      "speaker": "SPEAKER_00",
+      "text": "It does fit with the market that we're sort of identifying."
+    },
+    {
+      "start": 1209.0,
+      "end": 1210.0,
+      "speaker": "SPEAKER_00",
+      "text": "In terms of that."
+    },
+    {
+      "start": 1210.0,
+      "end": 1212.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think we are going to have to narrow it down."
+    },
+    {
+      "start": 1212.0,
+      "end": 1215.0,
+      "speaker": "SPEAKER_00",
+      "text": "So let's target these people and give them what they want."
+    },
+    {
+      "start": 1215.0,
+      "end": 1218.0,
+      "speaker": "SPEAKER_00",
+      "text": "Because you know, it needs to be some kind of selling point to it."
+    },
+    {
+      "start": 1218.0,
+      "end": 1221.0,
+      "speaker": "SPEAKER_00",
+      "text": "So anybody who has a certain kind of talent or talent or talent,"
+    },
+    {
+      "start": 1221.0,
+      "end": 1225.0,
+      "speaker": "SPEAKER_00",
+      "text": "is going to be able to do something that's really difficult to do."
+    },
+    {
+      "start": 1225.0,
+      "end": 1229.0,
+      "speaker": "SPEAKER_00",
+      "text": "And you know, if you're going to have to get a certain amount of money,"
+    },
+    {
+      "start": 1229.0,
+      "end": 1232.0,
+      "speaker": "SPEAKER_01",
+      "text": "then you're going to have to get a certain amount of money."
+    },
+    {
+      "start": 1232.0,
+      "end": 1234.0,
+      "speaker": "SPEAKER_01",
+      "text": "So selling point to it."
+    },
+    {
+      "start": 1234.0,
+      "end": 1240.0,
+      "speaker": "SPEAKER_00",
+      "text": "So anybody, anything to add just kind of young professionals,"
+    },
+    {
+      "start": 1240.0,
+      "end": 1243.0,
+      "speaker": "SPEAKER_00",
+      "text": "like if we are going to include speech recognition,"
+    },
+    {
+      "start": 1243.0,
+      "end": 1245.0,
+      "speaker": "SPEAKER_03",
+      "text": "it's kind of between 15 and 35."
+    },
+    {
+      "start": 1245.0,
+      "end": 1247.0,
+      "speaker": "SPEAKER_03",
+      "text": "It seems to be like a really high response to that."
+    },
+    {
+      "start": 1247.0,
+      "end": 1250.0,
+      "speaker": "SPEAKER_03",
+      "text": "So we could say that was our target."
+    },
+    {
+      "start": 1250.0,
+      "end": 1253.0,
+      "speaker": "SPEAKER_03",
+      "text": "Five to 35 is fair to add that in."
+    },
+    {
+      "start": 1253.0,
+      "end": 1254.0,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah."
+    },
+    {
+      "start": 1254.0,
+      "end": 1258.0,
+      "speaker": "SPEAKER_00",
+      "text": "Because that's more than half a group of people who are willing to eat at least five years."
+    },
+    {
+      "start": 1258.0,
+      "end": 1261.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay, so 15 to 35 look fairly young."
+    },
+    {
+      "start": 1261.0,
+      "end": 1262.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1262.0,
+      "end": 1265.0,
+      "speaker": "SPEAKER_00",
+      "text": "You know, they have a bit of expandable income to spend on this sort of thing."
+    },
+    {
+      "start": 1265.0,
+      "end": 1267.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think perhaps that age group is significant as well."
+    },
+    {
+      "start": 1267.0,
+      "end": 1270.0,
+      "speaker": "SPEAKER_00",
+      "text": "Because those are people who use the computer,"
+    },
+    {
+      "start": 1270.0,
+      "end": 1273.0,
+      "speaker": "SPEAKER_00",
+      "text": "who are familiar with computers in their everyday work."
+    },
+    {
+      "start": 1273.0,
+      "end": 1276.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think people who are baby books."
+    },
+    {
+      "start": 1276.0,
+      "end": 1280.0,
+      "speaker": "SPEAKER_00",
+      "text": "I wouldn't say 35, but people are on a foundation above now,"
+    },
+    {
+      "start": 1280.0,
+      "end": 1284.0,
+      "speaker": "SPEAKER_00",
+      "text": "would not be so dependent and reliant on it."
+    },
+    {
+      "start": 1284.0,
+      "end": 1286.0,
+      "speaker": "SPEAKER_00",
+      "text": "They're mobile phone or something like that."
+    },
+    {
+      "start": 1286.0,
+      "end": 1288.0,
+      "speaker": "SPEAKER_02",
+      "text": "So people who are gadgety, right?"
+    },
+    {
+      "start": 1288.0,
+      "end": 1289.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1289.0,
+      "end": 1292.0,
+      "speaker": "SPEAKER_00",
+      "text": "Growing up used to, you know, in schools and universities,"
+    },
+    {
+      "start": 1292.0,
+      "end": 1294.0,
+      "speaker": "SPEAKER_00",
+      "text": "and they got into their working life."
+    },
+    {
+      "start": 1294.0,
+      "end": 1295.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1295.0,
+      "end": 1297.0,
+      "speaker": "SPEAKER_00",
+      "text": "So the notch not shy away from something quite high tech."
+    },
+    {
+      "start": 1297.0,
+      "end": 1299.0,
+      "speaker": "SPEAKER_00",
+      "text": "That's a good point."
+    },
+    {
+      "start": 1299.0,
+      "end": 1300.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1300.0,
+      "end": 1307.0,
+      "speaker": "SPEAKER_00",
+      "text": "So, so, shall we make the decision to include speech recognition?"
+    },
+    {
+      "start": 1307.0,
+      "end": 1308.0,
+      "speaker": "SPEAKER_01",
+      "text": "If we can."
+    },
+    {
+      "start": 1308.0,
+      "end": 1309.0,
+      "speaker": "SPEAKER_01",
+      "text": "If we can."
+    },
+    {
+      "start": 1309.0,
+      "end": 1313.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think one thing we should try not to avoid is not to say we have to use speech recognition right now."
+    },
+    {
+      "start": 1313.0,
+      "end": 1314.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 1314.0,
+      "end": 1315.0,
+      "speaker": "SPEAKER_01",
+      "text": "Why is that?"
+    },
+    {
+      "start": 1315.0,
+      "end": 1319.0,
+      "speaker": "SPEAKER_01",
+      "text": "Based on what you've got everybody saying that you want something simple,"
+    },
+    {
+      "start": 1319.0,
+      "end": 1323.0,
+      "speaker": "SPEAKER_01",
+      "text": "you want basic stuff, and you want something that's easy to use speech recognition"
+    },
+    {
+      "start": 1323.0,
+      "end": 1325.0,
+      "speaker": "SPEAKER_01",
+      "text": "might not be the simplest thing."
+    },
+    {
+      "start": 1325.0,
+      "end": 1326.0,
+      "speaker": "SPEAKER_01",
+      "text": "Right."
+    },
+    {
+      "start": 1326.0,
+      "end": 1327.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 1327.0,
+      "end": 1328.0,
+      "speaker": "SPEAKER_00",
+      "text": "Could it be an on-off thing?"
+    },
+    {
+      "start": 1328.0,
+      "end": 1329.0,
+      "speaker": "SPEAKER_00",
+      "text": "Like, if you want it."
+    },
+    {
+      "start": 1329.0,
+      "end": 1330.0,
+      "speaker": "SPEAKER_00",
+      "text": "We can act today and deactivate it."
+    },
+    {
+      "start": 1330.0,
+      "end": 1331.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1331.0,
+      "end": 1333.0,
+      "speaker": "SPEAKER_00",
+      "text": "We're kind of locked ourselves into a particular kind of technology."
+    },
+    {
+      "start": 1333.0,
+      "end": 1334.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1334.0,
+      "end": 1338.0,
+      "speaker": "SPEAKER_00",
+      "text": "Other than focusing on exactly what other features that we're going to say."
+    },
+    {
+      "start": 1338.0,
+      "end": 1339.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1339.0,
+      "end": 1340.0,
+      "speaker": "SPEAKER_00",
+      "text": "Sure."
+    },
+    {
+      "start": 1340.0,
+      "end": 1341.0,
+      "speaker": "SPEAKER_00",
+      "text": "Say, speech recognition is good for this."
+    },
+    {
+      "start": 1341.0,
+      "end": 1343.0,
+      "speaker": "SPEAKER_02",
+      "text": "Speech recognition is not good for this."
+    },
+    {
+      "start": 1343.0,
+      "end": 1344.0,
+      "speaker": "SPEAKER_00",
+      "text": "Sure."
+    },
+    {
+      "start": 1344.0,
+      "end": 1346.0,
+      "speaker": "SPEAKER_00",
+      "text": "I suggest that we think about speech recognition."
+    },
+    {
+      "start": 1346.0,
+      "end": 1347.0,
+      "speaker": "SPEAKER_00",
+      "text": "Sure."
+    },
+    {
+      "start": 1347.0,
+      "end": 1349.0,
+      "speaker": "SPEAKER_00",
+      "text": "It's something that can be used to fulfill our functions."
+    },
+    {
+      "start": 1349.0,
+      "end": 1350.0,
+      "speaker": "SPEAKER_00",
+      "text": "Uh-huh."
+    },
+    {
+      "start": 1350.0,
+      "end": 1353.0,
+      "speaker": "SPEAKER_00",
+      "text": "And then, you know, the day we don't look at the technology, we'll get the function first."
+    },
+    {
+      "start": 1353.0,
+      "end": 1354.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1354.0,
+      "end": 1355.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 1355.0,
+      "end": 1358.0,
+      "speaker": "SPEAKER_00",
+      "text": "Well, do you want to give us your presentation, and then we can..."
+    },
+    {
+      "start": 1358.0,
+      "end": 1362.0,
+      "speaker": "SPEAKER_00",
+      "text": "I don't mind if you need good ideas, set all deliver our presentations and then discuss,"
+    },
+    {
+      "start": 1362.0,
+      "end": 1363.0,
+      "speaker": "SPEAKER_03",
+      "text": "but this is a hybrid."
+    },
+    {
+      "start": 1363.0,
+      "end": 1366.0,
+      "speaker": "SPEAKER_03",
+      "text": "Good to get ideas out while the direction mind."
+    },
+    {
+      "start": 1366.0,
+      "end": 1367.0,
+      "speaker": "SPEAKER_03",
+      "text": "Exactly."
+    },
+    {
+      "start": 1367.0,
+      "end": 1371.0,
+      "speaker": "SPEAKER_03",
+      "text": "And suddenly it's just occurred to me as well as if we make it speech recognition."
+    },
+    {
+      "start": 1371.0,
+      "end": 1379.0,
+      "speaker": "SPEAKER_03",
+      "text": "Speech recognition, if we incorporate speech recognition, that's appealing to people, maybe with physical disability as well."
+    },
+    {
+      "start": 1379.0,
+      "end": 1380.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1380.0,
+      "end": 1386.0,
+      "speaker": "SPEAKER_00",
+      "text": "And not losing, and also it helps in terms of people not losing this, you know, they're saying,"
+    },
+    {
+      "start": 1386.0,
+      "end": 1388.0,
+      "speaker": "SPEAKER_01",
+      "text": "oh, I lose it in the couch."
+    },
+    {
+      "start": 1388.0,
+      "end": 1389.0,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah."
+    },
+    {
+      "start": 1389.0,
+      "end": 1391.0,
+      "speaker": "SPEAKER_01",
+      "text": "Like, we're kind of..."
+    },
+    {
+      "start": 1391.0,
+      "end": 1396.0,
+      "speaker": "SPEAKER_01",
+      "text": "We're sort of getting into here as mating different design features together."
+    },
+    {
+      "start": 1396.0,
+      "end": 1397.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 1397.0,
+      "end": 1404.0,
+      "speaker": "SPEAKER_01",
+      "text": "One problem is speech recognition is, I've actually seen one of them used, and the technology it was in that one wasn't particularly amazing."
+    },
+    {
+      "start": 1404.0,
+      "end": 1407.0,
+      "speaker": "SPEAKER_00",
+      "text": "So you end up yelling control for hours, scratching all up."
+    },
+    {
+      "start": 1407.0,
+      "end": 1408.0,
+      "speaker": "SPEAKER_00",
+      "text": "I really have seen one before."
+    },
+    {
+      "start": 1408.0,
+      "end": 1414.0,
+      "speaker": "SPEAKER_00",
+      "text": "Do you think maybe we need, like, further advances in that kind of area until it's worthwhile to incorporate it?"
+    },
+    {
+      "start": 1414.0,
+      "end": 1416.0,
+      "speaker": "SPEAKER_00",
+      "text": "It could probably be quite expensive to..."
+    },
+    {
+      "start": 1416.0,
+      "end": 1418.0,
+      "speaker": "SPEAKER_00",
+      "text": "Of course, yes."
+    },
+    {
+      "start": 1418.0,
+      "end": 1421.0,
+      "speaker": "SPEAKER_00",
+      "text": "There you go."
+    },
+    {
+      "start": 1421.0,
+      "end": 1422.0,
+      "speaker": "SPEAKER_00",
+      "text": "Nice."
+    },
+    {
+      "start": 1422.0,
+      "end": 1425.0,
+      "speaker": "SPEAKER_00",
+      "text": "Well, this is just the working design."
+    },
+    {
+      "start": 1426.0,
+      "end": 1429.0,
+      "speaker": "SPEAKER_00",
+      "text": "Well, this is just how I would go about it."
+    },
+    {
+      "start": 1429.0,
+      "end": 1432.0,
+      "speaker": "SPEAKER_01",
+      "text": "I guess I try to define what we're doing now."
+    },
+    {
+      "start": 1432.0,
+      "end": 1434.0,
+      "speaker": "SPEAKER_01",
+      "text": "We're trying to define what we're trying to get done."
+    },
+    {
+      "start": 1434.0,
+      "end": 1437.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think in a practical way, we kind of know what it is."
+    },
+    {
+      "start": 1437.0,
+      "end": 1440.0,
+      "speaker": "SPEAKER_01",
+      "text": "We've used it with the familiar with it, but we can't..."
+    },
+    {
+      "start": 1440.0,
+      "end": 1446.0,
+      "speaker": "SPEAKER_01",
+      "text": "If we have a narrowed down exactly what are the things we're trying to fulfill, like, design the basics."
+    },
+    {
+      "start": 1446.0,
+      "end": 1449.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think back in the back of our minds, we know what the basics are."
+    },
+    {
+      "start": 1449.0,
+      "end": 1453.0,
+      "speaker": "SPEAKER_01",
+      "text": "This is a change channel, just a change volume, but in specific swear..."
+    },
+    {
+      "start": 1453.0,
+      "end": 1455.0,
+      "speaker": "SPEAKER_01",
+      "text": "Which one of the basics are you trying to target?"
+    },
+    {
+      "start": 1455.0,
+      "end": 1460.0,
+      "speaker": "SPEAKER_01",
+      "text": "Are there certain parts of the basics that are more important or less important than the basics?"
+    },
+    {
+      "start": 1460.0,
+      "end": 1464.0,
+      "speaker": "SPEAKER_01",
+      "text": "I mean, the idea is just to get everybody to..."
+    },
+    {
+      "start": 1464.0,
+      "end": 1469.0,
+      "speaker": "SPEAKER_02",
+      "text": "I usually have a design as a basic."
+    },
+    {
+      "start": 1469.0,
+      "end": 1472.0,
+      "speaker": "SPEAKER_02",
+      "text": "So, you know, things that just start everything going."
+    },
+    {
+      "start": 1472.0,
+      "end": 1477.0,
+      "speaker": "SPEAKER_03",
+      "text": "But I guess everybody does have some ideas and I think you can use that."
+    },
+    {
+      "start": 1478.0,
+      "end": 1483.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay, this finding thing is a little bit confusing, so I'll go into the diagram."
+    },
+    {
+      "start": 1483.0,
+      "end": 1486.0,
+      "speaker": "SPEAKER_02",
+      "text": "It just explains how the process goes through."
+    },
+    {
+      "start": 1486.0,
+      "end": 1491.0,
+      "speaker": "SPEAKER_03",
+      "text": "From the basic technology point of view, the basic steps that you need in the diagram,"
+    },
+    {
+      "start": 1491.0,
+      "end": 1493.0,
+      "speaker": "SPEAKER_03",
+      "text": "this, like, copy works better."
+    },
+    {
+      "start": 1493.0,
+      "end": 1498.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay, you need some power source, the battery is on the computer."
+    },
+    {
+      "start": 1498.0,
+      "end": 1505.0,
+      "speaker": "SPEAKER_03",
+      "text": "And that power source is important because it ties you down to how long the device will last."
+    },
+    {
+      "start": 1505.0,
+      "end": 1509.0,
+      "speaker": "SPEAKER_03",
+      "text": "It ties you down perhaps a bit later on in terms of technologies."
+    },
+    {
+      "start": 1509.0,
+      "end": 1514.0,
+      "speaker": "SPEAKER_00",
+      "text": "How far you can transmit the signal or the complexity of the functions that you want."
+    },
+    {
+      "start": 1514.0,
+      "end": 1516.0,
+      "speaker": "SPEAKER_00",
+      "text": "Like, for example, voice recognition, right?"
+    },
+    {
+      "start": 1516.0,
+      "end": 1519.0,
+      "speaker": "SPEAKER_00",
+      "text": "That might be constrained because you might need to power a microphone,"
+    },
+    {
+      "start": 1519.0,
+      "end": 1523.0,
+      "speaker": "SPEAKER_00",
+      "text": "or you might need to power other things, and that's one perhaps constraint."
+    },
+    {
+      "start": 1526.0,
+      "end": 1530.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, the basic thing is, there's a user interface where people punch a button"
+    },
+    {
+      "start": 1530.0,
+      "end": 1535.0,
+      "speaker": "SPEAKER_00",
+      "text": "or talk into it or smile to it, blink their eyes, whatever."
+    },
+    {
+      "start": 1535.0,
+      "end": 1540.0,
+      "speaker": "SPEAKER_00",
+      "text": "And that picks up an input from the user."
+    },
+    {
+      "start": 1540.0,
+      "end": 1545.0,
+      "speaker": "SPEAKER_00",
+      "text": "A series of logic has to decide what the user is telling the device,"
+    },
+    {
+      "start": 1545.0,
+      "end": 1549.0,
+      "speaker": "SPEAKER_00",
+      "text": "and the device has to, based on push button A,"
+    },
+    {
+      "start": 1549.0,
+      "end": 1553.0,
+      "speaker": "SPEAKER_01",
+      "text": "so I would do something with button A to maybe button A as a power button."
+    },
+    {
+      "start": 1553.0,
+      "end": 1556.0,
+      "speaker": "SPEAKER_01",
+      "text": "And then it needs to be able to send this signal to the device itself,"
+    },
+    {
+      "start": 1556.0,
+      "end": 1559.0,
+      "speaker": "SPEAKER_01",
+      "text": "which is the receiver here."
+    },
+    {
+      "start": 1559.0,
+      "end": 1562.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think that's good."
+    },
+    {
+      "start": 1562.0,
+      "end": 1565.0,
+      "speaker": "SPEAKER_01",
+      "text": "It's fairly general."
+    },
+    {
+      "start": 1565.0,
+      "end": 1568.0,
+      "speaker": "SPEAKER_01",
+      "text": "And I guess the purpose of this is also not to restrict you."
+    },
+    {
+      "start": 1568.0,
+      "end": 1572.0,
+      "speaker": "SPEAKER_01",
+      "text": "In the way you're thinking like voice recognition,"
+    },
+    {
+      "start": 1572.0,
+      "end": 1576.0,
+      "speaker": "SPEAKER_01",
+      "text": "that if it's something which is important, then we just add more power."
+    },
+    {
+      "start": 1576.0,
+      "end": 1578.0,
+      "speaker": "SPEAKER_01",
+      "text": "Rather than having a thing that we don't have enough power,"
+    },
+    {
+      "start": 1578.0,
+      "end": 1581.0,
+      "speaker": "SPEAKER_01",
+      "text": "so it's not going to be constrained in that sense."
+    },
+    {
+      "start": 1581.0,
+      "end": 1584.0,
+      "speaker": "SPEAKER_01",
+      "text": "But these are, you know, the needs, what?"
+    },
+    {
+      "start": 1584.0,
+      "end": 1587.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 1587.0,
+      "end": 1592.0,
+      "speaker": "SPEAKER_01",
+      "text": "So I guess the rest of it, I think we should maybe want to go back to what the functions are."
+    },
+    {
+      "start": 1592.0,
+      "end": 1595.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think that's one of the most difficult."
+    },
+    {
+      "start": 1595.0,
+      "end": 1598.0,
+      "speaker": "SPEAKER_01",
+      "text": "Well, do you want to finish up your presentation?"
+    },
+    {
+      "start": 1598.0,
+      "end": 1601.0,
+      "speaker": "SPEAKER_01",
+      "text": "Are you all done?"
+    },
+    {
+      "start": 1601.0,
+      "end": 1603.0,
+      "speaker": "SPEAKER_03",
+      "text": "Oh, it's just putting the rest of it into words,"
+    },
+    {
+      "start": 1603.0,
+      "end": 1608.0,
+      "speaker": "SPEAKER_03",
+      "text": "but it's essentially something you have a time later."
+    },
+    {
+      "start": 1608.0,
+      "end": 1611.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 1611.0,
+      "end": 1616.0,
+      "speaker": "SPEAKER_01",
+      "text": "So, like on the, I mean, since we're on the topic of the technology,"
+    },
+    {
+      "start": 1616.0,
+      "end": 1619.0,
+      "speaker": "SPEAKER_02",
+      "text": "are there any like what are our options?"
+    },
+    {
+      "start": 1619.0,
+      "end": 1621.0,
+      "speaker": "SPEAKER_02",
+      "text": "What's what is in?"
+    },
+    {
+      "start": 1621.0,
+      "end": 1624.0,
+      "speaker": "SPEAKER_00",
+      "text": "Is this the only way that we go about it?"
+    },
+    {
+      "start": 1624.0,
+      "end": 1626.0,
+      "speaker": "SPEAKER_00",
+      "text": "Are there other?"
+    },
+    {
+      "start": 1626.0,
+      "end": 1628.0,
+      "speaker": "SPEAKER_00",
+      "text": "These on technology options in that sense,"
+    },
+    {
+      "start": 1628.0,
+      "end": 1633.0,
+      "speaker": "SPEAKER_00",
+      "text": "this is just the basic principle of principles and basic components that I need it."
+    },
+    {
+      "start": 1633.0,
+      "end": 1636.0,
+      "speaker": "SPEAKER_00",
+      "text": "For example, if you needed,"
+    },
+    {
+      "start": 1636.0,
+      "end": 1639.0,
+      "speaker": "SPEAKER_00",
+      "text": "if needed to add a voice recognition,"
+    },
+    {
+      "start": 1639.0,
+      "end": 1644.0,
+      "speaker": "SPEAKER_00",
+      "text": "the user interface would be spoken down more than that."
+    },
+    {
+      "start": 1644.0,
+      "end": 1649.0,
+      "speaker": "SPEAKER_00",
+      "text": "So it's just how we're kind of modularizing the whole thing."
+    },
+    {
+      "start": 1649.0,
+      "end": 1652.0,
+      "speaker": "SPEAKER_01",
+      "text": "So each component represents one function."
+    },
+    {
+      "start": 1652.0,
+      "end": 1657.0,
+      "speaker": "SPEAKER_01",
+      "text": "But I think the basic functions are the logic, the transmitter, and the receiver,"
+    },
+    {
+      "start": 1657.0,
+      "end": 1660.0,
+      "speaker": "SPEAKER_01",
+      "text": "and the power are things that you won't have to care about."
+    },
+    {
+      "start": 1660.0,
+      "end": 1664.0,
+      "speaker": "SPEAKER_01",
+      "text": "And those are things that, based on what your user interface requires,"
+    },
+    {
+      "start": 1664.0,
+      "end": 1666.0,
+      "speaker": "SPEAKER_01",
+      "text": "they will add more functionality to it."
+    },
+    {
+      "start": 1666.0,
+      "end": 1668.0,
+      "speaker": "SPEAKER_01",
+      "text": "There might be one other consideration"
+    },
+    {
+      "start": 1668.0,
+      "end": 1674.0,
+      "speaker": "SPEAKER_03",
+      "text": "which would be the transmission between the remote control and the TV, for example."
+    },
+    {
+      "start": 1674.0,
+      "end": 1676.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 1676.0,
+      "end": 1680.0,
+      "speaker": "SPEAKER_03",
+      "text": "Are we going to restrict ourselves to using the traditional technologies and then the data?"
+    },
+    {
+      "start": 1680.0,
+      "end": 1681.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1681.0,
+      "end": 1684.0,
+      "speaker": "SPEAKER_00",
+      "text": "Because that's something you need to actually be physically pointing to."
+    },
+    {
+      "start": 1684.0,
+      "end": 1685.0,
+      "speaker": "SPEAKER_00",
+      "text": "Right."
+    },
+    {
+      "start": 1685.0,
+      "end": 1688.0,
+      "speaker": "SPEAKER_00",
+      "text": "Well, a way that was expressed in the new requirements"
+    },
+    {
+      "start": 1688.0,
+      "end": 1694.0,
+      "speaker": "SPEAKER_00",
+      "text": "was that if we made this too complex, it would affect how long it took us to get this to market."
+    },
+    {
+      "start": 1694.0,
+      "end": 1699.0,
+      "speaker": "SPEAKER_01",
+      "text": "As a suspect, it might be a good idea to restrict our kind of creative influence"
+    },
+    {
+      "start": 1699.0,
+      "end": 1704.0,
+      "speaker": "SPEAKER_01",
+      "text": "on this on the user interface and not worry so much about how we transmit it."
+    },
+    {
+      "start": 1704.0,
+      "end": 1707.0,
+      "speaker": "SPEAKER_01",
+      "text": "Because I mean, it's tried and tested and for add."
+    },
+    {
+      "start": 1707.0,
+      "end": 1710.0,
+      "speaker": "SPEAKER_01",
+      "text": "There might be a little problem with the transmission."
+    },
+    {
+      "start": 1710.0,
+      "end": 1713.0,
+      "speaker": "SPEAKER_00",
+      "text": "In particular, right now, since we're talking about voice recognition."
+    },
+    {
+      "start": 1713.0,
+      "end": 1718.0,
+      "speaker": "SPEAKER_00",
+      "text": "If somebody's going to talk to the device, you really want them to hold it to them."
+    },
+    {
+      "start": 1718.0,
+      "end": 1720.0,
+      "speaker": "SPEAKER_00",
+      "text": "You may not require that."
+    },
+    {
+      "start": 1720.0,
+      "end": 1725.0,
+      "speaker": "SPEAKER_00",
+      "text": "You know, it's something very natural, I guess, to hold it,"
+    },
+    {
+      "start": 1725.0,
+      "end": 1728.0,
+      "speaker": "Unknown",
+      "text": "signal to the user and push a button maybe to start talking about it."
+    },
+    {
+      "start": 1728.0,
+      "end": 1730.0,
+      "speaker": "Unknown",
+      "text": "Then you need to send a signal out."
+    },
+    {
+      "start": 1730.0,
+      "end": 1733.0,
+      "speaker": "Unknown",
+      "text": "So if you're using infrared, the line of sight,"
+    },
+    {
+      "start": 1733.0,
+      "end": 1737.0,
+      "speaker": "Unknown",
+      "text": "I'll say the TV is at that chair and I'm standing in front of here and I'm transmitting it to you."
+    },
+    {
+      "start": 1737.0,
+      "end": 1738.0,
+      "speaker": "Unknown",
+      "text": "I'll block it."
+    },
+    {
+      "start": 1738.0,
+      "end": 1739.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1739.0,
+      "end": 1744.0,
+      "speaker": "Unknown",
+      "text": "So in that sense, there's not really a restriction, but there's something you may have to think about later on in the process."
+    },
+    {
+      "start": 1744.0,
+      "end": 1745.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1745.0,
+      "end": 1750.0,
+      "speaker": "Unknown",
+      "text": "And just a clarification before we finish this, is our controller,"
+    },
+    {
+      "start": 1750.0,
+      "end": 1762.0,
+      "speaker": "Unknown",
+      "text": "have the option of being on a standard frequency as all of the other equipment so that the one controller can control several pieces of equipment?"
+    },
+    {
+      "start": 1762.0,
+      "end": 1768.0,
+      "speaker": "Unknown",
+      "text": "Specific information, but I think that one indication of infrared means that you just target an individual device."
+    },
+    {
+      "start": 1768.0,
+      "end": 1769.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1769.0,
+      "end": 1771.0,
+      "speaker": "Unknown",
+      "text": "Because infrared is something you should have been having."
+    },
+    {
+      "start": 1771.0,
+      "end": 1777.0,
+      "speaker": "Unknown",
+      "text": "Well, we've in the new requirements spec, they said just to focus on a TV, so that's what we should do for now, I think."
+    },
+    {
+      "start": 1777.0,
+      "end": 1785.0,
+      "speaker": "Unknown",
+      "text": "Something I was wondering about with the power, is it worth considering having a charging unit as opposed to just regular batteries?"
+    },
+    {
+      "start": 1785.0,
+      "end": 1791.0,
+      "speaker": "Unknown",
+      "text": "I mean, is that something really want to go into to think or should we just consider running on regular batteries?"
+    },
+    {
+      "start": 1791.0,
+      "end": 1793.0,
+      "speaker": "Unknown",
+      "text": "From the component point of view, there's added complexity."
+    },
+    {
+      "start": 1793.0,
+      "end": 1794.0,
+      "speaker": "Unknown",
+      "text": "Uh-huh."
+    },
+    {
+      "start": 1794.0,
+      "end": 1795.0,
+      "speaker": "Unknown",
+      "text": "You add cost to it."
+    },
+    {
+      "start": 1795.0,
+      "end": 1796.0,
+      "speaker": "Unknown",
+      "text": "Uh-huh."
+    },
+    {
+      "start": 1796.0,
+      "end": 1800.0,
+      "speaker": "Unknown",
+      "text": "And then there should probably be the fact that you need another physical component, you need a docking cradle."
+    },
+    {
+      "start": 1800.0,
+      "end": 1801.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1801.0,
+      "end": 1802.0,
+      "speaker": "Unknown",
+      "text": "Put it into charge."
+    },
+    {
+      "start": 1802.0,
+      "end": 1803.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1803.0,
+      "end": 1805.0,
+      "speaker": "Unknown",
+      "text": "You need to get the user to plug it in."
+    },
+    {
+      "start": 1805.0,
+      "end": 1806.0,
+      "speaker": "Unknown",
+      "text": "Okay, so."
+    },
+    {
+      "start": 1806.0,
+      "end": 1811.0,
+      "speaker": "Unknown",
+      "text": "Most users already use the right of buying batteries and putting it into the solar panel."
+    },
+    {
+      "start": 1811.0,
+      "end": 1820.0,
+      "speaker": "Unknown",
+      "text": "Unless the controller is going to consume a lot of batteries, like, it's going to run through like, the batteries a month, then I don't think you charge about something."
+    },
+    {
+      "start": 1820.0,
+      "end": 1824.0,
+      "speaker": "Unknown",
+      "text": "Okay, so just stick to regular, okay."
+    },
+    {
+      "start": 1824.0,
+      "end": 1827.0,
+      "speaker": "Unknown",
+      "text": "Um, right."
+    },
+    {
+      "start": 1827.0,
+      "end": 1841.0,
+      "speaker": "Unknown",
+      "text": "So, busy, the, um, I'm just going to just recap what I said at the start was that, um, the, the whole point of this meeting was to absolutely finalize who we're going to aim this at."
+    },
+    {
+      "start": 1841.0,
+      "end": 1843.0,
+      "speaker": "Unknown",
+      "text": "And what exactly the product is going to do."
+    },
+    {
+      "start": 1843.0,
+      "end": 1853.0,
+      "speaker": "Unknown",
+      "text": "So, um, just to recap on, are we all happy about the idea of, um, aiming the product at, um, the 15 to 35."
+    },
+    {
+      "start": 1853.0,
+      "end": 1854.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1854.0,
+      "end": 1862.0,
+      "speaker": "Unknown",
+      "text": "Um, and also the, the, the actual functions of what it's going to do, do you want to recap on that Craig?"
+    },
+    {
+      "start": 1862.0,
+      "end": 1867.0,
+      "speaker": "Unknown",
+      "text": "Um, I think we used to say that it was going to be the most basic stuff possible."
+    },
+    {
+      "start": 1867.0,
+      "end": 1871.0,
+      "speaker": "Unknown",
+      "text": "Um, on and off, up and down channel, up and down volume."
+    },
+    {
+      "start": 1871.0,
+      "end": 1873.0,
+      "speaker": "Unknown",
+      "text": "And skip to the channel."
+    },
+    {
+      "start": 1873.0,
+      "end": 1874.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1874.0,
+      "end": 1878.0,
+      "speaker": "Unknown",
+      "text": "Is it going to include any of the, uh, more advanced features?"
+    },
+    {
+      "start": 1878.0,
+      "end": 1880.0,
+      "speaker": "Unknown",
+      "text": "Are we going to eliminate those?"
+    },
+    {
+      "start": 1880.0,
+      "end": 1887.0,
+      "speaker": "Unknown",
+      "text": "Um, I think we can include you, but apart from that, um, I think you just go for the simplest."
+    },
+    {
+      "start": 1887.0,
+      "end": 1888.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1888.0,
+      "end": 1895.0,
+      "speaker": "Unknown",
+      "text": "Is it, is it, is it, is it not an option still that we include some things just as a sort of under, like sort of under a door?"
+    },
+    {
+      "start": 1895.0,
+      "end": 1897.0,
+      "speaker": "Unknown",
+      "text": "Yeah, it's as optional function."
+    },
+    {
+      "start": 1897.0,
+      "end": 1907.0,
+      "speaker": "Unknown",
+      "text": "What, what I might be a bit worried about is if someone was had previously developed habits of expecting to control surround sound or this and that with their controller."
+    },
+    {
+      "start": 1907.0,
+      "end": 1911.0,
+      "speaker": "Unknown",
+      "text": "And then, and then they, you know, they get ours."
+    },
+    {
+      "start": 1911.0,
+      "end": 1913.0,
+      "speaker": "Unknown",
+      "text": "It doesn't, it doesn't have that."
+    },
+    {
+      "start": 1913.0,
+      "end": 1916.0,
+      "speaker": "Unknown",
+      "text": "I don't know if that'd be a problem."
+    },
+    {
+      "start": 1916.0,
+      "end": 1923.0,
+      "speaker": "Unknown",
+      "text": "Another thing that you're saying about tele guys and people, maybe I could suggest to be big and bad news,"
+    },
+    {
+      "start": 1923.0,
+      "end": 1924.0,
+      "speaker": "Unknown",
+      "text": "be simple categories."
+    },
+    {
+      "start": 1924.0,
+      "end": 1925.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1925.0,
+      "end": 1926.0,
+      "speaker": "Unknown",
+      "text": "One would be audio control."
+    },
+    {
+      "start": 1926.0,
+      "end": 1928.0,
+      "speaker": "Unknown",
+      "text": "One would be video control."
+    },
+    {
+      "start": 1928.0,
+      "end": 1929.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1929.0,
+      "end": 1934.0,
+      "speaker": "Unknown",
+      "text": "You know, the device, um, this may not met very well to advanced functionality, especially."
+    },
+    {
+      "start": 1934.0,
+      "end": 1942.0,
+      "speaker": "Unknown",
+      "text": "But I think that, um, from a manufacturer, a point of view, a person designing the device, but I think from the point of view of a person using it,"
+    },
+    {
+      "start": 1942.0,
+      "end": 1949.0,
+      "speaker": "Unknown",
+      "text": "by, you know, a TV or something they see and something they hear, um, and something they do, but those things do, like, turn it on and turn it off."
+    },
+    {
+      "start": 1949.0,
+      "end": 1950.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1950.0,
+      "end": 1951.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1951.0,
+      "end": 1955.0,
+      "speaker": "Unknown",
+      "text": "So what we could have is like two buckets, where you could scroll things into, like, if you want this feature, that's where it ends."
+    },
+    {
+      "start": 1955.0,
+      "end": 1956.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1956.0,
+      "end": 1959.0,
+      "speaker": "Unknown",
+      "text": "And then from there, this item is basic, but non basic."
+    },
+    {
+      "start": 1959.0,
+      "end": 1960.0,
+      "speaker": "Unknown",
+      "text": "Okay, okay."
+    },
+    {
+      "start": 1960.0,
+      "end": 1961.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1961.0,
+      "end": 1962.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1962.0,
+      "end": 1963.0,
+      "speaker": "Unknown",
+      "text": "Um, okay."
+    },
+    {
+      "start": 1963.0,
+      "end": 1966.0,
+      "speaker": "Unknown",
+      "text": "Well, I've got a kind of got five minutes to wrap up now."
+    },
+    {
+      "start": 1966.0,
+      "end": 1968.0,
+      "speaker": "Unknown",
+      "text": "And next thing we're doing seven months."
+    },
+    {
+      "start": 1968.0,
+      "end": 1973.0,
+      "speaker": "Unknown",
+      "text": "And then we're going to have 30 minutes of working on the next stage."
+    },
+    {
+      "start": 1973.0,
+      "end": 1980.0,
+      "speaker": "Unknown",
+      "text": "Um, so I'll be pulling the minutes of this, uh, this meeting into the project documents folder."
+    },
+    {
+      "start": 1980.0,
+      "end": 1986.0,
+      "speaker": "Unknown",
+      "text": "Um, so, uh, I guess just to, just to confirm that we need to be able to do this."
+    },
+    {
+      "start": 1986.0,
+      "end": 1994.0,
+      "speaker": "Unknown",
+      "text": "Um, so, uh, I guess just to confirm that we know what we're doing in the next, well, in the 30 minutes after lunch anyway."
+    },
+    {
+      "start": 1994.0,
+      "end": 2002.0,
+      "speaker": "Unknown",
+      "text": "Um, for, uh, our industrial designer, you're going to be thinking about the components concept, um, user-in-fist designer."
+    },
+    {
+      "start": 2002.0,
+      "end": 2005.0,
+      "speaker": "Unknown",
+      "text": "You're going to be thinking about our user interface and marketing."
+    },
+    {
+      "start": 2005.0,
+      "end": 2010.0,
+      "speaker": "Unknown",
+      "text": "You're going to be thinking what trend watching, um, and you'll all get specific instructions as well."
+    },
+    {
+      "start": 2010.0,
+      "end": 2018.0,
+      "speaker": "Unknown",
+      "text": "So, um, I know just, just to ask now if you've got anything else you thought about while we've been talking."
+    },
+    {
+      "start": 2018.0,
+      "end": 2023.0,
+      "speaker": "Unknown",
+      "text": "And do you want to start with David, then I'll just say it all."
+    },
+    {
+      "start": 2023.0,
+      "end": 2025.0,
+      "speaker": "Unknown",
+      "text": "No, okay."
+    },
+    {
+      "start": 2025.0,
+      "end": 2037.0,
+      "speaker": "Unknown",
+      "text": "Um, yeah, just, I just wanted to ask then before we wrap up, should we agree for sake of, um, sort of clarity and when we, when we resume that we'll use this idea, David's proposal, we think of these three sort of buckets."
+    },
+    {
+      "start": 2037.0,
+      "end": 2040.0,
+      "speaker": "Unknown",
+      "text": "Yeah, yeah, I think that's definitely a good idea."
+    },
+    {
+      "start": 2040.0,
+      "end": 2042.0,
+      "speaker": "Unknown",
+      "text": "Okay, we're talking about this."
+    },
+    {
+      "start": 2042.0,
+      "end": 2043.0,
+      "speaker": "Unknown",
+      "text": "Uh-huh."
+    },
+    {
+      "start": 2043.0,
+      "end": 2044.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2044.0,
+      "end": 2046.0,
+      "speaker": "Unknown",
+      "text": "Okay, great. Just about the three buckets."
+    },
+    {
+      "start": 2046.0,
+      "end": 2048.0,
+      "speaker": "Unknown",
+      "text": "Um, what would go on there to device functions one?"
+    },
+    {
+      "start": 2048.0,
+      "end": 2050.0,
+      "speaker": "Unknown",
+      "text": "Um, things like on-off."
+    },
+    {
+      "start": 2050.0,
+      "end": 2053.0,
+      "speaker": "Unknown",
+      "text": "Because they don't have anything to do with what you see."
+    },
+    {
+      "start": 2053.0,
+      "end": 2054.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2054.0,
+      "end": 2057.0,
+      "speaker": "Unknown",
+      "text": "I mean, in terms of picture and the entertainment value."
+    },
+    {
+      "start": 2057.0,
+      "end": 2059.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2059.0,
+      "end": 2061.0,
+      "speaker": "Unknown",
+      "text": "So, uh, in, in channel."
+    },
+    {
+      "start": 2061.0,
+      "end": 2062.0,
+      "speaker": "Unknown",
+      "text": "In channel."
+    },
+    {
+      "start": 2062.0,
+      "end": 2067.0,
+      "speaker": "Unknown",
+      "text": "Because the on-off also goes, you know, like on off like power, not on off sound."
+    },
+    {
+      "start": 2067.0,
+      "end": 2068.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2068.0,
+      "end": 2076.0,
+      "speaker": "Unknown",
+      "text": "Although you don't turn off some stereo on your TV, but, um, you might want to, you know, turn off the sound so you want to pick up the phone and mute button."
+    },
+    {
+      "start": 2076.0,
+      "end": 2077.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2077.0,
+      "end": 2082.0,
+      "speaker": "Unknown",
+      "text": "You have, you have a choice of putting it onto, um, others or device."
+    },
+    {
+      "start": 2082.0,
+      "end": 2085.0,
+      "speaker": "Unknown",
+      "text": "Device is basically anything which we can't categorize."
+    },
+    {
+      "start": 2085.0,
+      "end": 2091.0,
+      "speaker": "Unknown",
+      "text": "Okay, so you're going to have, um, audio, which is going to be like, you know, your bass settings and actual volume."
+    },
+    {
+      "start": 2091.0,
+      "end": 2093.0,
+      "speaker": "Unknown",
+      "text": "I think to do with what you hear, right?"
+    },
+    {
+      "start": 2093.0,
+      "end": 2094.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2094.0,
+      "end": 2095.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2095.0,
+      "end": 2096.0,
+      "speaker": "Unknown",
+      "text": "And then visual."
+    },
+    {
+      "start": 2096.0,
+      "end": 2098.0,
+      "speaker": "Unknown",
+      "text": "There's anything that you can see."
+    },
+    {
+      "start": 2098.0,
+      "end": 2099.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2099.0,
+      "end": 2101.0,
+      "speaker": "Unknown",
+      "text": "So brightness, contrast, things like that."
+    },
+    {
+      "start": 2101.0,
+      "end": 2106.0,
+      "speaker": "Unknown",
+      "text": "And then just actual device things like what channel you're watching, training on and off."
+    },
+    {
+      "start": 2106.0,
+      "end": 2107.0,
+      "speaker": "Unknown",
+      "text": "Stuff like that."
+    },
+    {
+      "start": 2107.0,
+      "end": 2108.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2108.0,
+      "end": 2119.0,
+      "speaker": "Unknown",
+      "text": "Um, I suppose quite likely what would happen is in the device category, there might be some which are just like the habitual standard and then others which are maybe a bit more random, which we can go other place to push."
+    },
+    {
+      "start": 2119.0,
+      "end": 2120.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2120.0,
+      "end": 2121.0,
+      "speaker": "Unknown",
+      "text": "Somewhere there."
+    },
+    {
+      "start": 2121.0,
+      "end": 2122.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2122.0,
+      "end": 2126.0,
+      "speaker": "Unknown",
+      "text": "Even if it doesn't matter very clearly what happens is that people at least have some in their mind."
+    },
+    {
+      "start": 2126.0,
+      "end": 2127.0,
+      "speaker": "Unknown",
+      "text": "It's easy to use."
+    },
+    {
+      "start": 2127.0,
+      "end": 2132.0,
+      "speaker": "Unknown",
+      "text": "I think that's one thing that, um, and I guess from the corner point of view, as well."
+    },
+    {
+      "start": 2132.0,
+      "end": 2133.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2133.0,
+      "end": 2134.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2134.0,
+      "end": 2135.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2135.0,
+      "end": 2143.0,
+      "speaker": "Unknown",
+      "text": "Um, so yeah, I guess just things to think about are, you know, like the fact that's got to look good because if you were it were, you know, targeting this up."
+    },
+    {
+      "start": 2143.0,
+      "end": 2150.0,
+      "speaker": "Unknown",
+      "text": "Um, something maybe kind of quirky and design, maybe make it kind of ergonomic kind of to hold, you know, things like that."
+    },
+    {
+      "start": 2150.0,
+      "end": 2154.0,
+      "speaker": "Unknown",
+      "text": "Um, so I guess, I guess that's it."
+    },
+    {
+      "start": 2154.0,
+      "end": 2155.0,
+      "speaker": "Unknown",
+      "text": "Right."
+    },
+    {
+      "start": 2155.0,
+      "end": 2156.0,
+      "speaker": "Unknown",
+      "text": "The meeting over."
+    },
+    {
+      "start": 2156.0,
+      "end": 2157.0,
+      "speaker": "Unknown",
+      "text": "Woohoo."
+    },
+    {
+      "start": 2157.0,
+      "end": 2159.0,
+      "speaker": "Unknown",
+      "text": "Yes."
+    },
+    {
+      "start": 2159.0,
+      "end": 2165.0,
+      "speaker": "Unknown",
+      "text": "Now we get to go find out what was picked up for lunch for us."
+    },
+    {
+      "start": 2165.0,
+      "end": 2166.0,
+      "speaker": "Unknown",
+      "text": "Yes."
+    },
+    {
+      "start": 2166.0,
+      "end": 2167.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2196.0,
+      "end": 2199.0,
+      "speaker": "Unknown",
+      "text": "You"
+    },
+    {
+      "start": 2226.0,
+      "end": 2229.0,
+      "speaker": "Unknown",
+      "text": "You"
+    },
+    {
+      "start": 2256.0,
+      "end": 2259.0,
+      "speaker": "Unknown",
+      "text": "You"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "you need to send a signal out.",
+      "assignee": "You",
+      "deadline": "Not specified",
+      "status": "Pending",
+      "priority": "Medium"
+    }
+  ],
+  "num_speakers": 4
+}

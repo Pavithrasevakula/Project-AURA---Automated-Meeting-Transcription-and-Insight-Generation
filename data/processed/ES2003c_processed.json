@@ -1,0 +1,3435 @@
+{
+  "meeting_id": "ES2003c",
+  "audio_path": "data\\raw\\ES2003c\\ES2003c.wav",
+  "whisper_transcript": " All right, yep. Okay. So we'll start off with a quick overview of the minutes. I think to sum up the last meeting with Beat is say the requirements that we've set out. Those are we were going to go for what seemed to be a fairly minimal design based on a small joystick LCD and a couple of other buttons for navigation with power being was supposed one of the main single purpose buttons. We were also going to use a novelty of being able to locate the remote control again via a small transmitter or any luck the idea to try and separate us and also because of the minimal design. Looks like we'll be able to be fairly adventurous in the actual physical shape of our remote control of any luck. Pretty much sums up the last one. So we'll just crack on. Like to maybe start with the industrial designer if it's possible. Okay. Today is the conceptual today. This meeting is a conceptual design phase and is. What parts might be made of? Can we outsource these from elsewhere? Well, we have to construct the items ourselves. I have a presentation area. I just said that in the. Yeah, okay. I'll just I'll load it up then. Oh, interface concept. That's you. We've got train watching. Components design. Okay. So. The case. That's what our first of all could be plastic. Our plastic. But later on, we can we found out that it can be rubber as well or titanium or even wood. So it's going to be probably classic. We need the infrared transmitter. Get that off the shaft. Joystick will probably never going to use it and could be. Plastic rubber even as well. If you go on to next slide. But if you go on to findings, it's two or three slides. So this is what our family can use. Three different types of batteries. Can either use a hand dynamo or the kinetic type ones. You know that they're using watches. So the power. Now the kinetic one. Because. Because that's the ones where like you the movement causes it. The battery for a watch wouldn't require a lot of power would be my one query. Is a kinetic one going to be able to supply enough power? You think watch moves around a great deal more. Yeah, I don't think it would. And so does I don't know that. Being inside and all. Probably just use conventional batteries. Which is supposed as well would allow us to go off the shelf again. You too. These are three different types of three different types of shapes. You can have what is flat one. And then more original ones are single curved one or one with a double curved. The materials are there as you can see. But can't have a titanium one for a double curved. titanium they're really strong metal. Is it also a quick sponsor? I don't know if you'd be able to. You're ahead or not the single curved double curved. Would you be able to give an example? Could you maybe draw something that you don't have to be perfect. It's just because I'm not quite sure if I understand the difference between the two. The first was thinking for to sit in your the palm of your hand. Maybe like this with the joy pod here. Just secure. And maybe. And okay, button around here so that the film can use it quite easily. I don't exactly. The public means this is probably double curved. Whereas a single curved would be. I guess. So it might literally just be two curves. Okay. Whereas this is two. So I guess that's what they mean by a double curve. Which it looks better than a single curved. You can't have it in titanium. Which is a nice material. And for the buttons. You can have the scroll wheel which they use in the mouse's. And if it requires more expensive chip to use. And if you want to use LCD to the one so as. So. So try it off there. If you want the buttons to be. Oh yeah, if you have a double curved. Control on its rover. Then you have to use over buttons as well. Of course. You're going to have to have a key and number keypad. Anyways, for the amount of channels these days. You wouldn't want to just have to scroll through all the channels together when you want to. And just the number. If you know. So. I'm going to have to have a number keypad. Okay. So. So you've got a little bit of the chip that we might require as well. Yeah. So. It depends where. I'm going to spend the money. If you want to fancy LCD. And do you have any idea. So far when we're saying that we need an advantage chip for an LCD. Does that shoot the cost up by a drastic amount or. For LCD. I think compared to this pressing of buttons. If you press the button, it sends a certain transmission. Through the infrared, whereas something if we're controlling the LCD, we definitely require a much more powerful chip. Compared to the chip you would use for pushing buttons. I think you see. Okay. The point we made if I've not overstepped. Yeah. Okay. Should I go on or go for. And. If we only have 12 pounds 50. 12 euros not even 12 pounds. 12 euros was that like eight pounds is not like that. Well, we'd also be relying on the. The bulk buying and. Producement and such. I assume we have to look into the cost. So sorry. The previous slides just explain what's in the internal components of the. You know, control. If you don't want to be further. So it just says what does. Try to take the key press into the infrared signal. And this is received by TV. The chip just needs to. Take this and. Or to take the key press. And then it's added to the trap. The amplifier. Okay. And then the next slide shows how to be a couple wires. Interact with the bookies. Developing these. To get sent to chip. So that's just how the. And it's a side on what. What is the. Okay. Here's a set of first. So in the information that you've been. Supplied how feasible. Would you say that the idea of. Using an LCD looks. I think we can do it. We use conventional batteries. Not have solar cells or a kinetic. And then. Maybe use single curved. Case. Because you might need to be curved for the. Home to use the joystick. Joystick easily. And then maybe a fast chip. I mean, that sounds like quite a good requirement to me. Conventional battery would seem to make sense. I'm not sure if there's any cost differences between single and double curved. And I am. I don't know about anybody else, but. Plastic or rubber as a traditional form of casing would seem to be. A good way forward. Actually, I can be a golden go straight for rubber. For reasons. I'll go into that. I also have a preference for. Okay. Well, based on my reasons. Yeah. Well, we want to use an interface and. Yeah. Yes. Sorry, as long as we use. Yeah. Okay. And. And. Interface concept. I'm going to have to work between the. The slides and the. Yeah. And the whiteboard because I actually have. Some fairly concrete things. It's time. Now, I was given an. An HTML file giving various ideas from. From other previous remote control designs and. I was very impressed by them. I didn't seem to read. Nothing I saw seemed to meet. The sorts of design specifications that were going for today. So what. Rather than looking at other remote. It would be better to simply look at the human hand. And try and. Try and figure out a way of laying out the elements we've already decided on. So every. Every. So the finger is each finger or some. Is wherever it needs to be already. So. Yeah. And what would basically decided on was the. The joystick to function buttons and the LCD. Just keep it paired down to the absolute minimum. I don't actually think we need the. The numeric keypad. Because if you. Because one of the menus that we could have available. The. The. The. The. The LCD. Is one where you scroll through channels. So there's something. And bear in mind since this isn't meant to work for. It's. For. For digital or. Or for cable or whatever. You're basically looking at four or five terrestrial channels. And then. And then the channel for your VCR and our DVD player. And. And. Set top box. So it's not. I'm not really excessive to consider that. Because I have two two modes, basic mode. Where the joystick left right left right for channels up down for volume. And the. And menu mode. For further functions. And the reason I was particularly interested in using rubber for this is if we're going to have a high ergonomic design. It needs to be ergonomic for left or right handed people. Can I jump in slightly. Yeah. That was the guess that double curve design is probably going to be most appropriate then. Yes, absolutely. Okay. Basically what I. Basically what the. What does it mean we'll be having. I would say the whole thing articulated at two points. So if you if you're handing it from a left or right hand, you can adjust it so that the. The else the LCD and the. The joystick would be in the right place. Also, this is a rather nice design gimmick that the. The whole thing should have sort of organic feel to it. It should be soft to touch and. Can be moved around. Okay. On to the next. To the next slide. Just letting over will probably quite tight for time as well. Okay. Because I think you've probably got a lot you'd like to say I guess. Yeah. Okay. Basically. I can. Add pretty pictures to this. The. Assuming the hand the hand to be in a sort of this position. Not holding the remote. The joystick unit should rest over the. The joint of the four finger. So it's directly visible for the thumb. And it would need to be up. It would need to be articulated just below that so that it could be switched around. For left or right handed users. So. You then have a grip section that can be more or less the same. The respective. You just have big two big buttons that cover most of the area so it can. And the upper part one for the four finger one for the middle finger. Is this the. The. This part here is the joystick. This would be the actual grip probably where you don't have the battery is well. Okay. That would be probably the bulkiest part. And you then have. At the at the bottom. The LCD and this would need to be articulated as well. And basically I want this to rest here right at the base of the wrist. So it would fit just nicely in the hand. And again, this part could be. Rotated so it can. So so that it can be adjusted either left or right handed user. So the top the top function button in basic mode would be the on half switch. And menu mode would be the enter button. And then the bottom function button switches between between modes. Now programming it. Actually this is one thing I found with. The replacement remote control programming them can be a right pain. So I thought the simplest way and that would be to have. A cable to connect it to computer some some fair. If we have some fairly fairly simple software on the computer just so that you on your computer just so that you could. Program it in a rather more comfortable interface. And you could download programs for it from. For TVs from all the main manufacturers. Though you. It would be necessary to have have a have a. Have a mode for programming it without the computer. Just in case there are there are still people left out there who don't have them yet. Yeah. Good. That's my idea. Excellent. Okay. Okay. Okay. So to gather my research to basic methods. We compared whether people want the remote control to do a lot of stuff. I wanted to look cool. And then we we research our fashion trends in Europe. What's what's the new black. You know, as it goes. Next slide. We found the north of importance. People want the remote control to look cool. More than they wanted to be cool. I think they wanted to do a lot of goods. They wanted to look like it does a lot. And if it does do a lot that's a bonus but they don't care so much. That sounds a bit like a contradiction. Technology, technical, technologically innovative. If you want it to be that but still they care more about the way it looks than what it does. So like the interface is really important. And easy to use. It just so happens that from the second point to the third point is twice as important. As the third point people want it. It has to be cooler than easy to use. You know, if it has the newer speeches, even if it's difficult to use to prefer it to have the newer speeches. And if it's easy to use that's a bonus. The fashion now this is seems better to me. But fruit and bad is the new black for furniture, for clothes, for shoes. How that relates to remote control. I don't know. But I see. I'll come onto that in the next slide. Spungy. I've always been saying everything is a new black. Spungy is a new black as well. So we had the choice between rubber and plastic. If it's a type of rubber that you can squeeze, you know, it's spongy, then that's good for it. I mentioned that. Yeah. Rubber material is the type of stressful material. Okay. Just normal rubber. Okay. So kind of spongy material. So, okay. So my personal opinion. We want some advanced internet technologically innovative obviously. But what we need is something that looks like it's from the future that looks cool. That's different. You know, that's everyone has a white remote control, black remote control. You need something cool. Like titanium is cool, but it's expensive. And maybe it's a bit of overkill for a remote control. Not a fruit and veg options. Even we go in that direction, or we stay totally away from it. I mean, the research did come up with fruit and veg, so maybe it is important. It's up to the interface guy. So if we stay away from it, you know, stay away from it. But if we're going to go along with it, then it doesn't necessarily have to be like an apple or something like that. Or a kiwi fruit. It could be something like, I say potato field, but I'm sure you guys have a much cooler idea than I do. So I think cool is the key. A few questions about a swungy remote control. I've never seen one before. I've seen plastic remote controls. I think maybe they were. I don't know, back in the day when they first come up with remote controls, they had a reason for it being. For being strong of 30. So if we want something stronger than 30, I say stable, plastical, titanium. But if we go with spongy, we can stress that you can drop this as many times as you want. It doesn't matter. Spungy material is not going to break. I just don't know how the LED and the lights are going to fit into a spongy material. Because it's not going to be completely squeezable. So how do things fit in? We're going to use spongy. We can say it's long lasting. It's damaged, resistant, and stuff like that. So just to summarize, people want stuff that's cool. That looks like it's cool. And if it is called NASA bonus, where there's no need to be people like fruiting veg, we can go down that alley or stay totally away from it. People like spongy material, we're going to use spongy material, we have to think of how practical it is and how we can further promote that idea. And also this was this year. So things change all the time every year. They always talk about this year, this is a new black. Or next year, something else is going to be the new black and we're stuck with last year's fruiting veg type stuff. Okay. That's me. Well, I would say that the most you could probably hope for is gaining a years lead on most people anyway. You always have to bring out new designs. So if we can get next year than that's possibly a good place to start anyway. It seems like a lot of components could be off the shelf, so I don't know exactly what cost would be incurred. I can see your point about the numbered key back, but I would say that we can probably incorporate it into the menu system if you need to do traversal of a large number of channels. My feeling would be that even if a later date this was to be taking control of set-top boxes as well. These are the LCD and the joystick would probably allow you to manipulate enough channel numbers for you to be. Actually, if you've got a lot of channels, the numbered key back can be quite annoying as well because if you're trying to remember what numbers the discovery child has. That's a good point. You can go for it. But if you have a menu structure, then you can subgroup them. Okay. So what it looks like to me is we'll use a large number of standard components. Say something like, I'm lifting my own battery to kind of find in most small handheld devices now. Just like we're going for a double curved design. I don't know what cost implications there are in that. Looks like we're pretty much decided on some kind of flexible rubber, for what I'd have to say. Depending on how flexible it is, we might need to have some kind of inner frame. Yeah. I would say definitely. Having the standard having it to articulate it, there would be basically two points of articulation. One below and one above the main sort of grip. Any way we could maybe remove the articulation. I can see why it looks appealing, but it could be a weak point in the structure, do you think? That would be a worry of mine. If you're going to have fruit and veg, say, you're going to have some kind of banana. I don't think there would be a structural weakness. I mean, if you have a firm substructure, you can then incorporate articulation to that. If you then have as an outer skin of flexible spongy rubber, then you have something that is very much organic. I think it would look rather cool. I mean, drawing there doesn't do it just as it makes it look a little bit more like a vibrator than a remote control. But we want that functionality. One interesting point is I don't know how serious you were there, but if we take some of the ideas over banana, why don't we make the damn thing yellow to incorporate the color of the logo? Sure. I don't know. It's certainly a different color from your average. Make it harder to lose as well. Was there anything in your research? The noise for when you lose the banana. Yeah, for when you lose the remote control. It could be like a monkey noise or something like that rather than a standard. You know, you lose the monkey, the banana. You lose the banana, you press a button, and you hear like a monkey screams or something like that to direct you towards the banana. I think that's something that could perhaps be programmable. They'll be have monkeys default. Oh, I was going to talk about the programmable remote control. I think it would be cool if you had one remote control that can work with all TVs. You know, you click a button and it finds the frequency that works with your particular television. But why you need to program it like a standard feature? I don't know. Well, basically the... For, I mean, each manufacturer will have a particular command set that the TV responds to. Not simply a matter of frequency. So, usually what's done is you have a big booklet full of different possibilities. You'll have all of them programmed into the remote and you'll have this little booklet of codes. You then find your manufacturer and try the different codes that come under that manufacturer's name until you find the right one. That's because televisions, they don't give the remote control any type of feedback when you send it. Yeah, that's right. So, that's quite annoying and we probably would still have to do that. But if we had some sort of hook up into your computer as an option, then if you've got a computer, you can avoid that rather irritating thing. An interesting point is that if the person doesn't have the computer, we can still make the process easier because instead of having to look up codes, maybe we can have it for one of the options they have, is it they look up the name of the company on the LCD and then maybe look up different names of different actual units that have been produced. Or we have the remote control just go through them until it's like, does a StuFa-correct function and such. Is it actually a book of names to digits or is it like a few pages? Booklet, some pages. I just think if we were to store this information, some type of mapping, this person probably need to use this feature like once, you know, when he first buy the remote control or whenever they buy a new television. So, once every single video is very often asked. But it's a nuisance. And it's a nuisance very close to the actual purchasing it. So it's something you're likely to be thinking about. If there's one in the shop that says it can avoid much of that nuisance, you might be favorably inclined towards it. Okay, this is just to give us a rough idea of what we're meant to be doing for the next stage. I'm pretty sure that you got that anyway. This was a conceptual one. I think we've come up, I think we've covered everything we need to here. I think we've decided on standard items for most of them, rubber and such. So when we're now looking at the detailed design and what we need to be doing for the next meeting. So for example, we'll just start at the top. You've got yourself and the industrial and designer going to be working quite closely at this stage because it'll be hard not to obviously. Looking for a phototyping of some of this description using clay. I suppose you'll be told a lot more about that as a progress. The user interface design. It looks like the idea of push forward so far is maybe more of a physical one now, possibly be more interested in maybe how the LCD is going to incorporate you think. Or do you foresee that most of the design decisions still need to be based on physical layout? Well, I think other than getting us more aesthetically pleasing form for it. Most of the layout design decisions are made, I would say. But then again, the menu structure to consider will extend. I was going to vary according to the model of television and also any customizations that the user might wish to incorporate. So one of the nice things about having an LCD and a menu structure is that there is that flexibility to it. Okay. I've got product evaluation as well. Some of these things kind of logically follow the others. How can product evaluation doesn't come after that's we seeing a product prototype? I think it would be more a case of how do you visit us performing the product evaluation once we have a model to test with. Oh, that's the okay. So there would be a case of do you think that just bringing users in to have them test out? Maybe putting a certain number of products into the field in certain places, which I suppose is quite similar. Or just kind of hitting the streets and saying, this is a new remote control. What do you think it'll look at it? At this stage, we still have no target audience. I think the target audience is pretty much anybody under the age of say maybe 60 or something will it address. The reason I'm saying that is that we're just looking at a replacement remote control, something that's stylish. So maybe you're just maybe you're not around down your target audience simply by saying it's thirst. If they're buying it that often or they're maybe looking to replace something then they've got a bit of free cash that puts them potentially in the younger age bracket. Maybe even single just for the reasons of excess cash flow. Of course, I mean at 25 years, I don't think we're looking at charging the earth for the, yeah, diverse as well as in normal bracket. My idea of the USB, I think would largely depend on the cost. USB is definitely one of the cheapest interfaces out there. But it might push the cost of the overall unit up because we require not just the connection but the chip for communicating with the rest of the system. That one would have to be based on the USB for the remote control. The idea was that maybe it could connect tops for allowing a software interface and the PC for a larger programming due to the fact that we've gone for such a nice eating minimal design normally. Definitely talking some type of. But didn't they just say it was just for TV? It's just for TV but for different programming it to use your TV you might hook it up today PC. I'm not sure but I'm thinking maybe that the additional cost of USB might be prohibitive. We don't know unless it would make sense to. But you're going to need some type of flash memory or something. Well, something that doesn't, you wouldn't have to redo the whole thing once the bad we've changed it once you've changed it. Yeah, you know, I mean it would need to have, it would need to have some sort of onboard memory anyway. For one other one thing because I do think the menus should be. Although it's not going to be terribly complicated it's just controlling one device the menu system ought to be. Or ought to be customizable and different languages and different skills. How you want to say the menu structure for looking through channels. If you've got lots of channels. If it was customizable as in different languages and stuff that does open it is supposed to be international. It would make sense to. It would make sense to. And we better be careful that the time as well. We've already had five minute warning. I would say international would make sense. You're going to look at product evaluation. I'm best heart rate up hell of a lot of crap. You're going to look a bit more at the kind of physical makeup you say looks like we're going to need it maybe a prototype in. We'll see how that goes. We're going to be supplied with the claims. Where is the claim? I think we've got an idea of where we need to go for the next meeting. We've always been going with the fashion thing. Different. Spongy. Spover. Yeah. That would be my. I think I would largely actually clear the whole. Fruit and veg. But. Spongy. I like. I like. You seem to have quite a general consensus that the idea of a. The real rubber could be quite. Yeah. I do. I do. I mean, having. Having. Bright yellow. The movie could have options for colors as well. Yeah. And again, it has the advantages being harder to lose. I mean, we are trying to promote a remote control, but. We want to keep the company brand as well. Yeah. So we always need to remember it's somewhere women to be getting this slogan on. Possibly. I'm not sure. I'm seeing a little bit of space around maybe the joystick area, which could be used. I was like, like I said before, I think we should have the RR on the on the top function. Okay. And I think that says it all really. I'm exoted. Right. See everybody in a half hour.",
+  "aligned_transcript": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "speaker": "SPEAKER_01",
+      "text": "All right, yep."
+    },
+    {
+      "start": 7.0,
+      "end": 17.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 17.0,
+      "end": 20.0,
+      "speaker": "SPEAKER_01",
+      "text": "So we'll start off with a quick overview of the minutes."
+    },
+    {
+      "start": 20.0,
+      "end": 27.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think to sum up the last meeting with Beat is say the requirements that we've set out."
+    },
+    {
+      "start": 27.0,
+      "end": 48.0,
+      "speaker": "SPEAKER_01",
+      "text": "Those are we were going to go for what seemed to be a fairly minimal design based on a small joystick LCD and a couple of other buttons for navigation with power being was supposed one of the main single purpose buttons."
+    },
+    {
+      "start": 48.0,
+      "end": 60.0,
+      "speaker": "SPEAKER_01",
+      "text": "We were also going to use a novelty of being able to locate the remote control again via a small transmitter or any luck the idea to try and separate us and also because of the minimal design."
+    },
+    {
+      "start": 60.0,
+      "end": 69.0,
+      "speaker": "SPEAKER_01",
+      "text": "Looks like we'll be able to be fairly adventurous in the actual physical shape of our remote control of any luck."
+    },
+    {
+      "start": 69.0,
+      "end": 75.0,
+      "speaker": "SPEAKER_01",
+      "text": "Pretty much sums up the last one. So we'll just crack on."
+    },
+    {
+      "start": 75.0,
+      "end": 80.0,
+      "speaker": "SPEAKER_01",
+      "text": "Like to maybe start with the industrial designer if it's possible."
+    },
+    {
+      "start": 80.0,
+      "end": 96.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay. Today is the conceptual today. This meeting is a conceptual design phase and is."
+    },
+    {
+      "start": 96.0,
+      "end": 101.0,
+      "speaker": "SPEAKER_01",
+      "text": "What parts might be made of?"
+    },
+    {
+      "start": 101.0,
+      "end": 108.0,
+      "speaker": "SPEAKER_01",
+      "text": "Can we outsource these from elsewhere? Well, we have to construct the items ourselves."
+    },
+    {
+      "start": 108.0,
+      "end": 111.0,
+      "speaker": "SPEAKER_01",
+      "text": "I have a presentation area. I just said that in the."
+    },
+    {
+      "start": 111.0,
+      "end": 121.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, okay. I'll just I'll load it up then."
+    },
+    {
+      "start": 121.0,
+      "end": 126.0,
+      "speaker": "SPEAKER_00",
+      "text": "Oh, interface concept. That's you. We've got train watching."
+    },
+    {
+      "start": 126.0,
+      "end": 131.0,
+      "speaker": "SPEAKER_03",
+      "text": "Components design."
+    },
+    {
+      "start": 132.0,
+      "end": 141.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 141.0,
+      "end": 145.0,
+      "speaker": "SPEAKER_03",
+      "text": "So."
+    },
+    {
+      "start": 145.0,
+      "end": 152.0,
+      "speaker": "SPEAKER_03",
+      "text": "The case. That's what our first of all could be plastic. Our plastic."
+    },
+    {
+      "start": 152.0,
+      "end": 159.0,
+      "speaker": "SPEAKER_03",
+      "text": "But later on, we can we found out that it can be rubber as well or titanium or even wood."
+    },
+    {
+      "start": 159.0,
+      "end": 164.0,
+      "speaker": "SPEAKER_03",
+      "text": "So it's going to be probably classic."
+    },
+    {
+      "start": 164.0,
+      "end": 169.0,
+      "speaker": "SPEAKER_01",
+      "text": "We need the infrared transmitter. Get that off the shaft."
+    },
+    {
+      "start": 169.0,
+      "end": 175.0,
+      "speaker": "SPEAKER_01",
+      "text": "Joystick will probably never going to use it and could be."
+    },
+    {
+      "start": 175.0,
+      "end": 179.0,
+      "speaker": "SPEAKER_01",
+      "text": "Plastic rubber even as well."
+    },
+    {
+      "start": 179.0,
+      "end": 183.0,
+      "speaker": "SPEAKER_00",
+      "text": "If you go on to next slide."
+    },
+    {
+      "start": 183.0,
+      "end": 189.0,
+      "speaker": "SPEAKER_03",
+      "text": "But if you go on to findings, it's two or three slides."
+    },
+    {
+      "start": 189.0,
+      "end": 195.0,
+      "speaker": "SPEAKER_03",
+      "text": "So this is what our family can use."
+    },
+    {
+      "start": 195.0,
+      "end": 199.0,
+      "speaker": "SPEAKER_01",
+      "text": "Three different types of batteries."
+    },
+    {
+      "start": 199.0,
+      "end": 206.0,
+      "speaker": "SPEAKER_00",
+      "text": "Can either use a hand dynamo or the kinetic type ones."
+    },
+    {
+      "start": 206.0,
+      "end": 210.0,
+      "speaker": "SPEAKER_03",
+      "text": "You know that they're using watches."
+    },
+    {
+      "start": 210.0,
+      "end": 213.0,
+      "speaker": "SPEAKER_03",
+      "text": "So the power."
+    },
+    {
+      "start": 213.0,
+      "end": 216.0,
+      "speaker": "SPEAKER_03",
+      "text": "Now the kinetic one."
+    },
+    {
+      "start": 216.0,
+      "end": 217.0,
+      "speaker": "SPEAKER_02",
+      "text": "Because."
+    },
+    {
+      "start": 217.0,
+      "end": 220.0,
+      "speaker": "SPEAKER_01",
+      "text": "Because that's the ones where like you the movement causes it."
+    },
+    {
+      "start": 220.0,
+      "end": 227.0,
+      "speaker": "SPEAKER_03",
+      "text": "The battery for a watch wouldn't require a lot of power would be my one query."
+    },
+    {
+      "start": 227.0,
+      "end": 233.0,
+      "speaker": "SPEAKER_01",
+      "text": "Is a kinetic one going to be able to supply enough power?"
+    },
+    {
+      "start": 233.0,
+      "end": 236.0,
+      "speaker": "SPEAKER_01",
+      "text": "You think watch moves around a great deal more."
+    },
+    {
+      "start": 236.0,
+      "end": 241.0,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, I don't think it would."
+    },
+    {
+      "start": 241.0,
+      "end": 244.0,
+      "speaker": "SPEAKER_01",
+      "text": "And so does I don't know that."
+    },
+    {
+      "start": 244.0,
+      "end": 248.0,
+      "speaker": "SPEAKER_00",
+      "text": "Being inside and all."
+    },
+    {
+      "start": 248.0,
+      "end": 253.0,
+      "speaker": "SPEAKER_03",
+      "text": "Probably just use conventional batteries."
+    },
+    {
+      "start": 253.0,
+      "end": 259.0,
+      "speaker": "SPEAKER_00",
+      "text": "Which is supposed as well would allow us to go off the shelf again."
+    },
+    {
+      "start": 259.0,
+      "end": 263.0,
+      "speaker": "SPEAKER_00",
+      "text": "You too."
+    },
+    {
+      "start": 263.0,
+      "end": 268.0,
+      "speaker": "SPEAKER_03",
+      "text": "These are three different types of three different types of shapes."
+    },
+    {
+      "start": 268.0,
+      "end": 270.0,
+      "speaker": "SPEAKER_01",
+      "text": "You can have what is flat one."
+    },
+    {
+      "start": 270.0,
+      "end": 276.0,
+      "speaker": "SPEAKER_03",
+      "text": "And then more original ones are single curved one or one with a double curved."
+    },
+    {
+      "start": 276.0,
+      "end": 279.0,
+      "speaker": "SPEAKER_03",
+      "text": "The materials are there as you can see."
+    },
+    {
+      "start": 279.0,
+      "end": 283.0,
+      "speaker": "SPEAKER_03",
+      "text": "But can't have a titanium one for a double curved."
+    },
+    {
+      "start": 283.0,
+      "end": 286.0,
+      "speaker": "SPEAKER_03",
+      "text": "titanium they're really strong metal."
+    },
+    {
+      "start": 286.0,
+      "end": 289.0,
+      "speaker": "SPEAKER_03",
+      "text": "Is it also a quick sponsor?"
+    },
+    {
+      "start": 289.0,
+      "end": 296.0,
+      "speaker": "SPEAKER_03",
+      "text": "I don't know if you'd be able to."
+    },
+    {
+      "start": 296.0,
+      "end": 300.0,
+      "speaker": "SPEAKER_03",
+      "text": "You're ahead or not the single curved double curved."
+    },
+    {
+      "start": 300.0,
+      "end": 304.0,
+      "speaker": "SPEAKER_03",
+      "text": "Would you be able to give an example?"
+    },
+    {
+      "start": 304.0,
+      "end": 307.0,
+      "speaker": "SPEAKER_00",
+      "text": "Could you maybe draw something that you don't have to be perfect."
+    },
+    {
+      "start": 307.0,
+      "end": 316.0,
+      "speaker": "SPEAKER_00",
+      "text": "It's just because I'm not quite sure if I understand the difference between the two."
+    },
+    {
+      "start": 316.0,
+      "end": 323.0,
+      "speaker": "SPEAKER_03",
+      "text": "The first was thinking for to sit in your the palm of your hand."
+    },
+    {
+      "start": 323.0,
+      "end": 327.0,
+      "speaker": "SPEAKER_03",
+      "text": "Maybe like this with the joy pod here."
+    },
+    {
+      "start": 327.0,
+      "end": 331.0,
+      "speaker": "SPEAKER_01",
+      "text": "Just secure."
+    },
+    {
+      "start": 331.0,
+      "end": 334.0,
+      "speaker": "SPEAKER_01",
+      "text": "And maybe."
+    },
+    {
+      "start": 334.0,
+      "end": 339.0,
+      "speaker": "SPEAKER_03",
+      "text": "And okay, button around here so that the film can use it quite easily."
+    },
+    {
+      "start": 339.0,
+      "end": 342.0,
+      "speaker": "SPEAKER_03",
+      "text": "I don't exactly."
+    },
+    {
+      "start": 342.0,
+      "end": 346.0,
+      "speaker": "SPEAKER_01",
+      "text": "The public means this is probably double curved."
+    },
+    {
+      "start": 346.0,
+      "end": 351.0,
+      "speaker": "SPEAKER_01",
+      "text": "Whereas a single curved would be."
+    },
+    {
+      "start": 351.0,
+      "end": 355.0,
+      "speaker": "SPEAKER_02",
+      "text": "I guess."
+    },
+    {
+      "start": 355.0,
+      "end": 359.0,
+      "speaker": "SPEAKER_01",
+      "text": "So it might literally just be two curves."
+    },
+    {
+      "start": 359.0,
+      "end": 362.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 362.0,
+      "end": 365.0,
+      "speaker": "SPEAKER_01",
+      "text": "Whereas this is two."
+    },
+    {
+      "start": 365.0,
+      "end": 370.0,
+      "speaker": "SPEAKER_01",
+      "text": "So I guess that's what they mean by a double curve."
+    },
+    {
+      "start": 370.0,
+      "end": 374.0,
+      "speaker": "SPEAKER_01",
+      "text": "Which it looks better than a single curved."
+    },
+    {
+      "start": 374.0,
+      "end": 377.0,
+      "speaker": "SPEAKER_01",
+      "text": "You can't have it in titanium."
+    },
+    {
+      "start": 377.0,
+      "end": 384.0,
+      "speaker": "SPEAKER_01",
+      "text": "Which is a nice material."
+    },
+    {
+      "start": 384.0,
+      "end": 388.0,
+      "speaker": "SPEAKER_02",
+      "text": "And for the buttons."
+    },
+    {
+      "start": 388.0,
+      "end": 392.0,
+      "speaker": "SPEAKER_01",
+      "text": "You can have the scroll wheel which they use in the mouse's."
+    },
+    {
+      "start": 392.0,
+      "end": 402.0,
+      "speaker": "SPEAKER_01",
+      "text": "And if it requires more expensive chip to use."
+    },
+    {
+      "start": 402.0,
+      "end": 405.0,
+      "speaker": "SPEAKER_03",
+      "text": "And if you want to use LCD to the one so as."
+    },
+    {
+      "start": 405.0,
+      "end": 406.0,
+      "speaker": "SPEAKER_03",
+      "text": "So."
+    },
+    {
+      "start": 406.0,
+      "end": 410.0,
+      "speaker": "SPEAKER_03",
+      "text": "So try it off there."
+    },
+    {
+      "start": 410.0,
+      "end": 411.0,
+      "speaker": "SPEAKER_03",
+      "text": "If you want the buttons to be."
+    },
+    {
+      "start": 411.0,
+      "end": 413.0,
+      "speaker": "SPEAKER_03",
+      "text": "Oh yeah, if you have a double curved."
+    },
+    {
+      "start": 413.0,
+      "end": 415.0,
+      "speaker": "SPEAKER_03",
+      "text": "Control on its rover."
+    },
+    {
+      "start": 415.0,
+      "end": 418.0,
+      "speaker": "SPEAKER_03",
+      "text": "Then you have to use over buttons as well."
+    },
+    {
+      "start": 418.0,
+      "end": 421.0,
+      "speaker": "SPEAKER_03",
+      "text": "Of course."
+    },
+    {
+      "start": 421.0,
+      "end": 425.0,
+      "speaker": "SPEAKER_03",
+      "text": "You're going to have to have a key and number keypad."
+    },
+    {
+      "start": 425.0,
+      "end": 428.0,
+      "speaker": "SPEAKER_03",
+      "text": "Anyways, for the amount of channels these days."
+    },
+    {
+      "start": 428.0,
+      "end": 431.0,
+      "speaker": "SPEAKER_03",
+      "text": "You wouldn't want to just have to scroll through all the channels together when you want to."
+    },
+    {
+      "start": 431.0,
+      "end": 433.0,
+      "speaker": "SPEAKER_01",
+      "text": "And just the number."
+    },
+    {
+      "start": 433.0,
+      "end": 436.0,
+      "speaker": "SPEAKER_01",
+      "text": "If you know."
+    },
+    {
+      "start": 436.0,
+      "end": 437.0,
+      "speaker": "SPEAKER_01",
+      "text": "So."
+    },
+    {
+      "start": 437.0,
+      "end": 441.0,
+      "speaker": "SPEAKER_01",
+      "text": "I'm going to have to have a number keypad."
+    },
+    {
+      "start": 441.0,
+      "end": 443.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 443.0,
+      "end": 449.0,
+      "speaker": "SPEAKER_00",
+      "text": "So."
+    },
+    {
+      "start": 449.0,
+      "end": 453.0,
+      "speaker": "SPEAKER_03",
+      "text": "So you've got a little bit of the chip that we might require as well."
+    },
+    {
+      "start": 453.0,
+      "end": 455.0,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah."
+    },
+    {
+      "start": 455.0,
+      "end": 458.0,
+      "speaker": "SPEAKER_03",
+      "text": "So."
+    },
+    {
+      "start": 458.0,
+      "end": 461.0,
+      "speaker": "SPEAKER_03",
+      "text": "It depends where."
+    },
+    {
+      "start": 461.0,
+      "end": 464.0,
+      "speaker": "SPEAKER_03",
+      "text": "I'm going to spend the money."
+    },
+    {
+      "start": 464.0,
+      "end": 469.0,
+      "speaker": "SPEAKER_01",
+      "text": "If you want to fancy LCD."
+    },
+    {
+      "start": 469.0,
+      "end": 472.0,
+      "speaker": "SPEAKER_01",
+      "text": "And do you have any idea."
+    },
+    {
+      "start": 472.0,
+      "end": 476.0,
+      "speaker": "SPEAKER_01",
+      "text": "So far when we're saying that we need an advantage chip for an LCD."
+    },
+    {
+      "start": 476.0,
+      "end": 480.0,
+      "speaker": "SPEAKER_01",
+      "text": "Does that shoot the cost up by a drastic amount or."
+    },
+    {
+      "start": 480.0,
+      "end": 483.0,
+      "speaker": "SPEAKER_00",
+      "text": "For LCD."
+    },
+    {
+      "start": 483.0,
+      "end": 487.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think compared to this pressing of buttons."
+    },
+    {
+      "start": 487.0,
+      "end": 492.0,
+      "speaker": "SPEAKER_01",
+      "text": "If you press the button, it sends a certain transmission."
+    },
+    {
+      "start": 492.0,
+      "end": 495.0,
+      "speaker": "SPEAKER_01",
+      "text": "Through the infrared, whereas something if we're controlling the LCD,"
+    },
+    {
+      "start": 495.0,
+      "end": 498.0,
+      "speaker": "SPEAKER_01",
+      "text": "we definitely require a much more powerful chip."
+    },
+    {
+      "start": 498.0,
+      "end": 501.0,
+      "speaker": "SPEAKER_01",
+      "text": "Compared to the chip you would use for pushing buttons."
+    },
+    {
+      "start": 501.0,
+      "end": 502.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think you see."
+    },
+    {
+      "start": 502.0,
+      "end": 503.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 503.0,
+      "end": 505.0,
+      "speaker": "SPEAKER_01",
+      "text": "The point we made if I've not overstepped."
+    },
+    {
+      "start": 505.0,
+      "end": 506.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 506.0,
+      "end": 507.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 507.0,
+      "end": 510.0,
+      "speaker": "SPEAKER_00",
+      "text": "Should I go on or go for."
+    },
+    {
+      "start": 510.0,
+      "end": 513.0,
+      "speaker": "SPEAKER_00",
+      "text": "And."
+    },
+    {
+      "start": 513.0,
+      "end": 516.0,
+      "speaker": "SPEAKER_00",
+      "text": "If we only have 12 pounds 50."
+    },
+    {
+      "start": 516.0,
+      "end": 518.0,
+      "speaker": "SPEAKER_00",
+      "text": "12 euros not even 12 pounds."
+    },
+    {
+      "start": 518.0,
+      "end": 522.0,
+      "speaker": "SPEAKER_00",
+      "text": "12 euros was that like eight pounds is not like that."
+    },
+    {
+      "start": 522.0,
+      "end": 525.0,
+      "speaker": "SPEAKER_00",
+      "text": "Well, we'd also be relying on the."
+    },
+    {
+      "start": 525.0,
+      "end": 527.0,
+      "speaker": "SPEAKER_00",
+      "text": "The bulk buying and."
+    },
+    {
+      "start": 527.0,
+      "end": 528.0,
+      "speaker": "SPEAKER_00",
+      "text": "Producement and such."
+    },
+    {
+      "start": 528.0,
+      "end": 531.0,
+      "speaker": "SPEAKER_00",
+      "text": "I assume we have to look into the cost."
+    },
+    {
+      "start": 531.0,
+      "end": 533.0,
+      "speaker": "SPEAKER_00",
+      "text": "So sorry."
+    },
+    {
+      "start": 533.0,
+      "end": 539.0,
+      "speaker": "SPEAKER_00",
+      "text": "The previous slides just explain what's in the internal components of the."
+    },
+    {
+      "start": 539.0,
+      "end": 540.0,
+      "speaker": "SPEAKER_00",
+      "text": "You know, control."
+    },
+    {
+      "start": 540.0,
+      "end": 542.0,
+      "speaker": "SPEAKER_00",
+      "text": "If you don't want to be further."
+    },
+    {
+      "start": 542.0,
+      "end": 544.0,
+      "speaker": "SPEAKER_00",
+      "text": "So it just says what does."
+    },
+    {
+      "start": 544.0,
+      "end": 546.0,
+      "speaker": "SPEAKER_00",
+      "text": "Try to take the key press into the infrared signal."
+    },
+    {
+      "start": 546.0,
+      "end": 549.0,
+      "speaker": "SPEAKER_00",
+      "text": "And this is received by TV."
+    },
+    {
+      "start": 549.0,
+      "end": 551.0,
+      "speaker": "SPEAKER_00",
+      "text": "The chip just needs to."
+    },
+    {
+      "start": 551.0,
+      "end": 552.0,
+      "speaker": "SPEAKER_00",
+      "text": "Take this and."
+    },
+    {
+      "start": 552.0,
+      "end": 554.0,
+      "speaker": "SPEAKER_00",
+      "text": "Or to take the key press."
+    },
+    {
+      "start": 554.0,
+      "end": 556.0,
+      "speaker": "SPEAKER_00",
+      "text": "And then it's added to the trap."
+    },
+    {
+      "start": 556.0,
+      "end": 557.0,
+      "speaker": "SPEAKER_00",
+      "text": "The amplifier."
+    },
+    {
+      "start": 557.0,
+      "end": 558.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 558.0,
+      "end": 565.0,
+      "speaker": "SPEAKER_00",
+      "text": "And then the next slide shows how to be a couple wires."
+    },
+    {
+      "start": 565.0,
+      "end": 567.0,
+      "speaker": "SPEAKER_00",
+      "text": "Interact with the bookies."
+    },
+    {
+      "start": 567.0,
+      "end": 570.0,
+      "speaker": "SPEAKER_00",
+      "text": "Developing these."
+    },
+    {
+      "start": 570.0,
+      "end": 575.0,
+      "speaker": "SPEAKER_00",
+      "text": "To get sent to chip."
+    },
+    {
+      "start": 575.0,
+      "end": 577.0,
+      "speaker": "SPEAKER_00",
+      "text": "So that's just how the."
+    },
+    {
+      "start": 577.0,
+      "end": 580.0,
+      "speaker": "SPEAKER_00",
+      "text": "And it's a side on what."
+    },
+    {
+      "start": 580.0,
+      "end": 584.0,
+      "speaker": "SPEAKER_02",
+      "text": "What is the."
+    },
+    {
+      "start": 584.0,
+      "end": 587.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 587.0,
+      "end": 595.0,
+      "speaker": "SPEAKER_00",
+      "text": "Here's a set of first."
+    },
+    {
+      "start": 595.0,
+      "end": 598.0,
+      "speaker": "SPEAKER_03",
+      "text": "So in the information that you've been."
+    },
+    {
+      "start": 598.0,
+      "end": 600.0,
+      "speaker": "SPEAKER_00",
+      "text": "Supplied how feasible."
+    },
+    {
+      "start": 600.0,
+      "end": 602.0,
+      "speaker": "SPEAKER_00",
+      "text": "Would you say that the idea of."
+    },
+    {
+      "start": 602.0,
+      "end": 605.0,
+      "speaker": "SPEAKER_00",
+      "text": "Using an LCD looks."
+    },
+    {
+      "start": 605.0,
+      "end": 609.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think we can do it."
+    },
+    {
+      "start": 609.0,
+      "end": 612.0,
+      "speaker": "SPEAKER_00",
+      "text": "We use conventional batteries."
+    },
+    {
+      "start": 612.0,
+      "end": 616.0,
+      "speaker": "SPEAKER_00",
+      "text": "Not have solar cells or a kinetic."
+    },
+    {
+      "start": 616.0,
+      "end": 618.0,
+      "speaker": "SPEAKER_00",
+      "text": "And then."
+    },
+    {
+      "start": 618.0,
+      "end": 621.0,
+      "speaker": "SPEAKER_00",
+      "text": "Maybe use single curved."
+    },
+    {
+      "start": 621.0,
+      "end": 623.0,
+      "speaker": "SPEAKER_00",
+      "text": "Case."
+    },
+    {
+      "start": 623.0,
+      "end": 627.0,
+      "speaker": "SPEAKER_00",
+      "text": "Because you might need to be curved for the."
+    },
+    {
+      "start": 627.0,
+      "end": 629.0,
+      "speaker": "SPEAKER_01",
+      "text": "Home to use the joystick."
+    },
+    {
+      "start": 629.0,
+      "end": 633.0,
+      "speaker": "SPEAKER_00",
+      "text": "Joystick easily."
+    },
+    {
+      "start": 633.0,
+      "end": 639.0,
+      "speaker": "SPEAKER_00",
+      "text": "And then maybe a fast chip."
+    },
+    {
+      "start": 639.0,
+      "end": 642.0,
+      "speaker": "SPEAKER_00",
+      "text": "I mean, that sounds like quite a good requirement to me."
+    },
+    {
+      "start": 642.0,
+      "end": 645.0,
+      "speaker": "SPEAKER_00",
+      "text": "Conventional battery would seem to make sense."
+    },
+    {
+      "start": 645.0,
+      "end": 649.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'm not sure if there's any cost differences between single and double curved."
+    },
+    {
+      "start": 649.0,
+      "end": 650.0,
+      "speaker": "SPEAKER_00",
+      "text": "And I am."
+    },
+    {
+      "start": 650.0,
+      "end": 652.0,
+      "speaker": "SPEAKER_00",
+      "text": "I don't know about anybody else, but."
+    },
+    {
+      "start": 652.0,
+      "end": 656.0,
+      "speaker": "SPEAKER_00",
+      "text": "Plastic or rubber as a traditional form of casing would seem to be."
+    },
+    {
+      "start": 656.0,
+      "end": 658.0,
+      "speaker": "SPEAKER_00",
+      "text": "A good way forward."
+    },
+    {
+      "start": 658.0,
+      "end": 664.0,
+      "speaker": "SPEAKER_00",
+      "text": "Actually, I can be a golden go straight for rubber."
+    },
+    {
+      "start": 664.0,
+      "end": 665.0,
+      "speaker": "SPEAKER_00",
+      "text": "For reasons."
+    },
+    {
+      "start": 665.0,
+      "end": 667.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'll go into that."
+    },
+    {
+      "start": 667.0,
+      "end": 669.0,
+      "speaker": "SPEAKER_01",
+      "text": "I also have a preference for."
+    },
+    {
+      "start": 669.0,
+      "end": 670.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 670.0,
+      "end": 673.0,
+      "speaker": "SPEAKER_00",
+      "text": "Well, based on my reasons."
+    },
+    {
+      "start": 673.0,
+      "end": 674.0,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah."
+    },
+    {
+      "start": 674.0,
+      "end": 677.0,
+      "speaker": "SPEAKER_01",
+      "text": "Well, we want to use an interface and."
+    },
+    {
+      "start": 677.0,
+      "end": 678.0,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah."
+    },
+    {
+      "start": 678.0,
+      "end": 679.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yes."
+    },
+    {
+      "start": 679.0,
+      "end": 681.0,
+      "speaker": "SPEAKER_00",
+      "text": "Sorry, as long as we use."
+    },
+    {
+      "start": 681.0,
+      "end": 682.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 682.0,
+      "end": 683.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 683.0,
+      "end": 685.0,
+      "speaker": "SPEAKER_00",
+      "text": "And."
+    },
+    {
+      "start": 685.0,
+      "end": 687.0,
+      "speaker": "SPEAKER_00",
+      "text": "And."
+    },
+    {
+      "start": 687.0,
+      "end": 690.0,
+      "speaker": "SPEAKER_00",
+      "text": "Interface concept."
+    },
+    {
+      "start": 690.0,
+      "end": 693.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'm going to have to work between the."
+    },
+    {
+      "start": 693.0,
+      "end": 695.0,
+      "speaker": "SPEAKER_00",
+      "text": "The slides and the."
+    },
+    {
+      "start": 695.0,
+      "end": 696.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 696.0,
+      "end": 699.0,
+      "speaker": "SPEAKER_00",
+      "text": "And the whiteboard because I actually have."
+    },
+    {
+      "start": 699.0,
+      "end": 702.0,
+      "speaker": "SPEAKER_00",
+      "text": "Some fairly concrete things."
+    },
+    {
+      "start": 702.0,
+      "end": 703.0,
+      "speaker": "SPEAKER_00",
+      "text": "It's time."
+    },
+    {
+      "start": 703.0,
+      "end": 705.0,
+      "speaker": "SPEAKER_00",
+      "text": "Now, I was given an."
+    },
+    {
+      "start": 705.0,
+      "end": 710.0,
+      "speaker": "SPEAKER_00",
+      "text": "An HTML file giving various ideas from."
+    },
+    {
+      "start": 710.0,
+      "end": 713.0,
+      "speaker": "SPEAKER_00",
+      "text": "From other previous remote control designs and."
+    },
+    {
+      "start": 713.0,
+      "end": 715.0,
+      "speaker": "SPEAKER_00",
+      "text": "I was very impressed by them."
+    },
+    {
+      "start": 715.0,
+      "end": 716.0,
+      "speaker": "SPEAKER_00",
+      "text": "I didn't seem to read."
+    },
+    {
+      "start": 716.0,
+      "end": 718.0,
+      "speaker": "SPEAKER_00",
+      "text": "Nothing I saw seemed to meet."
+    },
+    {
+      "start": 718.0,
+      "end": 721.0,
+      "speaker": "SPEAKER_00",
+      "text": "The sorts of design specifications that were going for today."
+    },
+    {
+      "start": 721.0,
+      "end": 722.0,
+      "speaker": "SPEAKER_00",
+      "text": "So what."
+    },
+    {
+      "start": 722.0,
+      "end": 725.0,
+      "speaker": "SPEAKER_00",
+      "text": "Rather than looking at other remote."
+    },
+    {
+      "start": 725.0,
+      "end": 729.0,
+      "speaker": "SPEAKER_00",
+      "text": "It would be better to simply look at the human hand."
+    },
+    {
+      "start": 729.0,
+      "end": 730.0,
+      "speaker": "SPEAKER_00",
+      "text": "And try and."
+    },
+    {
+      "start": 730.0,
+      "end": 736.0,
+      "speaker": "SPEAKER_00",
+      "text": "Try and figure out a way of laying out the elements we've already decided on."
+    },
+    {
+      "start": 736.0,
+      "end": 737.0,
+      "speaker": "SPEAKER_00",
+      "text": "So every."
+    },
+    {
+      "start": 737.0,
+      "end": 738.0,
+      "speaker": "SPEAKER_00",
+      "text": "Every."
+    },
+    {
+      "start": 738.0,
+      "end": 741.0,
+      "speaker": "SPEAKER_00",
+      "text": "So the finger is each finger or some."
+    },
+    {
+      "start": 741.0,
+      "end": 743.0,
+      "speaker": "SPEAKER_00",
+      "text": "Is wherever it needs to be already."
+    },
+    {
+      "start": 743.0,
+      "end": 744.0,
+      "speaker": "SPEAKER_00",
+      "text": "So."
+    },
+    {
+      "start": 744.0,
+      "end": 745.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 745.0,
+      "end": 750.0,
+      "speaker": "SPEAKER_00",
+      "text": "And what would basically decided on was the."
+    },
+    {
+      "start": 750.0,
+      "end": 755.0,
+      "speaker": "SPEAKER_00",
+      "text": "The joystick to function buttons and the LCD."
+    },
+    {
+      "start": 755.0,
+      "end": 758.0,
+      "speaker": "SPEAKER_00",
+      "text": "Just keep it paired down to the absolute minimum."
+    },
+    {
+      "start": 758.0,
+      "end": 761.0,
+      "speaker": "SPEAKER_00",
+      "text": "I don't actually think we need the."
+    },
+    {
+      "start": 761.0,
+      "end": 764.0,
+      "speaker": "SPEAKER_00",
+      "text": "The numeric keypad."
+    },
+    {
+      "start": 764.0,
+      "end": 765.0,
+      "speaker": "SPEAKER_00",
+      "text": "Because if you."
+    },
+    {
+      "start": 765.0,
+      "end": 768.0,
+      "speaker": "SPEAKER_00",
+      "text": "Because one of the menus that we could have available."
+    },
+    {
+      "start": 768.0,
+      "end": 771.0,
+      "speaker": "SPEAKER_00",
+      "text": "The."
+    },
+    {
+      "start": 771.0,
+      "end": 772.0,
+      "speaker": "SPEAKER_00",
+      "text": "The."
+    },
+    {
+      "start": 772.0,
+      "end": 773.0,
+      "speaker": "SPEAKER_00",
+      "text": "The."
+    },
+    {
+      "start": 773.0,
+      "end": 774.0,
+      "speaker": "SPEAKER_00",
+      "text": "The."
+    },
+    {
+      "start": 774.0,
+      "end": 775.0,
+      "speaker": "SPEAKER_00",
+      "text": "The LCD."
+    },
+    {
+      "start": 775.0,
+      "end": 777.0,
+      "speaker": "SPEAKER_00",
+      "text": "Is one where you scroll through channels."
+    },
+    {
+      "start": 777.0,
+      "end": 778.0,
+      "speaker": "SPEAKER_00",
+      "text": "So there's something."
+    },
+    {
+      "start": 778.0,
+      "end": 783.0,
+      "speaker": "SPEAKER_00",
+      "text": "And bear in mind since this isn't meant to work for."
+    },
+    {
+      "start": 783.0,
+      "end": 784.0,
+      "speaker": "SPEAKER_00",
+      "text": "It's."
+    },
+    {
+      "start": 784.0,
+      "end": 785.0,
+      "speaker": "SPEAKER_00",
+      "text": "For."
+    },
+    {
+      "start": 785.0,
+      "end": 788.0,
+      "speaker": "SPEAKER_00",
+      "text": "For digital or."
+    },
+    {
+      "start": 788.0,
+      "end": 790.0,
+      "speaker": "SPEAKER_00",
+      "text": "Or for cable or whatever."
+    },
+    {
+      "start": 790.0,
+      "end": 794.0,
+      "speaker": "SPEAKER_00",
+      "text": "You're basically looking at four or five terrestrial channels."
+    },
+    {
+      "start": 794.0,
+      "end": 796.0,
+      "speaker": "SPEAKER_00",
+      "text": "And then."
+    },
+    {
+      "start": 796.0,
+      "end": 801.0,
+      "speaker": "SPEAKER_00",
+      "text": "And then the channel for your VCR and our DVD player."
+    },
+    {
+      "start": 801.0,
+      "end": 802.0,
+      "speaker": "SPEAKER_00",
+      "text": "And."
+    },
+    {
+      "start": 802.0,
+      "end": 803.0,
+      "speaker": "SPEAKER_00",
+      "text": "And."
+    },
+    {
+      "start": 803.0,
+      "end": 805.0,
+      "speaker": "SPEAKER_00",
+      "text": "Set top box."
+    },
+    {
+      "start": 805.0,
+      "end": 806.0,
+      "speaker": "SPEAKER_00",
+      "text": "So it's not."
+    },
+    {
+      "start": 806.0,
+      "end": 809.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'm not really excessive to consider that."
+    },
+    {
+      "start": 809.0,
+      "end": 812.0,
+      "speaker": "SPEAKER_03",
+      "text": "Because I have two two modes, basic mode."
+    },
+    {
+      "start": 812.0,
+      "end": 818.0,
+      "speaker": "SPEAKER_01",
+      "text": "Where the joystick left right left right for channels up down for volume."
+    },
+    {
+      "start": 818.0,
+      "end": 819.0,
+      "speaker": "SPEAKER_01",
+      "text": "And the."
+    },
+    {
+      "start": 819.0,
+      "end": 821.0,
+      "speaker": "SPEAKER_02",
+      "text": "And menu mode."
+    },
+    {
+      "start": 821.0,
+      "end": 824.0,
+      "speaker": "SPEAKER_02",
+      "text": "For further functions."
+    },
+    {
+      "start": 824.0,
+      "end": 830.0,
+      "speaker": "SPEAKER_02",
+      "text": "And the reason I was particularly interested in using rubber for this is if we're going to have a high"
+    },
+    {
+      "start": 830.0,
+      "end": 832.0,
+      "speaker": "SPEAKER_02",
+      "text": "ergonomic design."
+    },
+    {
+      "start": 832.0,
+      "end": 836.0,
+      "speaker": "SPEAKER_02",
+      "text": "It needs to be ergonomic for left or right handed people."
+    },
+    {
+      "start": 836.0,
+      "end": 838.0,
+      "speaker": "SPEAKER_02",
+      "text": "Can I jump in slightly."
+    },
+    {
+      "start": 838.0,
+      "end": 839.0,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 839.0,
+      "end": 842.0,
+      "speaker": "SPEAKER_02",
+      "text": "That was the guess that double curve design is probably going to be most appropriate then."
+    },
+    {
+      "start": 842.0,
+      "end": 843.0,
+      "speaker": "SPEAKER_02",
+      "text": "Yes, absolutely."
+    },
+    {
+      "start": 843.0,
+      "end": 844.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 844.0,
+      "end": 847.0,
+      "speaker": "SPEAKER_02",
+      "text": "Basically what I."
+    },
+    {
+      "start": 847.0,
+      "end": 850.0,
+      "speaker": "SPEAKER_02",
+      "text": "Basically what the."
+    },
+    {
+      "start": 850.0,
+      "end": 852.0,
+      "speaker": "SPEAKER_02",
+      "text": "What does it mean we'll be having."
+    },
+    {
+      "start": 852.0,
+      "end": 856.0,
+      "speaker": "SPEAKER_02",
+      "text": "I would say the whole thing articulated at two points."
+    },
+    {
+      "start": 856.0,
+      "end": 863.0,
+      "speaker": "SPEAKER_02",
+      "text": "So if you if you're handing it from a left or right hand, you can adjust it so that the."
+    },
+    {
+      "start": 863.0,
+      "end": 869.0,
+      "speaker": "SPEAKER_02",
+      "text": "The else the LCD and the."
+    },
+    {
+      "start": 869.0,
+      "end": 873.0,
+      "speaker": "SPEAKER_02",
+      "text": "The joystick would be in the right place."
+    },
+    {
+      "start": 873.0,
+      "end": 878.0,
+      "speaker": "SPEAKER_02",
+      "text": "Also, this is a rather nice design gimmick that the."
+    },
+    {
+      "start": 878.0,
+      "end": 882.0,
+      "speaker": "SPEAKER_02",
+      "text": "The whole thing should have sort of organic feel to it."
+    },
+    {
+      "start": 882.0,
+      "end": 886.0,
+      "speaker": "SPEAKER_02",
+      "text": "It should be soft to touch and."
+    },
+    {
+      "start": 886.0,
+      "end": 890.0,
+      "speaker": "SPEAKER_02",
+      "text": "Can be moved around."
+    },
+    {
+      "start": 890.0,
+      "end": 891.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 891.0,
+      "end": 893.0,
+      "speaker": "SPEAKER_02",
+      "text": "On to the next."
+    },
+    {
+      "start": 893.0,
+      "end": 895.0,
+      "speaker": "SPEAKER_02",
+      "text": "To the next slide."
+    },
+    {
+      "start": 895.0,
+      "end": 898.0,
+      "speaker": "SPEAKER_02",
+      "text": "Just letting over will probably quite tight for time as well."
+    },
+    {
+      "start": 898.0,
+      "end": 899.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 899.0,
+      "end": 901.0,
+      "speaker": "SPEAKER_02",
+      "text": "Because I think you've probably got a lot you'd like to say I guess."
+    },
+    {
+      "start": 901.0,
+      "end": 902.0,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 902.0,
+      "end": 903.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 903.0,
+      "end": 904.0,
+      "speaker": "SPEAKER_02",
+      "text": "Basically."
+    },
+    {
+      "start": 904.0,
+      "end": 907.0,
+      "speaker": "SPEAKER_02",
+      "text": "I can."
+    },
+    {
+      "start": 907.0,
+      "end": 910.0,
+      "speaker": "SPEAKER_00",
+      "text": "Add pretty pictures to this."
+    },
+    {
+      "start": 910.0,
+      "end": 913.0,
+      "speaker": "SPEAKER_02",
+      "text": "The."
+    },
+    {
+      "start": 913.0,
+      "end": 919.0,
+      "speaker": "SPEAKER_02",
+      "text": "Assuming the hand the hand to be in a sort of this position."
+    },
+    {
+      "start": 919.0,
+      "end": 922.0,
+      "speaker": "SPEAKER_02",
+      "text": "Not holding the remote."
+    },
+    {
+      "start": 922.0,
+      "end": 927.0,
+      "speaker": "SPEAKER_02",
+      "text": "The joystick unit should rest over the."
+    },
+    {
+      "start": 927.0,
+      "end": 930.0,
+      "speaker": "SPEAKER_02",
+      "text": "The joint of the four finger."
+    },
+    {
+      "start": 930.0,
+      "end": 933.0,
+      "speaker": "SPEAKER_02",
+      "text": "So it's directly visible for the thumb."
+    },
+    {
+      "start": 933.0,
+      "end": 936.0,
+      "speaker": "SPEAKER_02",
+      "text": "And it would need to be up."
+    },
+    {
+      "start": 936.0,
+      "end": 940.0,
+      "speaker": "SPEAKER_02",
+      "text": "It would need to be articulated just below that so that it could be switched around."
+    },
+    {
+      "start": 940.0,
+      "end": 943.0,
+      "speaker": "SPEAKER_02",
+      "text": "For left or right handed users."
+    },
+    {
+      "start": 943.0,
+      "end": 951.0,
+      "speaker": "SPEAKER_02",
+      "text": "So."
+    },
+    {
+      "start": 951.0,
+      "end": 956.0,
+      "speaker": "SPEAKER_02",
+      "text": "You then have a grip section that can be more or less the same."
+    },
+    {
+      "start": 956.0,
+      "end": 958.0,
+      "speaker": "SPEAKER_02",
+      "text": "The respective."
+    },
+    {
+      "start": 958.0,
+      "end": 964.0,
+      "speaker": "SPEAKER_02",
+      "text": "You just have big two big buttons that cover most of the area so it can."
+    },
+    {
+      "start": 964.0,
+      "end": 967.0,
+      "speaker": "SPEAKER_02",
+      "text": "And the upper part one for the four finger one for the middle finger."
+    },
+    {
+      "start": 967.0,
+      "end": 969.0,
+      "speaker": "SPEAKER_02",
+      "text": "Is this the."
+    },
+    {
+      "start": 969.0,
+      "end": 970.0,
+      "speaker": "SPEAKER_02",
+      "text": "The."
+    },
+    {
+      "start": 970.0,
+      "end": 973.0,
+      "speaker": "SPEAKER_02",
+      "text": "This part here is the joystick."
+    },
+    {
+      "start": 973.0,
+      "end": 979.0,
+      "speaker": "SPEAKER_02",
+      "text": "This would be the actual grip probably where you don't have the battery is well."
+    },
+    {
+      "start": 979.0,
+      "end": 980.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 980.0,
+      "end": 982.0,
+      "speaker": "SPEAKER_02",
+      "text": "That would be probably the bulkiest part."
+    },
+    {
+      "start": 982.0,
+      "end": 984.0,
+      "speaker": "SPEAKER_02",
+      "text": "And you then have."
+    },
+    {
+      "start": 984.0,
+      "end": 986.0,
+      "speaker": "SPEAKER_02",
+      "text": "At the at the bottom."
+    },
+    {
+      "start": 986.0,
+      "end": 989.0,
+      "speaker": "SPEAKER_02",
+      "text": "The LCD and this would need to be articulated as well."
+    },
+    {
+      "start": 989.0,
+      "end": 994.0,
+      "speaker": "SPEAKER_02",
+      "text": "And basically I want this to rest here right at the base of the wrist."
+    },
+    {
+      "start": 994.0,
+      "end": 996.0,
+      "speaker": "SPEAKER_02",
+      "text": "So it would fit just nicely in the hand."
+    },
+    {
+      "start": 996.0,
+      "end": 1000.0,
+      "speaker": "SPEAKER_02",
+      "text": "And again, this part could be."
+    },
+    {
+      "start": 1000.0,
+      "end": 1008.0,
+      "speaker": "SPEAKER_02",
+      "text": "Rotated so it can."
+    },
+    {
+      "start": 1008.0,
+      "end": 1013.0,
+      "speaker": "SPEAKER_02",
+      "text": "So so that it can be adjusted either left or right handed user."
+    },
+    {
+      "start": 1013.0,
+      "end": 1022.0,
+      "speaker": "SPEAKER_02",
+      "text": "So the top the top function button in basic mode would be the on half switch."
+    },
+    {
+      "start": 1022.0,
+      "end": 1025.0,
+      "speaker": "SPEAKER_02",
+      "text": "And menu mode would be the enter button."
+    },
+    {
+      "start": 1025.0,
+      "end": 1029.0,
+      "speaker": "SPEAKER_02",
+      "text": "And then the bottom function button switches between between modes."
+    },
+    {
+      "start": 1029.0,
+      "end": 1031.0,
+      "speaker": "SPEAKER_02",
+      "text": "Now programming it."
+    },
+    {
+      "start": 1031.0,
+      "end": 1034.0,
+      "speaker": "SPEAKER_02",
+      "text": "Actually this is one thing I found with."
+    },
+    {
+      "start": 1034.0,
+      "end": 1038.0,
+      "speaker": "SPEAKER_02",
+      "text": "The replacement remote control programming them can be a right pain."
+    },
+    {
+      "start": 1038.0,
+      "end": 1042.0,
+      "speaker": "SPEAKER_01",
+      "text": "So I thought the simplest way and that would be to have."
+    },
+    {
+      "start": 1042.0,
+      "end": 1045.0,
+      "speaker": "SPEAKER_01",
+      "text": "A cable to connect it to computer some some fair."
+    },
+    {
+      "start": 1045.0,
+      "end": 1052.0,
+      "speaker": "SPEAKER_01",
+      "text": "If we have some fairly fairly simple software on the computer just so that you on your computer just so that you could."
+    },
+    {
+      "start": 1052.0,
+      "end": 1057.0,
+      "speaker": "SPEAKER_01",
+      "text": "Program it in a rather more comfortable interface."
+    },
+    {
+      "start": 1057.0,
+      "end": 1061.0,
+      "speaker": "SPEAKER_01",
+      "text": "And you could download programs for it from."
+    },
+    {
+      "start": 1061.0,
+      "end": 1066.0,
+      "speaker": "SPEAKER_01",
+      "text": "For TVs from all the main manufacturers."
+    },
+    {
+      "start": 1066.0,
+      "end": 1069.0,
+      "speaker": "SPEAKER_01",
+      "text": "Though you."
+    },
+    {
+      "start": 1069.0,
+      "end": 1074.0,
+      "speaker": "SPEAKER_01",
+      "text": "It would be necessary to have have a have a."
+    },
+    {
+      "start": 1074.0,
+      "end": 1078.0,
+      "speaker": "SPEAKER_01",
+      "text": "Have a mode for programming it without the computer."
+    },
+    {
+      "start": 1078.0,
+      "end": 1085.0,
+      "speaker": "SPEAKER_00",
+      "text": "Just in case there are there are still people left out there who don't have them yet."
+    },
+    {
+      "start": 1085.0,
+      "end": 1089.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 1089.0,
+      "end": 1090.0,
+      "speaker": "SPEAKER_00",
+      "text": "Good."
+    },
+    {
+      "start": 1090.0,
+      "end": 1093.0,
+      "speaker": "SPEAKER_00",
+      "text": "That's my idea."
+    },
+    {
+      "start": 1093.0,
+      "end": 1096.0,
+      "speaker": "SPEAKER_02",
+      "text": "Excellent."
+    },
+    {
+      "start": 1096.0,
+      "end": 1099.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1099.0,
+      "end": 1105.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 1105.0,
+      "end": 1109.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 1109.0,
+      "end": 1113.0,
+      "speaker": "SPEAKER_01",
+      "text": "So to gather my research to basic methods."
+    },
+    {
+      "start": 1113.0,
+      "end": 1118.0,
+      "speaker": "SPEAKER_01",
+      "text": "We compared whether people want the remote control to do a lot of stuff."
+    },
+    {
+      "start": 1118.0,
+      "end": 1121.0,
+      "speaker": "SPEAKER_01",
+      "text": "I wanted to look cool."
+    },
+    {
+      "start": 1121.0,
+      "end": 1124.0,
+      "speaker": "SPEAKER_01",
+      "text": "And then we we research our fashion trends in Europe."
+    },
+    {
+      "start": 1124.0,
+      "end": 1127.0,
+      "speaker": "SPEAKER_01",
+      "text": "What's what's the new black."
+    },
+    {
+      "start": 1127.0,
+      "end": 1130.0,
+      "speaker": "SPEAKER_01",
+      "text": "You know, as it goes."
+    },
+    {
+      "start": 1130.0,
+      "end": 1132.0,
+      "speaker": "SPEAKER_01",
+      "text": "Next slide."
+    },
+    {
+      "start": 1132.0,
+      "end": 1135.0,
+      "speaker": "SPEAKER_00",
+      "text": "We found the north of importance."
+    },
+    {
+      "start": 1135.0,
+      "end": 1138.0,
+      "speaker": "SPEAKER_00",
+      "text": "People want the remote control to look cool."
+    },
+    {
+      "start": 1138.0,
+      "end": 1140.0,
+      "speaker": "SPEAKER_00",
+      "text": "More than they wanted to be cool."
+    },
+    {
+      "start": 1140.0,
+      "end": 1142.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think they wanted to do a lot of goods."
+    },
+    {
+      "start": 1142.0,
+      "end": 1144.0,
+      "speaker": "SPEAKER_00",
+      "text": "They wanted to look like it does a lot."
+    },
+    {
+      "start": 1144.0,
+      "end": 1147.0,
+      "speaker": "SPEAKER_00",
+      "text": "And if it does do a lot that's a bonus but they don't care so much."
+    },
+    {
+      "start": 1147.0,
+      "end": 1150.0,
+      "speaker": "SPEAKER_01",
+      "text": "That sounds a bit like a contradiction."
+    },
+    {
+      "start": 1150.0,
+      "end": 1155.0,
+      "speaker": "SPEAKER_01",
+      "text": "Technology, technical, technologically innovative."
+    },
+    {
+      "start": 1155.0,
+      "end": 1160.0,
+      "speaker": "SPEAKER_00",
+      "text": "If you want it to be that but still they care more about the way it looks than what it does."
+    },
+    {
+      "start": 1160.0,
+      "end": 1163.0,
+      "speaker": "SPEAKER_00",
+      "text": "So like the interface is really important."
+    },
+    {
+      "start": 1163.0,
+      "end": 1165.0,
+      "speaker": "SPEAKER_00",
+      "text": "And easy to use."
+    },
+    {
+      "start": 1165.0,
+      "end": 1172.0,
+      "speaker": "SPEAKER_00",
+      "text": "It just so happens that from the second point to the third point is twice as important."
+    },
+    {
+      "start": 1172.0,
+      "end": 1178.0,
+      "speaker": "SPEAKER_00",
+      "text": "As the third point people want it."
+    },
+    {
+      "start": 1178.0,
+      "end": 1181.0,
+      "speaker": "SPEAKER_00",
+      "text": "It has to be cooler than easy to use."
+    },
+    {
+      "start": 1181.0,
+      "end": 1186.0,
+      "speaker": "SPEAKER_00",
+      "text": "You know, if it has the newer speeches, even if it's difficult to use to prefer it to have the newer speeches."
+    },
+    {
+      "start": 1186.0,
+      "end": 1189.0,
+      "speaker": "SPEAKER_00",
+      "text": "And if it's easy to use that's a bonus."
+    },
+    {
+      "start": 1189.0,
+      "end": 1192.0,
+      "speaker": "SPEAKER_01",
+      "text": "The fashion now this is seems better to me."
+    },
+    {
+      "start": 1192.0,
+      "end": 1198.0,
+      "speaker": "SPEAKER_01",
+      "text": "But fruit and bad is the new black for furniture, for clothes, for shoes."
+    },
+    {
+      "start": 1198.0,
+      "end": 1200.0,
+      "speaker": "SPEAKER_01",
+      "text": "How that relates to remote control."
+    },
+    {
+      "start": 1200.0,
+      "end": 1201.0,
+      "speaker": "SPEAKER_01",
+      "text": "I don't know."
+    },
+    {
+      "start": 1201.0,
+      "end": 1202.0,
+      "speaker": "SPEAKER_01",
+      "text": "But I see."
+    },
+    {
+      "start": 1202.0,
+      "end": 1205.0,
+      "speaker": "SPEAKER_01",
+      "text": "I'll come onto that in the next slide."
+    },
+    {
+      "start": 1205.0,
+      "end": 1206.0,
+      "speaker": "SPEAKER_01",
+      "text": "Spungy."
+    },
+    {
+      "start": 1206.0,
+      "end": 1208.0,
+      "speaker": "SPEAKER_01",
+      "text": "I've always been saying everything is a new black."
+    },
+    {
+      "start": 1208.0,
+      "end": 1210.0,
+      "speaker": "SPEAKER_00",
+      "text": "Spungy is a new black as well."
+    },
+    {
+      "start": 1210.0,
+      "end": 1212.0,
+      "speaker": "SPEAKER_01",
+      "text": "So we had the choice between rubber and plastic."
+    },
+    {
+      "start": 1212.0,
+      "end": 1218.0,
+      "speaker": "SPEAKER_02",
+      "text": "If it's a type of rubber that you can squeeze, you know, it's spongy, then that's good for it."
+    },
+    {
+      "start": 1218.0,
+      "end": 1219.0,
+      "speaker": "SPEAKER_02",
+      "text": "I mentioned that."
+    },
+    {
+      "start": 1219.0,
+      "end": 1220.0,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1220.0,
+      "end": 1223.0,
+      "speaker": "SPEAKER_02",
+      "text": "Rubber material is the type of stressful material."
+    },
+    {
+      "start": 1223.0,
+      "end": 1224.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 1224.0,
+      "end": 1225.0,
+      "speaker": "SPEAKER_02",
+      "text": "Just normal rubber."
+    },
+    {
+      "start": 1225.0,
+      "end": 1226.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 1226.0,
+      "end": 1229.0,
+      "speaker": "SPEAKER_02",
+      "text": "So kind of spongy material."
+    },
+    {
+      "start": 1229.0,
+      "end": 1230.0,
+      "speaker": "SPEAKER_02",
+      "text": "So, okay."
+    },
+    {
+      "start": 1230.0,
+      "end": 1237.0,
+      "speaker": "SPEAKER_02",
+      "text": "So my personal opinion."
+    },
+    {
+      "start": 1237.0,
+      "end": 1241.0,
+      "speaker": "SPEAKER_00",
+      "text": "We want some advanced internet technologically innovative obviously."
+    },
+    {
+      "start": 1241.0,
+      "end": 1246.0,
+      "speaker": "SPEAKER_02",
+      "text": "But what we need is something that looks like it's from the future that looks cool."
+    },
+    {
+      "start": 1246.0,
+      "end": 1247.0,
+      "speaker": "SPEAKER_02",
+      "text": "That's different."
+    },
+    {
+      "start": 1247.0,
+      "end": 1250.0,
+      "speaker": "SPEAKER_02",
+      "text": "You know, that's everyone has a white remote control, black remote control."
+    },
+    {
+      "start": 1250.0,
+      "end": 1252.0,
+      "speaker": "SPEAKER_02",
+      "text": "You need something cool."
+    },
+    {
+      "start": 1252.0,
+      "end": 1255.0,
+      "speaker": "SPEAKER_01",
+      "text": "Like titanium is cool, but it's expensive."
+    },
+    {
+      "start": 1255.0,
+      "end": 1258.0,
+      "speaker": "SPEAKER_02",
+      "text": "And maybe it's a bit of overkill for a remote control."
+    },
+    {
+      "start": 1259.0,
+      "end": 1261.0,
+      "speaker": "SPEAKER_01",
+      "text": "Not a fruit and veg options."
+    },
+    {
+      "start": 1261.0,
+      "end": 1265.0,
+      "speaker": "SPEAKER_00",
+      "text": "Even we go in that direction, or we stay totally away from it."
+    },
+    {
+      "start": 1265.0,
+      "end": 1269.0,
+      "speaker": "SPEAKER_00",
+      "text": "I mean, the research did come up with fruit and veg, so maybe it is important."
+    },
+    {
+      "start": 1269.0,
+      "end": 1272.0,
+      "speaker": "SPEAKER_00",
+      "text": "It's up to the interface guy."
+    },
+    {
+      "start": 1272.0,
+      "end": 1275.0,
+      "speaker": "SPEAKER_00",
+      "text": "So if we stay away from it, you know, stay away from it."
+    },
+    {
+      "start": 1275.0,
+      "end": 1281.0,
+      "speaker": "SPEAKER_00",
+      "text": "But if we're going to go along with it, then it doesn't necessarily have to be like an apple or something like that."
+    },
+    {
+      "start": 1281.0,
+      "end": 1283.0,
+      "speaker": "SPEAKER_00",
+      "text": "Or a kiwi fruit."
+    },
+    {
+      "start": 1283.0,
+      "end": 1290.0,
+      "speaker": "SPEAKER_00",
+      "text": "It could be something like, I say potato field, but I'm sure you guys have a much cooler idea than I do."
+    },
+    {
+      "start": 1290.0,
+      "end": 1293.0,
+      "speaker": "SPEAKER_02",
+      "text": "So I think cool is the key."
+    },
+    {
+      "start": 1293.0,
+      "end": 1296.0,
+      "speaker": "SPEAKER_02",
+      "text": "A few questions about a swungy remote control."
+    },
+    {
+      "start": 1296.0,
+      "end": 1297.0,
+      "speaker": "SPEAKER_00",
+      "text": "I've never seen one before."
+    },
+    {
+      "start": 1297.0,
+      "end": 1299.0,
+      "speaker": "SPEAKER_00",
+      "text": "I've seen plastic remote controls."
+    },
+    {
+      "start": 1299.0,
+      "end": 1302.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think maybe they were."
+    },
+    {
+      "start": 1302.0,
+      "end": 1309.0,
+      "speaker": "SPEAKER_00",
+      "text": "I don't know, back in the day when they first come up with remote controls, they had a reason for it being."
+    },
+    {
+      "start": 1309.0,
+      "end": 1312.0,
+      "speaker": "SPEAKER_00",
+      "text": "For being strong of 30."
+    },
+    {
+      "start": 1312.0,
+      "end": 1317.0,
+      "speaker": "SPEAKER_01",
+      "text": "So if we want something stronger than 30, I say stable, plastical, titanium."
+    },
+    {
+      "start": 1317.0,
+      "end": 1322.0,
+      "speaker": "SPEAKER_01",
+      "text": "But if we go with spongy, we can stress that you can drop this as many times as you want."
+    },
+    {
+      "start": 1322.0,
+      "end": 1325.0,
+      "speaker": "SPEAKER_01",
+      "text": "It doesn't matter. Spungy material is not going to break."
+    },
+    {
+      "start": 1325.0,
+      "end": 1330.0,
+      "speaker": "SPEAKER_01",
+      "text": "I just don't know how the LED and the lights are going to fit into a spongy material."
+    },
+    {
+      "start": 1330.0,
+      "end": 1334.0,
+      "speaker": "SPEAKER_01",
+      "text": "Because it's not going to be completely squeezable."
+    },
+    {
+      "start": 1334.0,
+      "end": 1336.0,
+      "speaker": "SPEAKER_02",
+      "text": "So how do things fit in?"
+    },
+    {
+      "start": 1336.0,
+      "end": 1337.0,
+      "speaker": "SPEAKER_02",
+      "text": "We're going to use spongy."
+    },
+    {
+      "start": 1337.0,
+      "end": 1339.0,
+      "speaker": "SPEAKER_02",
+      "text": "We can say it's long lasting."
+    },
+    {
+      "start": 1339.0,
+      "end": 1344.0,
+      "speaker": "SPEAKER_02",
+      "text": "It's damaged, resistant, and stuff like that."
+    },
+    {
+      "start": 1344.0,
+      "end": 1348.0,
+      "speaker": "SPEAKER_02",
+      "text": "So just to summarize, people want stuff that's cool."
+    },
+    {
+      "start": 1348.0,
+      "end": 1350.0,
+      "speaker": "SPEAKER_02",
+      "text": "That looks like it's cool."
+    },
+    {
+      "start": 1350.0,
+      "end": 1360.0,
+      "speaker": "SPEAKER_00",
+      "text": "And if it is called NASA bonus, where there's no need to be people like fruiting veg, we can go down that alley or stay totally away from it."
+    },
+    {
+      "start": 1360.0,
+      "end": 1367.0,
+      "speaker": "SPEAKER_00",
+      "text": "People like spongy material, we're going to use spongy material, we have to think of how practical it is and how we can further promote that idea."
+    },
+    {
+      "start": 1367.0,
+      "end": 1369.0,
+      "speaker": "SPEAKER_00",
+      "text": "And also this was this year."
+    },
+    {
+      "start": 1369.0,
+      "end": 1372.0,
+      "speaker": "SPEAKER_00",
+      "text": "So things change all the time every year."
+    },
+    {
+      "start": 1372.0,
+      "end": 1375.0,
+      "speaker": "SPEAKER_01",
+      "text": "They always talk about this year, this is a new black."
+    },
+    {
+      "start": 1375.0,
+      "end": 1382.0,
+      "speaker": "SPEAKER_01",
+      "text": "Or next year, something else is going to be the new black and we're stuck with last year's fruiting veg type stuff."
+    },
+    {
+      "start": 1382.0,
+      "end": 1383.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 1383.0,
+      "end": 1385.0,
+      "speaker": "SPEAKER_01",
+      "text": "That's me."
+    },
+    {
+      "start": 1386.0,
+      "end": 1393.0,
+      "speaker": "SPEAKER_01",
+      "text": "Well, I would say that the most you could probably hope for is gaining a years lead on most people anyway."
+    },
+    {
+      "start": 1393.0,
+      "end": 1395.0,
+      "speaker": "SPEAKER_01",
+      "text": "You always have to bring out new designs."
+    },
+    {
+      "start": 1395.0,
+      "end": 1408.0,
+      "speaker": "SPEAKER_01",
+      "text": "So if we can get next year than that's possibly a good place to start anyway."
+    },
+    {
+      "start": 1408.0,
+      "end": 1415.0,
+      "speaker": "SPEAKER_01",
+      "text": "It seems like a lot of components could be off the shelf, so I don't know exactly what cost would be incurred."
+    },
+    {
+      "start": 1415.0,
+      "end": 1428.0,
+      "speaker": "SPEAKER_01",
+      "text": "I can see your point about the numbered key back, but I would say that we can probably incorporate it into the menu system if you need to do traversal of a large number of channels."
+    },
+    {
+      "start": 1428.0,
+      "end": 1435.0,
+      "speaker": "SPEAKER_01",
+      "text": "My feeling would be that even if a later date this was to be taking control of set-top boxes as well."
+    },
+    {
+      "start": 1435.0,
+      "end": 1440.0,
+      "speaker": "SPEAKER_00",
+      "text": "These are the LCD and the joystick would probably allow you to manipulate enough channel numbers for you to be."
+    },
+    {
+      "start": 1440.0,
+      "end": 1453.0,
+      "speaker": "SPEAKER_00",
+      "text": "Actually, if you've got a lot of channels, the numbered key back can be quite annoying as well because if you're trying to remember what numbers the discovery child has."
+    },
+    {
+      "start": 1453.0,
+      "end": 1454.0,
+      "speaker": "SPEAKER_00",
+      "text": "That's a good point."
+    },
+    {
+      "start": 1454.0,
+      "end": 1455.0,
+      "speaker": "SPEAKER_00",
+      "text": "You can go for it."
+    },
+    {
+      "start": 1455.0,
+      "end": 1459.0,
+      "speaker": "SPEAKER_00",
+      "text": "But if you have a menu structure, then you can subgroup them."
+    },
+    {
+      "start": 1459.0,
+      "end": 1460.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1460.0,
+      "end": 1472.0,
+      "speaker": "SPEAKER_01",
+      "text": "So what it looks like to me is we'll use a large number of standard components."
+    },
+    {
+      "start": 1472.0,
+      "end": 1483.0,
+      "speaker": "SPEAKER_02",
+      "text": "Say something like, I'm lifting my own battery to kind of find in most small handheld devices now."
+    },
+    {
+      "start": 1483.0,
+      "end": 1486.0,
+      "speaker": "SPEAKER_01",
+      "text": "Just like we're going for a double curved design."
+    },
+    {
+      "start": 1486.0,
+      "end": 1490.0,
+      "speaker": "SPEAKER_01",
+      "text": "I don't know what cost implications there are in that."
+    },
+    {
+      "start": 1490.0,
+      "end": 1495.0,
+      "speaker": "SPEAKER_01",
+      "text": "Looks like we're pretty much decided on some kind of flexible rubber, for what I'd have to say."
+    },
+    {
+      "start": 1495.0,
+      "end": 1501.0,
+      "speaker": "SPEAKER_01",
+      "text": "Depending on how flexible it is, we might need to have some kind of inner frame."
+    },
+    {
+      "start": 1501.0,
+      "end": 1502.0,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah."
+    },
+    {
+      "start": 1502.0,
+      "end": 1506.0,
+      "speaker": "SPEAKER_01",
+      "text": "I would say definitely."
+    },
+    {
+      "start": 1506.0,
+      "end": 1515.0,
+      "speaker": "SPEAKER_01",
+      "text": "Having the standard having it to articulate it, there would be basically two points of articulation."
+    },
+    {
+      "start": 1515.0,
+      "end": 1520.0,
+      "speaker": "SPEAKER_01",
+      "text": "One below and one above the main sort of grip."
+    },
+    {
+      "start": 1520.0,
+      "end": 1523.0,
+      "speaker": "SPEAKER_01",
+      "text": "Any way we could maybe remove the articulation."
+    },
+    {
+      "start": 1523.0,
+      "end": 1529.0,
+      "speaker": "SPEAKER_01",
+      "text": "I can see why it looks appealing, but it could be a weak point in the structure, do you think?"
+    },
+    {
+      "start": 1529.0,
+      "end": 1531.0,
+      "speaker": "SPEAKER_01",
+      "text": "That would be a worry of mine."
+    },
+    {
+      "start": 1531.0,
+      "end": 1536.0,
+      "speaker": "SPEAKER_01",
+      "text": "If you're going to have fruit and veg, say, you're going to have some kind of banana."
+    },
+    {
+      "start": 1536.0,
+      "end": 1541.0,
+      "speaker": "SPEAKER_01",
+      "text": "I don't think there would be a structural weakness."
+    },
+    {
+      "start": 1541.0,
+      "end": 1547.0,
+      "speaker": "SPEAKER_01",
+      "text": "I mean, if you have a firm substructure, you can then incorporate articulation to that."
+    },
+    {
+      "start": 1547.0,
+      "end": 1558.0,
+      "speaker": "SPEAKER_01",
+      "text": "If you then have as an outer skin of flexible spongy rubber, then you have something that is very much organic."
+    },
+    {
+      "start": 1558.0,
+      "end": 1561.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think it would look rather cool."
+    },
+    {
+      "start": 1561.0,
+      "end": 1570.0,
+      "speaker": "SPEAKER_01",
+      "text": "I mean, drawing there doesn't do it just as it makes it look a little bit more like a vibrator than a remote control."
+    },
+    {
+      "start": 1570.0,
+      "end": 1573.0,
+      "speaker": "SPEAKER_01",
+      "text": "But we want that functionality."
+    },
+    {
+      "start": 1573.0,
+      "end": 1581.0,
+      "speaker": "SPEAKER_01",
+      "text": "One interesting point is I don't know how serious you were there, but if we take some of the ideas over banana,"
+    },
+    {
+      "start": 1581.0,
+      "end": 1587.0,
+      "speaker": "SPEAKER_00",
+      "text": "why don't we make the damn thing yellow to incorporate the color of the logo?"
+    },
+    {
+      "start": 1587.0,
+      "end": 1588.0,
+      "speaker": "SPEAKER_01",
+      "text": "Sure."
+    },
+    {
+      "start": 1588.0,
+      "end": 1589.0,
+      "speaker": "SPEAKER_01",
+      "text": "I don't know."
+    },
+    {
+      "start": 1589.0,
+      "end": 1593.0,
+      "speaker": "SPEAKER_01",
+      "text": "It's certainly a different color from your average."
+    },
+    {
+      "start": 1593.0,
+      "end": 1596.0,
+      "speaker": "SPEAKER_01",
+      "text": "Make it harder to lose as well."
+    },
+    {
+      "start": 1596.0,
+      "end": 1600.0,
+      "speaker": "SPEAKER_01",
+      "text": "Was there anything in your research?"
+    },
+    {
+      "start": 1600.0,
+      "end": 1604.0,
+      "speaker": "SPEAKER_02",
+      "text": "The noise for when you lose the banana."
+    },
+    {
+      "start": 1604.0,
+      "end": 1606.0,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, for when you lose the remote control."
+    },
+    {
+      "start": 1606.0,
+      "end": 1611.0,
+      "speaker": "SPEAKER_00",
+      "text": "It could be like a monkey noise or something like that rather than a standard."
+    },
+    {
+      "start": 1611.0,
+      "end": 1616.0,
+      "speaker": "SPEAKER_00",
+      "text": "You know, you lose the monkey, the banana."
+    },
+    {
+      "start": 1616.0,
+      "end": 1623.0,
+      "speaker": "SPEAKER_00",
+      "text": "You lose the banana, you press a button, and you hear like a monkey screams or something like that to direct you towards the banana."
+    },
+    {
+      "start": 1623.0,
+      "end": 1627.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think that's something that could perhaps be programmable."
+    },
+    {
+      "start": 1627.0,
+      "end": 1630.0,
+      "speaker": "SPEAKER_00",
+      "text": "They'll be have monkeys default."
+    },
+    {
+      "start": 1630.0,
+      "end": 1633.0,
+      "speaker": "SPEAKER_01",
+      "text": "Oh, I was going to talk about the programmable remote control."
+    },
+    {
+      "start": 1633.0,
+      "end": 1637.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think it would be cool if you had one remote control that can work with all TVs."
+    },
+    {
+      "start": 1637.0,
+      "end": 1643.0,
+      "speaker": "SPEAKER_02",
+      "text": "You know, you click a button and it finds the frequency that works with your particular television."
+    },
+    {
+      "start": 1643.0,
+      "end": 1647.0,
+      "speaker": "SPEAKER_02",
+      "text": "But why you need to program it like a standard feature?"
+    },
+    {
+      "start": 1647.0,
+      "end": 1648.0,
+      "speaker": "SPEAKER_01",
+      "text": "I don't know."
+    },
+    {
+      "start": 1648.0,
+      "end": 1651.0,
+      "speaker": "SPEAKER_01",
+      "text": "Well, basically the..."
+    },
+    {
+      "start": 1651.0,
+      "end": 1660.0,
+      "speaker": "SPEAKER_01",
+      "text": "For, I mean, each manufacturer will have a particular command set that the TV responds to."
+    },
+    {
+      "start": 1660.0,
+      "end": 1663.0,
+      "speaker": "SPEAKER_01",
+      "text": "Not simply a matter of frequency."
+    },
+    {
+      "start": 1663.0,
+      "end": 1670.0,
+      "speaker": "SPEAKER_01",
+      "text": "So, usually what's done is you have a big booklet full of different possibilities."
+    },
+    {
+      "start": 1670.0,
+      "end": 1677.0,
+      "speaker": "SPEAKER_01",
+      "text": "You'll have all of them programmed into the remote and you'll have this little booklet of codes."
+    },
+    {
+      "start": 1677.0,
+      "end": 1688.0,
+      "speaker": "SPEAKER_01",
+      "text": "You then find your manufacturer and try the different codes that come under that manufacturer's name until you find the right one."
+    },
+    {
+      "start": 1688.0,
+      "end": 1693.0,
+      "speaker": "SPEAKER_01",
+      "text": "That's because televisions, they don't give the remote control any type of feedback when you send it."
+    },
+    {
+      "start": 1693.0,
+      "end": 1694.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, that's right."
+    },
+    {
+      "start": 1694.0,
+      "end": 1700.0,
+      "speaker": "SPEAKER_00",
+      "text": "So, that's quite annoying and we probably would still have to do that."
+    },
+    {
+      "start": 1700.0,
+      "end": 1711.0,
+      "speaker": "SPEAKER_00",
+      "text": "But if we had some sort of hook up into your computer as an option, then if you've got a computer, you can avoid that rather irritating thing."
+    },
+    {
+      "start": 1711.0,
+      "end": 1720.0,
+      "speaker": "SPEAKER_00",
+      "text": "An interesting point is that if the person doesn't have the computer, we can still make the process easier because instead of having to look up codes,"
+    },
+    {
+      "start": 1720.0,
+      "end": 1733.0,
+      "speaker": "SPEAKER_01",
+      "text": "maybe we can have it for one of the options they have, is it they look up the name of the company on the LCD and then maybe look up different names of different actual units that have been produced."
+    },
+    {
+      "start": 1733.0,
+      "end": 1739.0,
+      "speaker": "SPEAKER_00",
+      "text": "Or we have the remote control just go through them until it's like, does a StuFa-correct function and such."
+    },
+    {
+      "start": 1739.0,
+      "end": 1744.0,
+      "speaker": "SPEAKER_01",
+      "text": "Is it actually a book of names to digits or is it like a few pages?"
+    },
+    {
+      "start": 1744.0,
+      "end": 1747.0,
+      "speaker": "SPEAKER_01",
+      "text": "Booklet, some pages."
+    },
+    {
+      "start": 1747.0,
+      "end": 1759.0,
+      "speaker": "Unknown",
+      "text": "I just think if we were to store this information, some type of mapping, this person probably need to use this feature like once, you know, when he first buy the remote control or whenever they buy a new television."
+    },
+    {
+      "start": 1759.0,
+      "end": 1762.0,
+      "speaker": "Unknown",
+      "text": "So, once every single video is very often asked."
+    },
+    {
+      "start": 1762.0,
+      "end": 1770.0,
+      "speaker": "Unknown",
+      "text": "But it's a nuisance. And it's a nuisance very close to the actual purchasing it."
+    },
+    {
+      "start": 1770.0,
+      "end": 1774.0,
+      "speaker": "Unknown",
+      "text": "So it's something you're likely to be thinking about."
+    },
+    {
+      "start": 1774.0,
+      "end": 1782.0,
+      "speaker": "Unknown",
+      "text": "If there's one in the shop that says it can avoid much of that nuisance, you might be favorably inclined towards it."
+    },
+    {
+      "start": 1782.0,
+      "end": 1795.0,
+      "speaker": "Unknown",
+      "text": "Okay, this is just to give us a rough idea of what we're meant to be doing for the next stage. I'm pretty sure that you got that anyway."
+    },
+    {
+      "start": 1795.0,
+      "end": 1799.0,
+      "speaker": "Unknown",
+      "text": "This was a conceptual one."
+    },
+    {
+      "start": 1799.0,
+      "end": 1803.0,
+      "speaker": "Unknown",
+      "text": "I think we've come up, I think we've covered everything we need to here."
+    },
+    {
+      "start": 1803.0,
+      "end": 1809.0,
+      "speaker": "Unknown",
+      "text": "I think we've decided on standard items for most of them, rubber and such."
+    },
+    {
+      "start": 1809.0,
+      "end": 1818.0,
+      "speaker": "Unknown",
+      "text": "So when we're now looking at the detailed design and what we need to be doing for the next meeting."
+    },
+    {
+      "start": 1818.0,
+      "end": 1821.0,
+      "speaker": "Unknown",
+      "text": "So for example, we'll just start at the top."
+    },
+    {
+      "start": 1821.0,
+      "end": 1833.0,
+      "speaker": "Unknown",
+      "text": "You've got yourself and the industrial and designer going to be working quite closely at this stage because it'll be hard not to obviously."
+    },
+    {
+      "start": 1833.0,
+      "end": 1838.0,
+      "speaker": "Unknown",
+      "text": "Looking for a phototyping of some of this description using clay."
+    },
+    {
+      "start": 1838.0,
+      "end": 1846.0,
+      "speaker": "Unknown",
+      "text": "I suppose you'll be told a lot more about that as a progress."
+    },
+    {
+      "start": 1846.0,
+      "end": 1850.0,
+      "speaker": "Unknown",
+      "text": "The user interface design."
+    },
+    {
+      "start": 1850.0,
+      "end": 1857.0,
+      "speaker": "Unknown",
+      "text": "It looks like the idea of push forward so far is maybe more of a physical one now,"
+    },
+    {
+      "start": 1857.0,
+      "end": 1863.0,
+      "speaker": "Unknown",
+      "text": "possibly be more interested in maybe how the LCD is going to incorporate you think."
+    },
+    {
+      "start": 1863.0,
+      "end": 1870.0,
+      "speaker": "Unknown",
+      "text": "Or do you foresee that most of the design decisions still need to be based on physical layout?"
+    },
+    {
+      "start": 1870.0,
+      "end": 1881.0,
+      "speaker": "Unknown",
+      "text": "Well, I think other than getting us more aesthetically pleasing form for it."
+    },
+    {
+      "start": 1881.0,
+      "end": 1889.0,
+      "speaker": "Unknown",
+      "text": "Most of the layout design decisions are made, I would say."
+    },
+    {
+      "start": 1889.0,
+      "end": 1895.0,
+      "speaker": "Unknown",
+      "text": "But then again, the menu structure to consider will extend."
+    },
+    {
+      "start": 1895.0,
+      "end": 1903.0,
+      "speaker": "Unknown",
+      "text": "I was going to vary according to the model of television and also any customizations that the user might wish to incorporate."
+    },
+    {
+      "start": 1903.0,
+      "end": 1918.0,
+      "speaker": "Unknown",
+      "text": "So one of the nice things about having an LCD and a menu structure is that there is that flexibility to it."
+    },
+    {
+      "start": 1918.0,
+      "end": 1923.0,
+      "speaker": "Unknown",
+      "text": "Okay. I've got product evaluation as well."
+    },
+    {
+      "start": 1923.0,
+      "end": 1928.0,
+      "speaker": "Unknown",
+      "text": "Some of these things kind of logically follow the others."
+    },
+    {
+      "start": 1928.0,
+      "end": 1935.0,
+      "speaker": "Unknown",
+      "text": "How can product evaluation doesn't come after that's we seeing a product prototype?"
+    },
+    {
+      "start": 1935.0,
+      "end": 1944.0,
+      "speaker": "Unknown",
+      "text": "I think it would be more a case of how do you visit us performing the product evaluation once we have a model to test with."
+    },
+    {
+      "start": 1944.0,
+      "end": 1947.0,
+      "speaker": "Unknown",
+      "text": "Oh, that's the okay."
+    },
+    {
+      "start": 1947.0,
+      "end": 1952.0,
+      "speaker": "Unknown",
+      "text": "So there would be a case of do you think that just bringing users in to have them test out?"
+    },
+    {
+      "start": 1952.0,
+      "end": 1958.0,
+      "speaker": "Unknown",
+      "text": "Maybe putting a certain number of products into the field in certain places, which I suppose is quite similar."
+    },
+    {
+      "start": 1958.0,
+      "end": 1963.0,
+      "speaker": "Unknown",
+      "text": "Or just kind of hitting the streets and saying, this is a new remote control."
+    },
+    {
+      "start": 1963.0,
+      "end": 1967.0,
+      "speaker": "Unknown",
+      "text": "What do you think it'll look at it?"
+    },
+    {
+      "start": 1967.0,
+      "end": 1972.0,
+      "speaker": "Unknown",
+      "text": "At this stage, we still have no target audience."
+    },
+    {
+      "start": 1972.0,
+      "end": 1982.0,
+      "speaker": "Unknown",
+      "text": "I think the target audience is pretty much anybody under the age of say maybe 60 or something will it address."
+    },
+    {
+      "start": 1982.0,
+      "end": 1988.0,
+      "speaker": "Unknown",
+      "text": "The reason I'm saying that is that we're just looking at a replacement remote control, something that's stylish."
+    },
+    {
+      "start": 1988.0,
+      "end": 1994.0,
+      "speaker": "Unknown",
+      "text": "So maybe you're just maybe you're not around down your target audience simply by saying it's thirst."
+    },
+    {
+      "start": 1994.0,
+      "end": 2003.0,
+      "speaker": "Unknown",
+      "text": "If they're buying it that often or they're maybe looking to replace something then they've got a bit of free cash that puts them potentially in the younger age bracket."
+    },
+    {
+      "start": 2003.0,
+      "end": 2011.0,
+      "speaker": "Unknown",
+      "text": "Maybe even single just for the reasons of excess cash flow."
+    },
+    {
+      "start": 2011.0,
+      "end": 2020.0,
+      "speaker": "Unknown",
+      "text": "Of course, I mean at 25 years, I don't think we're looking at charging the earth for the, yeah, diverse as well as in normal bracket."
+    },
+    {
+      "start": 2020.0,
+      "end": 2027.0,
+      "speaker": "Unknown",
+      "text": "My idea of the USB, I think would largely depend on the cost. USB is definitely one of the cheapest interfaces out there."
+    },
+    {
+      "start": 2027.0,
+      "end": 2037.0,
+      "speaker": "Unknown",
+      "text": "But it might push the cost of the overall unit up because we require not just the connection but the chip for communicating with the rest of the system."
+    },
+    {
+      "start": 2037.0,
+      "end": 2042.0,
+      "speaker": "Unknown",
+      "text": "That one would have to be based on the USB for the remote control."
+    },
+    {
+      "start": 2042.0,
+      "end": 2055.0,
+      "speaker": "Unknown",
+      "text": "The idea was that maybe it could connect tops for allowing a software interface and the PC for a larger programming due to the fact that we've gone for such a nice eating minimal design normally."
+    },
+    {
+      "start": 2055.0,
+      "end": 2058.0,
+      "speaker": "Unknown",
+      "text": "Definitely talking some type of."
+    },
+    {
+      "start": 2058.0,
+      "end": 2061.0,
+      "speaker": "Unknown",
+      "text": "But didn't they just say it was just for TV?"
+    },
+    {
+      "start": 2061.0,
+      "end": 2069.0,
+      "speaker": "Unknown",
+      "text": "It's just for TV but for different programming it to use your TV you might hook it up today PC."
+    },
+    {
+      "start": 2069.0,
+      "end": 2074.0,
+      "speaker": "Unknown",
+      "text": "I'm not sure but I'm thinking maybe that the additional cost of USB might be prohibitive."
+    },
+    {
+      "start": 2074.0,
+      "end": 2077.0,
+      "speaker": "Unknown",
+      "text": "We don't know unless it would make sense to."
+    },
+    {
+      "start": 2077.0,
+      "end": 2081.0,
+      "speaker": "Unknown",
+      "text": "But you're going to need some type of flash memory or something."
+    },
+    {
+      "start": 2081.0,
+      "end": 2086.0,
+      "speaker": "Unknown",
+      "text": "Well, something that doesn't, you wouldn't have to redo the whole thing once the bad we've changed it once you've changed it."
+    },
+    {
+      "start": 2086.0,
+      "end": 2096.0,
+      "speaker": "Unknown",
+      "text": "Yeah, you know, I mean it would need to have, it would need to have some sort of onboard memory anyway."
+    },
+    {
+      "start": 2096.0,
+      "end": 2101.0,
+      "speaker": "Unknown",
+      "text": "For one other one thing because I do think the menus should be."
+    },
+    {
+      "start": 2101.0,
+      "end": 2111.0,
+      "speaker": "Unknown",
+      "text": "Although it's not going to be terribly complicated it's just controlling one device the menu system ought to be."
+    },
+    {
+      "start": 2111.0,
+      "end": 2117.0,
+      "speaker": "Unknown",
+      "text": "Or ought to be customizable and different languages and different skills."
+    },
+    {
+      "start": 2117.0,
+      "end": 2124.0,
+      "speaker": "Unknown",
+      "text": "How you want to say the menu structure for looking through channels."
+    },
+    {
+      "start": 2124.0,
+      "end": 2126.0,
+      "speaker": "Unknown",
+      "text": "If you've got lots of channels."
+    },
+    {
+      "start": 2126.0,
+      "end": 2132.0,
+      "speaker": "Unknown",
+      "text": "If it was customizable as in different languages and stuff that does open it is supposed to be international."
+    },
+    {
+      "start": 2132.0,
+      "end": 2134.0,
+      "speaker": "Unknown",
+      "text": "It would make sense to."
+    },
+    {
+      "start": 2134.0,
+      "end": 2136.0,
+      "speaker": "Unknown",
+      "text": "It would make sense to."
+    },
+    {
+      "start": 2136.0,
+      "end": 2139.0,
+      "speaker": "Unknown",
+      "text": "And we better be careful that the time as well."
+    },
+    {
+      "start": 2139.0,
+      "end": 2142.0,
+      "speaker": "Unknown",
+      "text": "We've already had five minute warning."
+    },
+    {
+      "start": 2142.0,
+      "end": 2147.0,
+      "speaker": "Unknown",
+      "text": "I would say international would make sense."
+    },
+    {
+      "start": 2147.0,
+      "end": 2150.0,
+      "speaker": "Unknown",
+      "text": "You're going to look at product evaluation."
+    },
+    {
+      "start": 2150.0,
+      "end": 2154.0,
+      "speaker": "Unknown",
+      "text": "I'm best heart rate up hell of a lot of crap."
+    },
+    {
+      "start": 2154.0,
+      "end": 2163.0,
+      "speaker": "Unknown",
+      "text": "You're going to look a bit more at the kind of physical makeup you say looks like we're going to need it maybe a prototype in."
+    },
+    {
+      "start": 2163.0,
+      "end": 2165.0,
+      "speaker": "Unknown",
+      "text": "We'll see how that goes."
+    },
+    {
+      "start": 2165.0,
+      "end": 2168.0,
+      "speaker": "Unknown",
+      "text": "We're going to be supplied with the claims."
+    },
+    {
+      "start": 2168.0,
+      "end": 2170.0,
+      "speaker": "Unknown",
+      "text": "Where is the claim?"
+    },
+    {
+      "start": 2170.0,
+      "end": 2175.0,
+      "speaker": "Unknown",
+      "text": "I think we've got an idea of where we need to go for the next meeting."
+    },
+    {
+      "start": 2175.0,
+      "end": 2179.0,
+      "speaker": "Unknown",
+      "text": "We've always been going with the fashion thing."
+    },
+    {
+      "start": 2179.0,
+      "end": 2180.0,
+      "speaker": "Unknown",
+      "text": "Different."
+    },
+    {
+      "start": 2180.0,
+      "end": 2181.0,
+      "speaker": "Unknown",
+      "text": "Spongy."
+    },
+    {
+      "start": 2181.0,
+      "end": 2182.0,
+      "speaker": "Unknown",
+      "text": "Spover."
+    },
+    {
+      "start": 2182.0,
+      "end": 2183.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2183.0,
+      "end": 2185.0,
+      "speaker": "Unknown",
+      "text": "That would be my."
+    },
+    {
+      "start": 2185.0,
+      "end": 2189.0,
+      "speaker": "Unknown",
+      "text": "I think I would largely actually clear the whole."
+    },
+    {
+      "start": 2189.0,
+      "end": 2191.0,
+      "speaker": "Unknown",
+      "text": "Fruit and veg."
+    },
+    {
+      "start": 2191.0,
+      "end": 2193.0,
+      "speaker": "Unknown",
+      "text": "But."
+    },
+    {
+      "start": 2193.0,
+      "end": 2195.0,
+      "speaker": "Unknown",
+      "text": "Spongy."
+    },
+    {
+      "start": 2195.0,
+      "end": 2197.0,
+      "speaker": "Unknown",
+      "text": "I like."
+    },
+    {
+      "start": 2197.0,
+      "end": 2198.0,
+      "speaker": "Unknown",
+      "text": "I like."
+    },
+    {
+      "start": 2198.0,
+      "end": 2201.0,
+      "speaker": "Unknown",
+      "text": "You seem to have quite a general consensus that the idea of a."
+    },
+    {
+      "start": 2201.0,
+      "end": 2203.0,
+      "speaker": "Unknown",
+      "text": "The real rubber could be quite."
+    },
+    {
+      "start": 2203.0,
+      "end": 2204.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2204.0,
+      "end": 2205.0,
+      "speaker": "Unknown",
+      "text": "I do."
+    },
+    {
+      "start": 2205.0,
+      "end": 2206.0,
+      "speaker": "Unknown",
+      "text": "I do."
+    },
+    {
+      "start": 2206.0,
+      "end": 2207.0,
+      "speaker": "Unknown",
+      "text": "I mean, having."
+    },
+    {
+      "start": 2207.0,
+      "end": 2208.0,
+      "speaker": "Unknown",
+      "text": "Having."
+    },
+    {
+      "start": 2208.0,
+      "end": 2210.0,
+      "speaker": "Unknown",
+      "text": "Bright yellow."
+    },
+    {
+      "start": 2210.0,
+      "end": 2214.0,
+      "speaker": "Unknown",
+      "text": "The movie could have options for colors as well."
+    },
+    {
+      "start": 2214.0,
+      "end": 2215.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2215.0,
+      "end": 2219.0,
+      "speaker": "Unknown",
+      "text": "And again, it has the advantages being harder to lose."
+    },
+    {
+      "start": 2219.0,
+      "end": 2222.0,
+      "speaker": "Unknown",
+      "text": "I mean, we are trying to promote a remote control, but."
+    },
+    {
+      "start": 2222.0,
+      "end": 2225.0,
+      "speaker": "Unknown",
+      "text": "We want to keep the company brand as well."
+    },
+    {
+      "start": 2225.0,
+      "end": 2226.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2226.0,
+      "end": 2230.0,
+      "speaker": "Unknown",
+      "text": "So we always need to remember it's somewhere women to be getting this slogan on."
+    },
+    {
+      "start": 2230.0,
+      "end": 2231.0,
+      "speaker": "Unknown",
+      "text": "Possibly."
+    },
+    {
+      "start": 2231.0,
+      "end": 2232.0,
+      "speaker": "Unknown",
+      "text": "I'm not sure."
+    },
+    {
+      "start": 2232.0,
+      "end": 2237.0,
+      "speaker": "Unknown",
+      "text": "I'm seeing a little bit of space around maybe the joystick area, which could be used."
+    },
+    {
+      "start": 2237.0,
+      "end": 2245.0,
+      "speaker": "Unknown",
+      "text": "I was like, like I said before, I think we should have the RR on the on the top function."
+    },
+    {
+      "start": 2245.0,
+      "end": 2246.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2246.0,
+      "end": 2248.0,
+      "speaker": "Unknown",
+      "text": "And I think that says it all really."
+    },
+    {
+      "start": 2248.0,
+      "end": 2249.0,
+      "speaker": "Unknown",
+      "text": "I'm exoted."
+    },
+    {
+      "start": 2249.0,
+      "end": 2250.0,
+      "speaker": "Unknown",
+      "text": "Right."
+    },
+    {
+      "start": 2250.0,
+      "end": 2252.0,
+      "speaker": "Unknown",
+      "text": "See everybody in a half hour."
+    }
+  ],
+  "action_items": [],
+  "num_speakers": 4
+}

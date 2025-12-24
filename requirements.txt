@@ -1,0 +1,47 @@
+# AURA - AI Unified Recording Assistant
+# Requirements file
+
+# Core ML/AI
+torch>=2.0.0
+torchaudio>=2.0.0
+openai-whisper>=20231117
+transformers>=4.30.0
+datasets>=2.14.0
+evaluate>=0.4.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+scipy>=1.10.0
+
+# Speaker Diarization
+resemblyzer>=0.1.1.dev0
+# Install with: pip install git+https://github.com/resemble-ai/Resemblyzer
+
+# NLP
+nltk>=3.8.0
+spacy>=3.5.0
+# After install, run: python -m spacy download en_core_web_sm
+
+# Data Science
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.2.0
+
+# Web Interface
+streamlit>=1.25.0
+plotly>=5.15.0
+
+# Utilities
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+pathlib>=1.0.1
+
+# Optional: For GPU support (uncomment if you have CUDA)
+# torch>=2.0.0+cu118
+# torchaudio>=2.0.0+cu118
+
+# Development (optional)
+# jupyter>=1.0.0
+# notebook>=6.5.0
+# ipykernel>=6.25.0

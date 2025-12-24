@@ -1,0 +1,1539 @@
+{
+  "meeting_id": "ES2006a",
+  "audio_path": "data\\raw\\ES2006a\\ES2006a.wav",
+  "whisper_transcript": " Okay, so this is our first meeting of this design project and I am glad to show you the agenda for the meeting. I don't know if it was sent round to all of you. I don't know, anyway. This is the plan for today's meeting is firstly just to introduce the project briefly, although I'm sure you've actually got some of the information already. Then the main purpose is to so that we get to know each other a little bit more. Then we want to practice using some of the tools that we'll be using during the course of the design project and the meetings, specifically the whiteboard over there. Then we need to go through the specifics of our project plan and discuss, come up with some preliminary ideas about it and then that's it. So we've got 25 minutes to do that until 11.25. So any questions? No, at this point. So this is our project. What we're aiming to do is to create a new remote control for a television. We want it to be something original, something trendy and also something user-friendly. So it has to be quite intuitive that people are able to use this product. The method that we're going to use to complete the project that has three components such as the functional design of the remote control. The way we'll do that I think is to work individually, initially and then come together for meetings to work on that. Similarly with the conceptual design, we'll start off by working individually with our own expertise on our laptops and then we'll bring what we've done together and then the detailed design will come after that. We'll pull it all together. How a bit confused about what's the difference between the functional design and conceptual design. Is it just more detail? I think we're talking that the functional design is more your area of things where you'll be, we want to look at what functions we need in the remote control and what specific things it has to do, but the conceptual design is perhaps bigger than that and includes how people are going to use it and that kind of thing. Where do we identify the components of our product? I think it's in the conceptual design phase that we identify. It's in the conceptual design phase that we identify the components of our product. I think we'll start that initially with the functional design already. That's just a brief overview of the project itself. What I'd like us to do now is simultaneously introduce ourselves and start using some of the tools that we're using for the project. Specifically the white board. Each person in turn, I'd like us to go up to the white board. The pen's just underneath it there and draw your favourite animal and then tell everyone what your favourite characteristics of that animal are and while you're doing that tell us your name, what your role is and perhaps how your animal relates to the role that you're taking in this project. Hi, I'm liking it. Would you like to go first? I do have a choice. Okay, thanks for all the help you've got. Cool. You don't have to hurry, we've got plenty of time. So my name's Katz and I'm really not very good at this whole drawing, but I say... Okay. It's got no eyes. Oh, good. The eyes are always really nice. Like, okay, what do you want? Okay, cool. She's a rabbit. At first I thought it was going to be Katz. I didn't think it's fair enough. No, I understand. I can see by that ears. Okay, it's a fluffy rabbit. Blue, rabbit saying come in blue, but you know, okay, and I like it because it's small. And it's fluffy. And one day you'll be able to genetically modify them and they will come in pink. Okay, excellent. And what's your role within the team? I am the... I need my notebook. Oh, shit. Top the nona. Thank you. Okay, cool. I am the marketing expert. So, like, I'm going to be doing the appartling according to the little guy on the computer that knows everything. The user requirements specification of the functional design, trend watching in the conceptual design, and product evaluation in the detailed design. And more about yourself. You're from Anken Leicester. Second year. What else do you want to know? I like sports. Yeah, aerobics, kickboxing, spinning. But not with rabbits. No, no, no, and bats. I like bats as well. And yeah, and I like cold tails, especially pink ones. Yeah, it's cool to match the rabbit. Okay. So my name is Marika. Mr. Penn. If you haven't got enough room, there's only a razor there and you can wrap it up. Yeah, well, I can make it smaller. So I'm the interface designer in this project. And my favorite animal, I mean, I'm not so sure because I'm not so very familiar with all kinds of animals. But I do like dogs. Oh, sorry, maybe I shouldn't have said it beforehand. Well, there are different kinds of dogs. There. It's like a dog. It's a bit more impressive than Marika. I think it needs four legs if it's going to work. Yeah, maybe it has some cold feet patches. But they are very good around the other. I do like dogs because they are good friends. Two people and they are loyal. Well, as compared to some other animals, they're really much more fun because they are not so independent. Yeah, maybe the fact that they protect their home as well. What it has to do with my role in the project is hard to say. I hope to be loyal to the project and not to let people doing similar projects. Know the details of our project or something. Yeah, where are you from? I'm from Estonia. Yeah. So it's very, very thing else you would like to know. Oh, right, my roles. So in the different stages of the design, so at first I will be responsible for designing the technical functions of the remote control. Then in the conceptual design stage, I need to come up with interface concept. And then in the last stage, I will be responsible for the user interface design. Thank you. I'll do some. I'll rub the features. I'll rub the drawings there. My name is Gaurav. My favorite animal, one of my favorite animals is a cow. I have a lot of no idea how to draw a cow. This is going to be... They're not just like a big round body and then some really skinny legs. Yeah, that would be good. Okay, so let me draw the body first. Big round body. Yes. And they would belong to you. And a long face. It is like you. And there is some grass there. So this is what I like about. That they just keep sitting there eating grass. They do not disturb anybody. They are kind of put this in a way. So yeah, I like cows. My role in the project is the industrial designer. So I'm supposed to design all the details of the product, how it works and whatever it will take during the functional role, what are the various functions that have to be performed by it, during the conceptual design, what are the various components of it. And finally, I'm not to show what was the last part. The detailed design, I guess it will again be identification of the components and how they integrate with each other. I'm from India. I'm doing my PhD in Cycling with Sticks. I sit at the Department of Psychology. Thank you. Right now it's my turn. I'll be here soon. This looks like a carbon. It looks very cute. Yeah. I like the car. I'm Jim. I like dogs too, but I can't do that already, I can't do a dog as well as you can. I like. Is that a lizard? No way. Wow. It's a gecko. Oh, a gecko. Okay. Yeah. Is there a difference? Are they also like lizards or are they yet? Yeah, they are kind of lizard. And I like geckos because they remind me of warm places. Oh. And where I was living in Cambodia, they used to live. In my house and they were on the ceiling and they would make little geckos. I hope you don't like snakes. I don't like snakes. Okay. We have nasty snakes. I'm from Melbourne. And I'm your project manager for today. And my role is basically to keep things going and make sure that you all work together in a productive way. So that by the end of the day we come up with a great product. Wonderful. Okay. Cute. So let's see what's next in that PowerPoint presentation. Thank you. I thought, yeah, I've just thought about this that we could even put it much more proficiently in our hands. There we go. Okay. So this is the overall budget for our project. We're planning to sell these remote controls for, let's make that go away. That means we've got five minutes. We're planning to sell the remote controls for 25 euros each. And with that we're aiming for a profit of 50 million euros. And that's selling them on the international market, not just in the UK. So to do that, our finance people estimate that we need production costs of maximum 12 and a half euros so that we can reach that profit target. So that's something to keep in mind when we're designing. Okay. Let me just skip ahead to say that's the last thing. Okay. We've only got a couple of minutes. Does anyone have any first ideas to bounce around about what we're thinking of this? Yeah, I'm just wondering whether there is like any special feature that we want to have. Want this remote control have as opposed to the already existing ones. I think that's probably something that it's best if we take away with this. But if we all have a think when we go away from the meeting, what specific things could be included in this remote control. I think in the beginning one thing was that was mentioned was that should be trendy user friendly and original. So I think your point is relevant as far as the originality is concerned that we should provide some features that are quite unique to this. Yeah, I was looking at the website and the other things that they've made. And I like put down some inspirational words like that I got from looking at the pictures. So the motto is we put the fashion in electronics and so it's something that is sleek and stylish but it's still functional. So I'm kind of thinking like those phones that they have, the new generation ones where they don't actually have any buttons on them and stuff like that. So it's something adding towards that so it's not overly. I don't know what most of them do on my own account. I think I have a midi midi midi. So perhaps some sort of menu based thing on something that's a little less crowded than this. I mean theoretically you can do all kinds of things with your TV. But what do most people do? They turn it on. They watch certain specified channels and then they turn it off again. There is a lot of functionality in there that is not used 90% of the time. Yeah, so it will be used 10% of the time. There's no need to have buttons on it to do that. No, maybe it could be one button for a menu or something that's used. Yeah, really. So if you're a kind of sad case that knows how your Macintol works, then that's fine. And you can do it on the screen rather than everybody else having to have these buttons which is confusing. Excellent. Because if you look at the train, it's just very like... There's no extra bits on it, the train on the website. I don't know if I haven't had that before. But it is just like a long, like thing used to moving people, but it looks really pretty too. Great. Any other immediate thoughts? Just move before they move along. We can aim for... I mean, we can think about all these little things, but we can aim for something that gives a high battery life. Although I don't think that it's a huge problem for a motor controls and even a battery life every now and then you need to replace the batteries. Yeah. Even though it has to be original, we shouldn't go too far away from the usual ones because otherwise the new users will just have a lot of problems with learning. Yeah. So it should fit in as well. It's like a fancy whip. But you can't access because you have no idea how to get in, but the design is not very great. Okay, so we need to wrap it up now so that we can go and get on with some of this. We've got another meeting in 30 minutes. So you'll be getting specific instructions once you go back to your workspace. You're looking at the working design. You're looking at the technical functions design. And for your user requirements, specification, like I said at the start. Okay. Okay, thanks for that. Thank you. I'll see you in half an hour. See you. Carry the laptops back again. Do we need to unplug things? Probably.",
+  "aligned_transcript": [
+    {
+      "start": 0.0,
+      "end": 21.44,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, so this is our first meeting of this design project and I am glad to show you"
+    },
+    {
+      "start": 21.44,
+      "end": 28.44,
+      "speaker": "SPEAKER_00",
+      "text": "the agenda for the meeting. I don't know if it was sent round to all of you."
+    },
+    {
+      "start": 28.44,
+      "end": 37.08,
+      "speaker": "SPEAKER_00",
+      "text": "I don't know, anyway. This is the plan for today's meeting is firstly just to"
+    },
+    {
+      "start": 37.08,
+      "end": 43.0,
+      "speaker": "SPEAKER_00",
+      "text": "introduce the project briefly, although I'm sure you've actually got some of"
+    },
+    {
+      "start": 43.0,
+      "end": 48.2,
+      "speaker": "SPEAKER_00",
+      "text": "the information already. Then the main purpose is to so that we get to know each other a"
+    },
+    {
+      "start": 48.2,
+      "end": 54.92,
+      "speaker": "SPEAKER_00",
+      "text": "little bit more. Then we want to practice using some of the tools that we'll be"
+    },
+    {
+      "start": 54.92,
+      "end": 60.52,
+      "speaker": "SPEAKER_00",
+      "text": "using during the course of the design project and the meetings, specifically the"
+    },
+    {
+      "start": 60.52,
+      "end": 69.04,
+      "speaker": "SPEAKER_00",
+      "text": "whiteboard over there. Then we need to go through the specifics of our project"
+    },
+    {
+      "start": 69.04,
+      "end": 78.36000000000001,
+      "speaker": "SPEAKER_00",
+      "text": "plan and discuss, come up with some preliminary ideas about it and then that's it."
+    },
+    {
+      "start": 78.36000000000001,
+      "end": 87.64000000000001,
+      "speaker": "SPEAKER_00",
+      "text": "So we've got 25 minutes to do that until 11.25. So any questions?"
+    },
+    {
+      "start": 87.64000000000001,
+      "end": 92.84,
+      "speaker": "SPEAKER_00",
+      "text": "No, at this point."
+    },
+    {
+      "start": 93.84,
+      "end": 101.2,
+      "speaker": "SPEAKER_00",
+      "text": "So this is our project. What we're aiming to do is to create a new remote"
+    },
+    {
+      "start": 101.2,
+      "end": 109.88,
+      "speaker": "SPEAKER_00",
+      "text": "control for a television. We want it to be something original, something trendy"
+    },
+    {
+      "start": 109.88,
+      "end": 116.84,
+      "speaker": "SPEAKER_00",
+      "text": "and also something user-friendly. So it has to be quite intuitive that people are"
+    },
+    {
+      "start": 116.84,
+      "end": 119.84,
+      "speaker": "SPEAKER_00",
+      "text": "able to use this product."
+    },
+    {
+      "start": 119.84,
+      "end": 149.12,
+      "speaker": "SPEAKER_00",
+      "text": "The method that we're going to use to complete the project that has three components"
+    },
+    {
+      "start": 149.12,
+      "end": 159.32,
+      "speaker": "SPEAKER_00",
+      "text": "such as the functional design of the remote control. The way we'll do that I think"
+    },
+    {
+      "start": 159.32,
+      "end": 168.44,
+      "speaker": "SPEAKER_03",
+      "text": "is to work individually, initially and then come together for meetings to work on that."
+    },
+    {
+      "start": 168.44,
+      "end": 176.04000000000002,
+      "speaker": "SPEAKER_00",
+      "text": "Similarly with the conceptual design, we'll start off by working individually with our"
+    },
+    {
+      "start": 176.04,
+      "end": 182.56,
+      "speaker": "SPEAKER_00",
+      "text": "own expertise on our laptops and then we'll bring what we've done together and then"
+    },
+    {
+      "start": 182.56,
+      "end": 186.56,
+      "speaker": "SPEAKER_00",
+      "text": "the detailed design will come after that."
+    },
+    {
+      "start": 186.56,
+      "end": 188.56,
+      "speaker": "SPEAKER_00",
+      "text": "We'll pull it all together."
+    },
+    {
+      "start": 188.56,
+      "end": 193.51999999999998,
+      "speaker": "SPEAKER_00",
+      "text": "How a bit confused about what's the difference between the functional design and conceptual"
+    },
+    {
+      "start": 193.51999999999998,
+      "end": 198.79999999999998,
+      "speaker": "SPEAKER_00",
+      "text": "design. Is it just more detail?"
+    },
+    {
+      "start": 198.8,
+      "end": 207.64000000000001,
+      "speaker": "SPEAKER_00",
+      "text": "I think we're talking that the functional design is more your area of things where you'll"
+    },
+    {
+      "start": 207.64000000000001,
+      "end": 214.52,
+      "speaker": "SPEAKER_00",
+      "text": "be, we want to look at what functions we need in the remote control and what specific"
+    },
+    {
+      "start": 214.52,
+      "end": 220.84,
+      "speaker": "SPEAKER_00",
+      "text": "things it has to do, but the conceptual design is perhaps bigger than that and includes"
+    },
+    {
+      "start": 220.84,
+      "end": 227.84,
+      "speaker": "SPEAKER_01",
+      "text": "how people are going to use it and that kind of thing."
+    },
+    {
+      "start": 227.84,
+      "end": 235.6,
+      "speaker": "SPEAKER_00",
+      "text": "Where do we identify the components of our product? I think it's in the conceptual design"
+    },
+    {
+      "start": 235.6,
+      "end": 242.08,
+      "speaker": "SPEAKER_01",
+      "text": "phase that we identify. It's in the conceptual design phase that we identify the components"
+    },
+    {
+      "start": 242.08,
+      "end": 245.08,
+      "speaker": "SPEAKER_01",
+      "text": "of our product."
+    },
+    {
+      "start": 245.08,
+      "end": 252.08,
+      "speaker": "SPEAKER_00",
+      "text": "I think we'll start that initially with the functional design already."
+    },
+    {
+      "start": 252.08,
+      "end": 268.72,
+      "speaker": "SPEAKER_02",
+      "text": "That's just a brief overview of the project itself. What I'd like us to do now is simultaneously"
+    },
+    {
+      "start": 268.72,
+      "end": 276.72,
+      "speaker": "SPEAKER_00",
+      "text": "introduce ourselves and start using some of the tools that we're using for the project."
+    },
+    {
+      "start": 276.72,
+      "end": 286.24,
+      "speaker": "SPEAKER_00",
+      "text": "Specifically the white board. Each person in turn, I'd like us to go up to the white board."
+    },
+    {
+      "start": 286.24,
+      "end": 293.96000000000004,
+      "speaker": "SPEAKER_00",
+      "text": "The pen's just underneath it there and draw your favourite animal and then tell everyone"
+    },
+    {
+      "start": 293.96,
+      "end": 299.2,
+      "speaker": "SPEAKER_00",
+      "text": "what your favourite characteristics of that animal are and while you're doing that tell"
+    },
+    {
+      "start": 299.2,
+      "end": 304.59999999999997,
+      "speaker": "SPEAKER_00",
+      "text": "us your name, what your role is and perhaps how your animal relates to the role that you're"
+    },
+    {
+      "start": 304.59999999999997,
+      "end": 305.59999999999997,
+      "speaker": "SPEAKER_00",
+      "text": "taking in this project."
+    },
+    {
+      "start": 305.59999999999997,
+      "end": 308.12,
+      "speaker": "SPEAKER_00",
+      "text": "Hi, I'm liking it."
+    },
+    {
+      "start": 308.12,
+      "end": 312.59999999999997,
+      "speaker": "SPEAKER_00",
+      "text": "Would you like to go first?"
+    },
+    {
+      "start": 312.59999999999997,
+      "end": 315.59999999999997,
+      "speaker": "SPEAKER_01",
+      "text": "I do have a choice."
+    },
+    {
+      "start": 315.6,
+      "end": 322.6,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, thanks for all the help you've got."
+    },
+    {
+      "start": 322.6,
+      "end": 331.6,
+      "speaker": "SPEAKER_00",
+      "text": "Cool. You don't have to hurry, we've got plenty of time."
+    },
+    {
+      "start": 331.6,
+      "end": 338.6,
+      "speaker": "SPEAKER_00",
+      "text": "So my name's Katz and I'm really not very good at this whole drawing, but I say..."
+    },
+    {
+      "start": 350.6,
+      "end": 351.6,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 351.6,
+      "end": 353.6,
+      "speaker": "SPEAKER_02",
+      "text": "It's got no eyes."
+    },
+    {
+      "start": 353.6,
+      "end": 354.6,
+      "speaker": "SPEAKER_01",
+      "text": "Oh, good."
+    },
+    {
+      "start": 355.6,
+      "end": 357.6,
+      "speaker": "SPEAKER_00",
+      "text": "The eyes are always really nice."
+    },
+    {
+      "start": 357.6,
+      "end": 366.6,
+      "speaker": "SPEAKER_02",
+      "text": "Like, okay, what do you want?"
+    },
+    {
+      "start": 366.6,
+      "end": 370.6,
+      "speaker": "SPEAKER_02",
+      "text": "Okay, cool."
+    },
+    {
+      "start": 370.6,
+      "end": 372.6,
+      "speaker": "SPEAKER_02",
+      "text": "She's a rabbit."
+    },
+    {
+      "start": 372.6,
+      "end": 378.6,
+      "speaker": "SPEAKER_02",
+      "text": "At first I thought it was going to be Katz."
+    },
+    {
+      "start": 378.6,
+      "end": 380.6,
+      "speaker": "SPEAKER_02",
+      "text": "I didn't think it's fair enough."
+    },
+    {
+      "start": 380.6,
+      "end": 381.6,
+      "speaker": "SPEAKER_02",
+      "text": "No, I understand."
+    },
+    {
+      "start": 382.6,
+      "end": 385.6,
+      "speaker": "SPEAKER_02",
+      "text": "I can see by that ears."
+    },
+    {
+      "start": 385.6,
+      "end": 388.6,
+      "speaker": "SPEAKER_02",
+      "text": "Okay, it's a fluffy rabbit."
+    },
+    {
+      "start": 388.6,
+      "end": 395.6,
+      "speaker": "SPEAKER_03",
+      "text": "Blue, rabbit saying come in blue, but you know, okay, and I like it because it's small."
+    },
+    {
+      "start": 395.6,
+      "end": 398.6,
+      "speaker": "SPEAKER_00",
+      "text": "And it's fluffy."
+    },
+    {
+      "start": 398.6,
+      "end": 404.6,
+      "speaker": "SPEAKER_02",
+      "text": "And one day you'll be able to genetically modify them and they will come in pink."
+    },
+    {
+      "start": 404.6,
+      "end": 405.6,
+      "speaker": "SPEAKER_02",
+      "text": "Okay, excellent."
+    },
+    {
+      "start": 405.6,
+      "end": 407.6,
+      "speaker": "SPEAKER_02",
+      "text": "And what's your role within the team?"
+    },
+    {
+      "start": 407.6,
+      "end": 409.6,
+      "speaker": "SPEAKER_01",
+      "text": "I am the..."
+    },
+    {
+      "start": 409.6,
+      "end": 411.6,
+      "speaker": "SPEAKER_02",
+      "text": "I need my notebook."
+    },
+    {
+      "start": 411.6,
+      "end": 414.6,
+      "speaker": "SPEAKER_02",
+      "text": "Oh, shit."
+    },
+    {
+      "start": 414.6,
+      "end": 415.6,
+      "speaker": "SPEAKER_02",
+      "text": "Top the nona."
+    },
+    {
+      "start": 415.6,
+      "end": 416.6,
+      "speaker": "SPEAKER_02",
+      "text": "Thank you."
+    },
+    {
+      "start": 416.6,
+      "end": 417.6,
+      "speaker": "SPEAKER_02",
+      "text": "Okay, cool."
+    },
+    {
+      "start": 417.6,
+      "end": 419.6,
+      "speaker": "SPEAKER_02",
+      "text": "I am the marketing expert."
+    },
+    {
+      "start": 419.6,
+      "end": 427.6,
+      "speaker": "SPEAKER_02",
+      "text": "So, like, I'm going to be doing the appartling according to the little guy on the computer that knows everything."
+    },
+    {
+      "start": 427.6,
+      "end": 435.6,
+      "speaker": "SPEAKER_02",
+      "text": "The user requirements specification of the functional design, trend watching in the conceptual design,"
+    },
+    {
+      "start": 435.6,
+      "end": 441.6,
+      "speaker": "SPEAKER_02",
+      "text": "and product evaluation in the detailed design."
+    },
+    {
+      "start": 441.6,
+      "end": 443.6,
+      "speaker": "SPEAKER_00",
+      "text": "And more about yourself."
+    },
+    {
+      "start": 443.6,
+      "end": 447.6,
+      "speaker": "SPEAKER_02",
+      "text": "You're from Anken Leicester."
+    },
+    {
+      "start": 447.6,
+      "end": 449.6,
+      "speaker": "SPEAKER_02",
+      "text": "Second year."
+    },
+    {
+      "start": 449.6,
+      "end": 452.6,
+      "speaker": "SPEAKER_02",
+      "text": "What else do you want to know?"
+    },
+    {
+      "start": 452.6,
+      "end": 456.6,
+      "speaker": "SPEAKER_02",
+      "text": "I like sports."
+    },
+    {
+      "start": 456.6,
+      "end": 461.6,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, aerobics, kickboxing, spinning."
+    },
+    {
+      "start": 461.6,
+      "end": 463.6,
+      "speaker": "SPEAKER_02",
+      "text": "But not with rabbits."
+    },
+    {
+      "start": 463.6,
+      "end": 465.6,
+      "speaker": "SPEAKER_02",
+      "text": "No, no, no, and bats."
+    },
+    {
+      "start": 465.6,
+      "end": 469.6,
+      "speaker": "SPEAKER_02",
+      "text": "I like bats as well."
+    },
+    {
+      "start": 469.6,
+      "end": 473.6,
+      "speaker": "SPEAKER_02",
+      "text": "And yeah, and I like cold tails, especially pink ones."
+    },
+    {
+      "start": 473.6,
+      "end": 477.6,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, it's cool to match the rabbit."
+    },
+    {
+      "start": 477.6,
+      "end": 484.6,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 484.6,
+      "end": 488.6,
+      "speaker": "SPEAKER_03",
+      "text": "So my name is Marika."
+    },
+    {
+      "start": 488.6,
+      "end": 494.6,
+      "speaker": "SPEAKER_03",
+      "text": "Mr. Penn."
+    },
+    {
+      "start": 494.6,
+      "end": 499.6,
+      "speaker": "SPEAKER_03",
+      "text": "If you haven't got enough room, there's only a razor there and you can wrap it up."
+    },
+    {
+      "start": 499.6,
+      "end": 502.6,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah, well, I can make it smaller."
+    },
+    {
+      "start": 502.6,
+      "end": 506.6,
+      "speaker": "SPEAKER_01",
+      "text": "So I'm the interface designer in this project."
+    },
+    {
+      "start": 506.6,
+      "end": 514.6,
+      "speaker": "SPEAKER_00",
+      "text": "And my favorite animal, I mean, I'm not so sure because I'm not so very familiar with all kinds of animals."
+    },
+    {
+      "start": 514.6,
+      "end": 516.6,
+      "speaker": "SPEAKER_03",
+      "text": "But I do like dogs."
+    },
+    {
+      "start": 516.6,
+      "end": 524.6,
+      "speaker": "SPEAKER_03",
+      "text": "Oh, sorry, maybe I shouldn't have said it beforehand."
+    },
+    {
+      "start": 524.6,
+      "end": 532.6,
+      "speaker": "SPEAKER_03",
+      "text": "Well, there are different kinds of dogs."
+    },
+    {
+      "start": 532.6,
+      "end": 538.6,
+      "speaker": "SPEAKER_03",
+      "text": "There."
+    },
+    {
+      "start": 538.6,
+      "end": 540.6,
+      "speaker": "SPEAKER_03",
+      "text": "It's like a dog."
+    },
+    {
+      "start": 540.6,
+      "end": 544.6,
+      "speaker": "SPEAKER_03",
+      "text": "It's a bit more impressive than Marika."
+    },
+    {
+      "start": 544.6,
+      "end": 548.6,
+      "speaker": "SPEAKER_03",
+      "text": "I think it needs four legs if it's going to work."
+    },
+    {
+      "start": 548.6,
+      "end": 550.6,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah, maybe it has some cold feet patches."
+    },
+    {
+      "start": 550.6,
+      "end": 552.6,
+      "speaker": "SPEAKER_03",
+      "text": "But they are very good around the other."
+    },
+    {
+      "start": 552.6,
+      "end": 556.6,
+      "speaker": "SPEAKER_03",
+      "text": "I do like dogs because they are good friends."
+    },
+    {
+      "start": 556.6,
+      "end": 562.6,
+      "speaker": "SPEAKER_03",
+      "text": "Two people and they are loyal."
+    },
+    {
+      "start": 562.6,
+      "end": 567.6,
+      "speaker": "SPEAKER_03",
+      "text": "Well, as compared to some other animals, they're really much more fun because they are not so independent."
+    },
+    {
+      "start": 567.6,
+      "end": 577.6,
+      "speaker": "SPEAKER_03",
+      "text": "Yeah, maybe the fact that they protect their home as well."
+    },
+    {
+      "start": 577.6,
+      "end": 581.6,
+      "speaker": "SPEAKER_03",
+      "text": "What it has to do with my role in the project is hard to say."
+    },
+    {
+      "start": 581.6,
+      "end": 589.6,
+      "speaker": "SPEAKER_03",
+      "text": "I hope to be loyal to the project and not to let people doing similar projects."
+    },
+    {
+      "start": 589.6,
+      "end": 593.6,
+      "speaker": "SPEAKER_01",
+      "text": "Know the details of our project or something."
+    },
+    {
+      "start": 593.6,
+      "end": 595.6,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, where are you from?"
+    },
+    {
+      "start": 595.6,
+      "end": 597.6,
+      "speaker": "SPEAKER_01",
+      "text": "I'm from Estonia."
+    },
+    {
+      "start": 597.6,
+      "end": 599.6,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah."
+    },
+    {
+      "start": 599.6,
+      "end": 603.6,
+      "speaker": "SPEAKER_00",
+      "text": "So it's very, very thing else you would like to know."
+    },
+    {
+      "start": 603.6,
+      "end": 605.6,
+      "speaker": "SPEAKER_00",
+      "text": "Oh, right, my roles."
+    },
+    {
+      "start": 605.6,
+      "end": 621.6,
+      "speaker": "SPEAKER_01",
+      "text": "So in the different stages of the design, so at first I will be responsible for designing the technical functions of the remote control."
+    },
+    {
+      "start": 621.6,
+      "end": 631.6,
+      "speaker": "SPEAKER_02",
+      "text": "Then in the conceptual design stage, I need to come up with interface concept."
+    },
+    {
+      "start": 631.6,
+      "end": 641.6,
+      "speaker": "SPEAKER_00",
+      "text": "And then in the last stage, I will be responsible for the user interface design."
+    },
+    {
+      "start": 641.6,
+      "end": 645.6,
+      "speaker": "SPEAKER_02",
+      "text": "Thank you."
+    },
+    {
+      "start": 645.6,
+      "end": 653.6,
+      "speaker": "SPEAKER_00",
+      "text": "I'll do some."
+    },
+    {
+      "start": 653.6,
+      "end": 655.6,
+      "speaker": "SPEAKER_00",
+      "text": "I'll rub the features."
+    },
+    {
+      "start": 655.6,
+      "end": 661.6,
+      "speaker": "SPEAKER_00",
+      "text": "I'll rub the drawings there."
+    },
+    {
+      "start": 661.6,
+      "end": 669.6,
+      "speaker": "SPEAKER_00",
+      "text": "My name is Gaurav."
+    },
+    {
+      "start": 669.6,
+      "end": 675.6,
+      "speaker": "SPEAKER_01",
+      "text": "My favorite animal, one of my favorite animals is a cow."
+    },
+    {
+      "start": 675.6,
+      "end": 679.6,
+      "speaker": "SPEAKER_01",
+      "text": "I have a lot of no idea how to draw a cow."
+    },
+    {
+      "start": 679.6,
+      "end": 683.6,
+      "speaker": "SPEAKER_00",
+      "text": "This is going to be..."
+    },
+    {
+      "start": 683.6,
+      "end": 687.6,
+      "speaker": "SPEAKER_00",
+      "text": "They're not just like a big round body and then some really skinny legs."
+    },
+    {
+      "start": 687.6,
+      "end": 689.6,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, that would be good."
+    },
+    {
+      "start": 689.6,
+      "end": 691.6,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, so let me draw the body first."
+    },
+    {
+      "start": 691.6,
+      "end": 693.6,
+      "speaker": "SPEAKER_00",
+      "text": "Big round body."
+    },
+    {
+      "start": 693.6,
+      "end": 695.6,
+      "speaker": "SPEAKER_00",
+      "text": "Yes."
+    },
+    {
+      "start": 695.6,
+      "end": 699.6,
+      "speaker": "SPEAKER_00",
+      "text": "And they would belong to you."
+    },
+    {
+      "start": 699.6,
+      "end": 701.6,
+      "speaker": "SPEAKER_00",
+      "text": "And a long face."
+    },
+    {
+      "start": 701.6,
+      "end": 705.6,
+      "speaker": "SPEAKER_00",
+      "text": "It is like you."
+    },
+    {
+      "start": 705.6,
+      "end": 707.6,
+      "speaker": "SPEAKER_00",
+      "text": "And there is some grass there."
+    },
+    {
+      "start": 707.6,
+      "end": 711.6,
+      "speaker": "SPEAKER_00",
+      "text": "So this is what I like about."
+    },
+    {
+      "start": 711.6,
+      "end": 715.6,
+      "speaker": "SPEAKER_00",
+      "text": "That they just keep sitting there eating grass."
+    },
+    {
+      "start": 715.6,
+      "end": 717.6,
+      "speaker": "SPEAKER_00",
+      "text": "They do not disturb anybody."
+    },
+    {
+      "start": 717.6,
+      "end": 721.6,
+      "speaker": "SPEAKER_00",
+      "text": "They are kind of put this in a way."
+    },
+    {
+      "start": 721.6,
+      "end": 725.6,
+      "speaker": "SPEAKER_00",
+      "text": "So yeah, I like cows."
+    },
+    {
+      "start": 725.6,
+      "end": 731.6,
+      "speaker": "SPEAKER_01",
+      "text": "My role in the project is the industrial designer."
+    },
+    {
+      "start": 731.6,
+      "end": 737.6,
+      "speaker": "SPEAKER_01",
+      "text": "So I'm supposed to design all the details of the product,"
+    },
+    {
+      "start": 737.6,
+      "end": 741.6,
+      "speaker": "SPEAKER_00",
+      "text": "how it works and whatever it will take during the functional role,"
+    },
+    {
+      "start": 741.6,
+      "end": 745.6,
+      "speaker": "SPEAKER_00",
+      "text": "what are the various functions that have to be performed by it,"
+    },
+    {
+      "start": 745.6,
+      "end": 749.6,
+      "speaker": "SPEAKER_00",
+      "text": "during the conceptual design, what are the various components of it."
+    },
+    {
+      "start": 749.6,
+      "end": 755.6,
+      "speaker": "SPEAKER_02",
+      "text": "And finally, I'm not to show what was the last part."
+    },
+    {
+      "start": 755.6,
+      "end": 761.6,
+      "speaker": "SPEAKER_02",
+      "text": "The detailed design, I guess it will again be identification of the components"
+    },
+    {
+      "start": 761.6,
+      "end": 765.6,
+      "speaker": "SPEAKER_00",
+      "text": "and how they integrate with each other."
+    },
+    {
+      "start": 765.6,
+      "end": 767.6,
+      "speaker": "SPEAKER_00",
+      "text": "I'm from India."
+    },
+    {
+      "start": 767.6,
+      "end": 769.6,
+      "speaker": "SPEAKER_00",
+      "text": "I'm doing my PhD in Cycling with Sticks."
+    },
+    {
+      "start": 769.6,
+      "end": 773.6,
+      "speaker": "SPEAKER_00",
+      "text": "I sit at the Department of Psychology."
+    },
+    {
+      "start": 773.6,
+      "end": 775.6,
+      "speaker": "SPEAKER_00",
+      "text": "Thank you."
+    },
+    {
+      "start": 775.6,
+      "end": 777.6,
+      "speaker": "SPEAKER_03",
+      "text": "Right now it's my turn."
+    },
+    {
+      "start": 777.6,
+      "end": 779.6,
+      "speaker": "SPEAKER_03",
+      "text": "I'll be here soon."
+    },
+    {
+      "start": 791.6,
+      "end": 793.6,
+      "speaker": "SPEAKER_01",
+      "text": "This looks like a carbon."
+    },
+    {
+      "start": 793.6,
+      "end": 795.6,
+      "speaker": "SPEAKER_00",
+      "text": "It looks very cute."
+    },
+    {
+      "start": 795.6,
+      "end": 797.6,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah. I like the car."
+    },
+    {
+      "start": 797.6,
+      "end": 799.6,
+      "speaker": "SPEAKER_00",
+      "text": "I'm Jim."
+    },
+    {
+      "start": 799.6,
+      "end": 803.6,
+      "speaker": "SPEAKER_00",
+      "text": "I like dogs too, but I can't do that already,"
+    },
+    {
+      "start": 803.6,
+      "end": 805.6,
+      "speaker": "SPEAKER_00",
+      "text": "I can't do a dog as well as you can."
+    },
+    {
+      "start": 805.6,
+      "end": 807.6,
+      "speaker": "SPEAKER_00",
+      "text": "I like."
+    },
+    {
+      "start": 825.6,
+      "end": 827.6,
+      "speaker": "SPEAKER_00",
+      "text": "Is that a lizard? No way."
+    },
+    {
+      "start": 827.6,
+      "end": 829.6,
+      "speaker": "SPEAKER_00",
+      "text": "Wow."
+    },
+    {
+      "start": 829.6,
+      "end": 831.6,
+      "speaker": "SPEAKER_00",
+      "text": "It's a gecko."
+    },
+    {
+      "start": 831.6,
+      "end": 833.6,
+      "speaker": "SPEAKER_00",
+      "text": "Oh, a gecko."
+    },
+    {
+      "start": 833.6,
+      "end": 835.6,
+      "speaker": "SPEAKER_00",
+      "text": "Okay. Yeah."
+    },
+    {
+      "start": 835.6,
+      "end": 837.6,
+      "speaker": "SPEAKER_00",
+      "text": "Is there a difference?"
+    },
+    {
+      "start": 837.6,
+      "end": 839.6,
+      "speaker": "SPEAKER_00",
+      "text": "Are they also like lizards or are they yet?"
+    },
+    {
+      "start": 839.6,
+      "end": 841.6,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, they are kind of lizard."
+    },
+    {
+      "start": 841.6,
+      "end": 845.6,
+      "speaker": "SPEAKER_00",
+      "text": "And I like geckos because they remind me of warm places."
+    },
+    {
+      "start": 845.6,
+      "end": 847.6,
+      "speaker": "SPEAKER_03",
+      "text": "Oh."
+    },
+    {
+      "start": 847.6,
+      "end": 851.6,
+      "speaker": "SPEAKER_03",
+      "text": "And where I was living in Cambodia, they used to live."
+    },
+    {
+      "start": 851.6,
+      "end": 861.6,
+      "speaker": "SPEAKER_00",
+      "text": "In my house and they were on the ceiling and they would make little geckos."
+    },
+    {
+      "start": 861.6,
+      "end": 863.6,
+      "speaker": "SPEAKER_00",
+      "text": "I hope you don't like snakes."
+    },
+    {
+      "start": 863.6,
+      "end": 865.6,
+      "speaker": "SPEAKER_00",
+      "text": "I don't like snakes."
+    },
+    {
+      "start": 865.6,
+      "end": 867.6,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 867.6,
+      "end": 869.6,
+      "speaker": "SPEAKER_01",
+      "text": "We have nasty snakes."
+    },
+    {
+      "start": 869.6,
+      "end": 871.6,
+      "speaker": "SPEAKER_00",
+      "text": "I'm from Melbourne."
+    },
+    {
+      "start": 871.6,
+      "end": 879.6,
+      "speaker": "SPEAKER_00",
+      "text": "And I'm your project manager for today."
+    },
+    {
+      "start": 879.6,
+      "end": 883.6,
+      "speaker": "SPEAKER_00",
+      "text": "And my role is basically to keep things going"
+    },
+    {
+      "start": 883.6,
+      "end": 889.6,
+      "speaker": "SPEAKER_01",
+      "text": "and make sure that you all work together in a productive way."
+    },
+    {
+      "start": 889.6,
+      "end": 893.6,
+      "speaker": "SPEAKER_03",
+      "text": "So that by the end of the day we come up with a great product."
+    },
+    {
+      "start": 893.6,
+      "end": 895.6,
+      "speaker": "SPEAKER_03",
+      "text": "Wonderful."
+    },
+    {
+      "start": 895.6,
+      "end": 897.6,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 897.6,
+      "end": 899.6,
+      "speaker": "SPEAKER_03",
+      "text": "Cute."
+    },
+    {
+      "start": 899.6,
+      "end": 909.6,
+      "speaker": "SPEAKER_03",
+      "text": "So let's see what's next in that PowerPoint presentation."
+    },
+    {
+      "start": 909.6,
+      "end": 913.6,
+      "speaker": "SPEAKER_02",
+      "text": "Thank you."
+    },
+    {
+      "start": 913.6,
+      "end": 917.6,
+      "speaker": "SPEAKER_02",
+      "text": "I thought, yeah, I've just thought about this that we could even put it"
+    },
+    {
+      "start": 917.6,
+      "end": 919.6,
+      "speaker": "SPEAKER_03",
+      "text": "much more proficiently in our hands."
+    },
+    {
+      "start": 919.6,
+      "end": 921.6,
+      "speaker": "SPEAKER_03",
+      "text": "There we go."
+    },
+    {
+      "start": 921.6,
+      "end": 927.6,
+      "speaker": "SPEAKER_03",
+      "text": "Okay. So this is the overall budget for our"
+    },
+    {
+      "start": 927.6,
+      "end": 931.6,
+      "speaker": "SPEAKER_00",
+      "text": "project."
+    },
+    {
+      "start": 931.6,
+      "end": 935.6,
+      "speaker": "SPEAKER_00",
+      "text": "We're planning to sell these remote controls for, let's make that go away."
+    },
+    {
+      "start": 935.6,
+      "end": 937.6,
+      "speaker": "SPEAKER_01",
+      "text": "That means we've got five minutes."
+    },
+    {
+      "start": 937.6,
+      "end": 943.6,
+      "speaker": "SPEAKER_00",
+      "text": "We're planning to sell the remote controls for 25 euros each."
+    },
+    {
+      "start": 943.6,
+      "end": 951.6,
+      "speaker": "SPEAKER_00",
+      "text": "And with that we're aiming for a profit of 50 million euros."
+    },
+    {
+      "start": 951.6,
+      "end": 955.6,
+      "speaker": "SPEAKER_01",
+      "text": "And that's selling them on the international market, not just in the UK."
+    },
+    {
+      "start": 955.6,
+      "end": 963.6,
+      "speaker": "SPEAKER_00",
+      "text": "So to do that, our finance people estimate that we need production costs"
+    },
+    {
+      "start": 963.6,
+      "end": 971.6,
+      "speaker": "SPEAKER_01",
+      "text": "of maximum 12 and a half euros so that we can reach that profit target."
+    },
+    {
+      "start": 985.6,
+      "end": 993.6,
+      "speaker": "Unknown",
+      "text": "So that's something to keep in mind when we're designing."
+    },
+    {
+      "start": 993.6,
+      "end": 997.6,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 997.6,
+      "end": 1009.6,
+      "speaker": "Unknown",
+      "text": "Let me just skip ahead to say that's the last thing."
+    },
+    {
+      "start": 1009.6,
+      "end": 1010.6,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1010.6,
+      "end": 1012.6,
+      "speaker": "Unknown",
+      "text": "We've only got a couple of minutes."
+    },
+    {
+      "start": 1012.6,
+      "end": 1020.6,
+      "speaker": "Unknown",
+      "text": "Does anyone have any first ideas to bounce around about what we're thinking of this?"
+    },
+    {
+      "start": 1020.6,
+      "end": 1026.6,
+      "speaker": "Unknown",
+      "text": "Yeah, I'm just wondering whether there is like any special feature that we want to have."
+    },
+    {
+      "start": 1026.6,
+      "end": 1032.6,
+      "speaker": "Unknown",
+      "text": "Want this remote control have as opposed to the already existing ones."
+    },
+    {
+      "start": 1032.6,
+      "end": 1044.6,
+      "speaker": "Unknown",
+      "text": "I think that's probably something that it's best if we take away with this."
+    },
+    {
+      "start": 1044.6,
+      "end": 1054.6,
+      "speaker": "Unknown",
+      "text": "But if we all have a think when we go away from the meeting, what specific things could be included in this remote control."
+    },
+    {
+      "start": 1054.6,
+      "end": 1062.6,
+      "speaker": "Unknown",
+      "text": "I think in the beginning one thing was that was mentioned was that should be trendy user friendly and original."
+    },
+    {
+      "start": 1062.6,
+      "end": 1072.6,
+      "speaker": "Unknown",
+      "text": "So I think your point is relevant as far as the originality is concerned that we should provide some features that are quite unique to this."
+    },
+    {
+      "start": 1072.6,
+      "end": 1076.6,
+      "speaker": "Unknown",
+      "text": "Yeah, I was looking at the website and the other things that they've made."
+    },
+    {
+      "start": 1076.6,
+      "end": 1082.6,
+      "speaker": "Unknown",
+      "text": "And I like put down some inspirational words like that I got from looking at the pictures."
+    },
+    {
+      "start": 1082.6,
+      "end": 1092.6,
+      "speaker": "Unknown",
+      "text": "So the motto is we put the fashion in electronics and so it's something that is sleek and stylish but it's still functional."
+    },
+    {
+      "start": 1092.6,
+      "end": 1103.6,
+      "speaker": "Unknown",
+      "text": "So I'm kind of thinking like those phones that they have, the new generation ones where they don't actually have any buttons on them and stuff like that."
+    },
+    {
+      "start": 1103.6,
+      "end": 1107.6,
+      "speaker": "Unknown",
+      "text": "So it's something adding towards that so it's not overly."
+    },
+    {
+      "start": 1107.6,
+      "end": 1111.6,
+      "speaker": "Unknown",
+      "text": "I don't know what most of them do on my own account."
+    },
+    {
+      "start": 1111.6,
+      "end": 1113.6,
+      "speaker": "Unknown",
+      "text": "I think I have a midi midi midi."
+    },
+    {
+      "start": 1113.6,
+      "end": 1121.6,
+      "speaker": "Unknown",
+      "text": "So perhaps some sort of menu based thing on something that's a little less crowded than this."
+    },
+    {
+      "start": 1121.6,
+      "end": 1125.6,
+      "speaker": "Unknown",
+      "text": "I mean theoretically you can do all kinds of things with your TV."
+    },
+    {
+      "start": 1125.6,
+      "end": 1127.6,
+      "speaker": "Unknown",
+      "text": "But what do most people do? They turn it on."
+    },
+    {
+      "start": 1127.6,
+      "end": 1132.6,
+      "speaker": "Unknown",
+      "text": "They watch certain specified channels and then they turn it off again."
+    },
+    {
+      "start": 1132.6,
+      "end": 1136.6,
+      "speaker": "Unknown",
+      "text": "There is a lot of functionality in there that is not used 90% of the time."
+    },
+    {
+      "start": 1136.6,
+      "end": 1138.6,
+      "speaker": "Unknown",
+      "text": "Yeah, so it will be used 10% of the time."
+    },
+    {
+      "start": 1138.6,
+      "end": 1140.6,
+      "speaker": "Unknown",
+      "text": "There's no need to have buttons on it to do that."
+    },
+    {
+      "start": 1140.6,
+      "end": 1144.6,
+      "speaker": "Unknown",
+      "text": "No, maybe it could be one button for a menu or something that's used."
+    },
+    {
+      "start": 1144.6,
+      "end": 1146.6,
+      "speaker": "Unknown",
+      "text": "Yeah, really."
+    },
+    {
+      "start": 1146.6,
+      "end": 1150.6,
+      "speaker": "Unknown",
+      "text": "So if you're a kind of sad case that knows how your Macintol works, then that's fine."
+    },
+    {
+      "start": 1150.6,
+      "end": 1156.6,
+      "speaker": "Unknown",
+      "text": "And you can do it on the screen rather than everybody else having to have these buttons which is confusing."
+    },
+    {
+      "start": 1156.6,
+      "end": 1158.6,
+      "speaker": "Unknown",
+      "text": "Excellent."
+    },
+    {
+      "start": 1158.6,
+      "end": 1162.6,
+      "speaker": "Unknown",
+      "text": "Because if you look at the train, it's just very like..."
+    },
+    {
+      "start": 1162.6,
+      "end": 1166.6,
+      "speaker": "Unknown",
+      "text": "There's no extra bits on it, the train on the website."
+    },
+    {
+      "start": 1166.6,
+      "end": 1168.6,
+      "speaker": "Unknown",
+      "text": "I don't know if I haven't had that before."
+    },
+    {
+      "start": 1168.6,
+      "end": 1176.6,
+      "speaker": "Unknown",
+      "text": "But it is just like a long, like thing used to moving people, but it looks really pretty too."
+    },
+    {
+      "start": 1178.6,
+      "end": 1180.6,
+      "speaker": "Unknown",
+      "text": "Great."
+    },
+    {
+      "start": 1180.6,
+      "end": 1182.6,
+      "speaker": "Unknown",
+      "text": "Any other immediate thoughts?"
+    },
+    {
+      "start": 1182.6,
+      "end": 1186.6,
+      "speaker": "Unknown",
+      "text": "Just move before they move along."
+    },
+    {
+      "start": 1186.6,
+      "end": 1194.6,
+      "speaker": "Unknown",
+      "text": "We can aim for... I mean, we can think about all these little things, but we can aim for something that gives a high battery life."
+    },
+    {
+      "start": 1194.6,
+      "end": 1202.6,
+      "speaker": "Unknown",
+      "text": "Although I don't think that it's a huge problem for a motor controls and even a battery life every now and then you need to replace the batteries."
+    },
+    {
+      "start": 1202.6,
+      "end": 1204.6,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1204.6,
+      "end": 1220.6,
+      "speaker": "Unknown",
+      "text": "Even though it has to be original, we shouldn't go too far away from the usual ones because otherwise the new users will just have a lot of problems with learning."
+    },
+    {
+      "start": 1220.6,
+      "end": 1222.6,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1222.6,
+      "end": 1226.6,
+      "speaker": "Unknown",
+      "text": "So it should fit in as well."
+    },
+    {
+      "start": 1226.6,
+      "end": 1228.6,
+      "speaker": "Unknown",
+      "text": "It's like a fancy whip."
+    },
+    {
+      "start": 1228.6,
+      "end": 1236.6,
+      "speaker": "Unknown",
+      "text": "But you can't access because you have no idea how to get in, but the design is not very great."
+    },
+    {
+      "start": 1236.6,
+      "end": 1242.6,
+      "speaker": "Unknown",
+      "text": "Okay, so we need to wrap it up now so that we can go and get on with some of this."
+    },
+    {
+      "start": 1242.6,
+      "end": 1246.6,
+      "speaker": "Unknown",
+      "text": "We've got another meeting in 30 minutes."
+    },
+    {
+      "start": 1246.6,
+      "end": 1252.6,
+      "speaker": "Unknown",
+      "text": "So you'll be getting specific instructions once you go back to your workspace."
+    },
+    {
+      "start": 1252.6,
+      "end": 1258.6,
+      "speaker": "Unknown",
+      "text": "You're looking at the working design."
+    },
+    {
+      "start": 1258.6,
+      "end": 1262.6,
+      "speaker": "Unknown",
+      "text": "You're looking at the technical functions design."
+    },
+    {
+      "start": 1262.6,
+      "end": 1268.6,
+      "speaker": "Unknown",
+      "text": "And for your user requirements, specification, like I said at the start."
+    },
+    {
+      "start": 1268.6,
+      "end": 1270.6,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1270.6,
+      "end": 1272.6,
+      "speaker": "Unknown",
+      "text": "Okay, thanks for that."
+    },
+    {
+      "start": 1272.6,
+      "end": 1274.6,
+      "speaker": "Unknown",
+      "text": "Thank you."
+    },
+    {
+      "start": 1274.6,
+      "end": 1276.6,
+      "speaker": "Unknown",
+      "text": "I'll see you in half an hour."
+    },
+    {
+      "start": 1276.6,
+      "end": 1278.6,
+      "speaker": "Unknown",
+      "text": "See you."
+    },
+    {
+      "start": 1278.6,
+      "end": 1280.6,
+      "speaker": "Unknown",
+      "text": "Carry the laptops back again."
+    },
+    {
+      "start": 1280.6,
+      "end": 1282.6,
+      "speaker": "Unknown",
+      "text": "Do we need to unplug things?"
+    },
+    {
+      "start": 1282.6,
+      "end": 1284.6,
+      "speaker": "Unknown",
+      "text": "Probably."
+    }
+  ],
+  "action_items": [],
+  "num_speakers": 4
+}

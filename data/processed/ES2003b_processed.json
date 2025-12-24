@@ -1,0 +1,3005 @@
+{
+  "meeting_id": "ES2003b",
+  "audio_path": "data\\raw\\ES2003b\\ES2003b.wav",
+  "whisper_transcript": " just put it on the desk, all I see is desktop. No, on the desktop you should find that there's a project documents link. Well, actually just there. Project documents, yeah. Yeah, that's it. If you dump it in there. What's a username? A username. What's a username and password? Sorry. Oh, okay. There we go. Excellent. Right. Hopefully that's ready to go. So, functional design meeting. We'll have to flesh out some of the stuff. We'll start with the minutes of the last meeting. Not a lot, thankfully, to say. Introduce themselves. Discuss the possibility of a macro facility. Interact them to TV a bit more. Mentioning of barcode. Joystick for user manipulation. And ergonomics of the remote control as well. It's come to my attention the following. Teletext has come out dated due to the popular app. Popular app TV internet. Remote control should only be used for the TV due for a time to market and possibly also cost issues. Also key is the corporate image should stay recognizable. Your color and slogan, of course, is down at the bottom there. Now, just to say quickly, I would have thought that only being used for the television, the macro facility may now not be required. Or its functionality would have been of limited use to the point in my opinion anyway that it might not be worth pursuing. If anybody disagrees, we can definitely say so. And hopefully we'll just crack on and we'll get everyone going. I'd like to, if it's possible, hear from our marketing expert first to help us gain an idea of where we're going to go. So I'll just load up here presentation from here if you want. Would you like to start from here? Here's the... Um, try second one maybe. Try it? Yeah, I'll say it. Yeah, okay. Oh, put up with it in my last name, I guess not. But if you want me to just cycle through it for you or... Oh, yeah, that would be fine. Okay, functional requirement by me, Ebeneza. Okay. Okay, so we did some research. We asked 100 people their opinions on remote controls. We asked some open-ended questions. Just what are your opinions on the remote control? Got a lot of responses. And we asked some very specific questions and we got a lot of good feedback. Please bear in mind this is only 100 people. So even when the groups are divided into 15 to 25, 25 to 35, there's only maybe 10 people, 15 people in each group. Okay. So we got some of the best stuff we got. Remotes are often lost. I often lose my remote control to back at the couch, some place. And even if it's not lost permanently, it takes me a few minutes to find it. Most buttons are not used anymore. Like you said, tele-tex is outdated now. I remember trying to load a DVD player recently. And there were so many buttons. It took me, I don't know, maybe 10 minutes to go through each button because you have to press the shift button to access the yellow buttons. You know, there's just a lot of stuff that no one really uses. And if they do not very often, it takes too long to master the remote control. I've seen some remote controls that are big. So the buttons, you have to hold down more than one key at one time to do something. They're just not great to use. We just got a lot of bad complaints about remote controls. People do not like remote controls. Some of the good stuff we got. Between the age of 15 and 25, most people will be willing to pay extra for voice recognition software. I don't get excited, I've got more to say on that. Most people will be willing to pay for that. Most people want remote controls to be pretty. They want it to be fancy. They want it to be different. Everybody has a white remote control with black buttons and a red button and a green button. Not everybody wants that. Finally, my opinion. The voice recognition thing is cool. And voice recognition, the software, open source software, exists already. It's a bit sketchy at sometimes. But we're going to get good, always accurate results. But for a very fixed number of words, how many different words can you have for a remote control up, down, left, right, channel five, channel seven? How many, you can't have that many words for a fixed vocabulary. It works quite well. I'm pretty sure people will buy it. But after a while, people may want to return it. Because if you have to say, I mean, most people use a remote control for switching to channels. And they say they do that about 98% of your time using the remote control 98% of the time for changing channels. And that's for flickering through channels. So if you have to say, if you have to do that, what would the time, then people might get a bit fed up with that and they may return it. However, because the voice recognition software exists already, there's no need to spend money on research and development. But this doesn't mean the need for microphones in the remote control, which is an unusual feature in my opinion. But if we do have the voice recognition thing, there's a lot of stuff that you can get rid of. See, you get the two options. Even if you have voice recognition by itself, which I think is a bit impractical for like nighttime, if you want to be watching television, you might be quiet. Or I don't know, you have a visitor come round and the remote is only trained for you. It's a bit impractical to have just voice recognition by itself. So you can have voice recognition and the regular remote. But imagine you got rid of the regular remote part. Then you can design the remote to look any way you want it to look, because there are no restrictions on physical size or shape. It could be as fancy as you want it to be. It could be like a lollipop, something like that, something weird like that. As long as the voice recognition stuff works, that's fine. So we have the free birds, we have the design bit, we have the fancy bit, right? The voice recognition is fancy, it's cool, it's different, it's radical. And then we have an extra bit, I don't remember. So I'm pretty sure people will buy the remote, but is it practical to have a voice recognition system in a remote control? I think it's a big question. What people will be willing to wait for the period that it will take to train the remote? Because I think it will, the remote will get better over time with the same user, but for the first week or the first two weeks, are you willing to wait? Are you willing to have a bad remote control? And what if you have visitors come around? They stay the night, they want to use the TV. They can't use the remote because they speak differently to you. How do you account for regional accents and stuff like that? Will people return the remote control? I think a lot of young people will buy the remote control if they have the money. So do our audience have the money? But will they return it after a while? Because it's not as fast as pressing the button, it's not as practical. So do you think we should consider, I think it's cool? He could speak up for that, yeah? I'm sorry? If he could, he'd be up for that. Sure, I'm about to end. I think it's cool, but they definitely some considerations. Excellent, right? Here from the user interface designer, I think, might be an idea. Okay. You've got your presentation now. Is it on the... Yeah, actually, it's in the photo, yeah. Is it on the information? There was a... Whoops. Right here. Technical functions. Yeah, I started making stuff up. I feel like we're at Mimos. Okay. Okay, this is a brief run through the technical functions of the remote. The presentation is already slightly obsolete because I had in mind something that would be being able to control multiple devices, but there's still stuff of relevance. Okay. Press on. Yeah, I've looked at a couple of other remote control models just for an idea of basic design principles. And it wasn't really satisfied by what I saw I have to say. So this is more of a springboard for how these could be improved on. Basically, the job of the device is to send commands to an appliance, in this case, this television set, to say you're getting off your backside. And there's two main trends in the design practice on the one hand. And this particularly relates to sort of earliest models where it was, you know, so many buttons on it, so about the size of the television set. And every possible function that the device has, the remote control controls, and most of these functions are not going to be used, it creates a rather user unfriendly interface. And in the end, there's a user-focused approach that pairs things down to just what is most likely to get used. And of course, there is a certain amount of loss of function here obviously, but mostly that's relatively peripheral functions. And so you go for something that's fairly intuitive to use. And for the most part, for TV remote, that would be channel control and volume. And if you are one can cooperate to control a DVD or BC Apple, into that, and there's a play pass stop, rewind, fast-forward, card, so far. My only use that we should definitely be going for a user-focused design. But I think the problem with a lot of the user-focused designs that are about is that they make assumptions and advance about what a given user is going to want to do most. So something that's more programmable, perhaps has the full range of functions available to it, but you can then specify yourself what you're most likely to want. So those are the enemy accessible through fairly minimal number of controls. I like having this idea, including a joystick in that, and possibly a fairly minimal number of function buttons. You then have some sort of basic display on it, so if you're... But it changes in different modes for the device, it'll tell you just exactly what each direction of the joystick is going to do. What each function button is going to do. This is actually, I started taking inspiration of games controllers, the PlayStation controller, where you have four basic function buttons. They're just marked with distinctive geometrical shapes, and then dependent on what you're doing with it, what games. Those functions are further specified, so it's taken, taken away from that. Okay. Right. If we could hear from our industrial engineer. I know. I'm still working on some vanguards. I'm not going to save on... Where do I have to save? If you look in the desktop, you'll find that there's a link to the project folder, or project documents. If you save it in there, we can open it up from here. And put it on there, so... Are you finding it okay? Or are you just actually closing it there, I don't know where I saved it. Or like if you go to one, whichever one you want, it does it there. And just say that. Okay. Right. I'm responsible for working design. This is basically the inside going on of the remote control. So you have the energy source. If you have the user interface, this is what I've seen. The sender will push the button, the chip will respond. And then the digital signal sent to the TV. So if you go to the next slide, you'll see what do we need on the user interface. Do we need many buttons? Or do we need many light bulbs that could be easier to realize which appliances are on. Or not. Or without taking too much power. We need more components in there to split the power. The joystick is another thing if we're going to add that. There'll be more components to deal with that. So we need to... I don't know exactly what... It's a design of the layout of the electronic design. But obviously there'll be more details once we decide what we'll put on the user interface. Okay. So that'll be decided, I guess. In the next slide. If you go to the next slide, then, I just used the... I was just putting it together at the end there. Don't worry about it, I told you. So you have the energy source. Obviously connected to the chip. And the user interface obviously contains everything. If the switch turns it on, interrupt bulb will contact the TV and have whatever device or DVD player. The bulb will turn on, say it's on. So do we need, on the control, different buttons to decide our different light bulbs. It'll be easier. I don't know what we should decide on that. Okay. Oh, sorry. I'm interrupting the audience. No, it's fidgety. Yeah. Okay. We can probably skip that. So we've had some stuff put forward. Along with the new user requirements. We've had a lot of input, I'd say so far. I hear what the marketing expert saying about voice-activated control. However, I've got a couple of worries about that. The power required and the ability to cost. It seems like for an embedded system, this could cause this issues. For example, you see that there's fairly robust services on computers via voice, IBM due, drag and dictate. But these require a lot of memory and usually state quite advanced processor requirements. Voice activation could be an interesting idea. But I think that our industrial designer would probably, upon some research, say that it's maybe not feasible. That's just my view right now. However, the idea of a joystick and then maybe an LCD, which has been kind of put forward so far. It's almost like having a small TV, not TV, but if you can control almost all of the functionality from this play. I don't know how much power now, CD, it would take. But it might be quite low. I see the under-emouth just telling you what's on. But literally, if you can imagine the display maybe slightly larger than Bose on a mobile phone. Something where you can read a fair amount of information, traverse maybe quite a few menus. If we maybe use the mobile phones as a good example, they usually incorporate the keypad. And then every other functionality is usually associated inside of the traversing around. That could be one possibility. And then we could have like, say, the common buttons, as you say, volume control, changing channels. So I think the remote, the default functions for the joystick could be up and down for volume-lessing-life channels. Do you think that people who have got mixed up, like, to be looking at this screen, and not screen? And I'm trying to get everything working, would it be the confusing? I think probably for the first couple of hours of using it. And the muscle memory is a wonderful thing. I think that size of display was about what I had in mind. I would say probably you would probably be required to. Most of the mobile phones display you see these days. Color books should probably kind of stick to black and white. It's simply to keep the unit cast down. Color could be a subsequent development, cost a bit of extra money. But once everyone's got the first, you know, colors out the last three days. That does nothing extra. That would be my feeling as well. I think we could possibly create quite a useful user interface. Sorry, go for it. I did a remote with a menu and the joystick. I think if I was in a habit of buying remote controls, then I would want one. But I think we don't have a specific audience. Like, what does our target audience want me to show? Me, shall we try to mark in corner? You know what I'm saying? For whom is this intended? Everybody? We aimed at most people who've used the mobile. And that might be just another way of saying trying to target most people. If we were to follow that avenue, we might be, you know, we're kind of almost relying on their experience with the mobile phone, I suppose. But that does cover a very large section of the people out there. I mean, I imagine as well that do you actually LCD and maybe to a certain extent the joystick as well? Would be for the additional functionality, which maybe doesn't get used as often. Maybe it makes it easy for them to figure out how to change the channels as in the frequencies and such for reprogramming it. And you can still have the main buttons that allow people to turn the machine on and off. Up and down, it depends. I mean, maybe we have the joystick as a separate one for the other functions. And there's just a small number of, as you were saying, buttons have already been defined. So like we go for the nice standard up and down for an volume control. So that literally anybody can come along, pick up the remote and still know what to do. And they can completely ignore most of the functionality, which would be for, say, the actual owner of the TV end who would normally use it in it. I don't know. The thing I like about the joystick is that you then basically put it, I mean, for TV remote alone, you could put, I mean, like I said, the main thing people do at the TV alone is the volume of the channel. You can pack all that onto a single control. But then obviously, if you want to access further functions, you then get sort of menu navigation. I mean, with things like tuning in channels, adjusting brightness and fiddly things that no one would evolve with. Most TVs these days actually have menus anyway. So this would be a fairly rational way of integrating the remote with the device is controlling. I don't have to worry about a market. If we are, I mean, most of the replacement remote market is sort of remote control rationalization. You've got 20 different devices. You want one that will do the job of all of them. If all you're replacing is one of the however many of what you have in your living room, you still need separate remote for everything else. Well, this is a requirement that we have to stick to on a three. This isn't one that I just arbitrarily decided on. So this is one of the solid ones that has to be evaded for now. So I can understand your point and I would agree with you, but this is our design spec for now. Great to say. Does that include access to say interactive functions on digital or cable? Yeah. I would say so yes because then we have to be able to control the remote boxes and that is a separate unit. I think that I would say that the design spec we've been laid with is for the television only for now. And until we hear otherwise we should go with just that. Okay, so we'll see what the other is. Maybe we'll hear differently. So the joystick is just for differentness. The ease of manipulation of certain functions. Maybe then our market should be TV manufacturers from the public. So it's going to be an impassable supply with. There is that possibility, yes. However, I don't know exactly where we will be going with that, but I might not even be the avenue for marketing it because that might be sales. We are not in this meeting. The way I figure 12.5 euros per unit. We have to sell at least like 3 million and like that. Not to account for the money we waste the remote that no one buys. Like if we made a perfect, if we made a very remote we made someone board it. We have to sell a lot of remote controls. Is this going to be enough to sell? Well, something else that you brought up was the ability to lose a remote which, as you said, you've done that. We've probably all done. I don't know if it's a gimmick or not, but if any of you have ever seen those odd little key rings where if you whistle, it will beep and you tell you where it is. I had one of those in my brother, my dad could have beat me up because it went off all the time accidentally. Well, the other option, of course, is that the grabbing one. I was going to say clapping digital telephones. For example, one unit has, of course you have to have that base unit somewhere where there's a button, but maybe it's a button that you attach to the TV. It's very relevant. When you press that, it would beep to give its location away on the remote unit. That could be something that could be separated a bit. That way, because we're attaching what would be a small button to the TV, again, say what would be a small transmitter, watch battery type scenario, I'd say. Or something that if it was problems enough, you could actually even just, I don't know, power and elsewhere. That might be something that we could look into. Yeah, it's putting a lot on your shoulders there. I mean, that could be something that separates us a bit from marketing as well. So, to go on from here, we have to decide exactly what we're going to do with the remote. Before we leave this meeting and be best to save, this is what we're going to, this is the design we're going to try and get. This is how we're going to make ourselves look unique. Do we go for maybe a remote control, sorry, we're going to go for remote control obviously. Do we go for a small joystick that would operate, say, changing channels up and down, and then, what, another button that would save it, it's now being used and maneuvered around the LCD. Yeah. I always think, Valium should, Valium be important of the joystick, do you think? We could use CV left and right for changing channels and the up and down for Valium. Yeah, but we have a frequency of how what people use a remote control for most. Okay. Power is used like once per hour. Channel selection is used 168 per hour. That's by far the biggest one. And then teletext is stored here. That's 14. Volume, go. And volume selection. Volume selection. Yeah. The teletext we're gambling with, we're going to say, no, it's dead. Okay. Wave the door, though. Yeah. So we, well, sorry, we could maybe even go as far as saying power button, small joystick, LCD, and then what, maybe is it one more button to save it. You're using the menu system and the possibility of pushing down on the joystick to say, okay. So we're having very, very few buttons involved. So navigation around a menu for most things. And so I would say two function buttons, they were now using the menus button and an okay button. I mean, so something I found with joystick on the, the joysticks on mobile phones is that a lot of the time the device mistakes you tried to move it in one direction or the other pushing down for, okay. Okay. And that's really irritating. The other design constraint I think we should bear in mind is that people are, you know, very used to using a remote control one handedly. So we need to make sure that even with the joystick, you know, something that can just sit comfortably in the palm of the hand and have the joystick just control by some. Okay. So, I'd say that sounds like a rough idea. Do we incorporate the idea of trying to locate the remote control again via a beeping noise? Yeah. I think because it's so small it might be, and I mean, if we only have like two of the buttons, it might be essential to have to have it. To locate it again. Yeah. So that would require a transmitter, maybe attached to the TV just so they says, find me. And what basically a small microphone on the actual unit can maybe hide it in the case. The light bulb as well, no. Sorry? So small speaker, you know. Speaker. Speaker, sorry, yeah. And a light bulb, no. To flash, no. Now you'd see it anyway. We might be better with the sound possibly. Those little key rings have both. The true fact, considering the cost of an LED, you could just incorporate it anyway. Yeah. The LEDs can be surprisingly bright now. Yeah. One's particular plus that's a nice design. Yeah. So by the sense that what we're suggesting so far, your design, the user interface is still quite open. You could go for quite an interest in design because we're only going to have a very few keep. And you've got, you know, a small LCD joystick. I think it leaves you open to a potential wide range of shapes, something that can make it stand out slightly. If you could look into what we suggest to so far, the feasibility of a small transmitter and such. Maybe if an LCD screen requires too much power or such. Evan user. Mark and I can you expect. Well, I can give you the frequency. What people, what options people use most often, I guess that's going to be important in defining the software side of the interface. Right. You want the stuff that are more. If you could maybe as well see what people think about the idea of this minimalist approach that we've taken where of a joystick to control the very basic functions. And then the idea of manipulating it like you would a mobile. Okay. I don't know how easy that will be within the timeframe, but could be something we could maybe look into. Sure. Okay. Any last comments anybody would like to put forward anything that they think has been missed out. A bit of a wide open questionnaire of course. Feel free to email me if you think that we've screwed something up and want to get it rectified as soon as possible. Yeah. So I should just look at the speaker at the speaker and LED. Speaker and LED for locating. Transmitter. Transmitter. What when we thought about that. If we do end up trying to market this to television manufacturers, then the. And the transmitter could actually be built into the television. First, getting external power source. Yeah. That's what it's like. And something that we can. Can easily be adopted at the last minute as well. Yeah. The electronics can be either placed externally or internally. Biggest or different. The final product of the actual remote control. So that's good. Maybe gives us a new potential market. Okay. I mean, if we get a major television manufacturer to say, oh yeah, we'll have that save us the bother. Then that's vast amounts of sales. Quite, quite. Oh, one thing we've almost not talked about at all. My apologies for that user interface. We also need to maybe get the slogan in here. It's I'm pointing at my laptop. What the God. Real reaction. And such. So. So as. Yeah, so we put the fashion electronics. My apologies. No, it could well be. I've probably missed that. I think that's almost the last minute thing we can just incorporate into the actual plastic on top. So I'm not too concerned that we haven't gone into depth about that. But it might be something you can consider when you're thinking about shapes. The fact we might like to put a slogan on and. Possibly two hours to signify the company. Rather than really action. I thought the double arc of perhaps be the end. Sounds good. And I'd say for that. So for now. Okay.",
+  "aligned_transcript": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "speaker": "SPEAKER_02",
+      "text": "just put it on the desk, all I see is desktop."
+    },
+    {
+      "start": 7.0,
+      "end": 15.0,
+      "speaker": "SPEAKER_02",
+      "text": "No, on the desktop you should find that there's a project documents link."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "speaker": "SPEAKER_00",
+      "text": "Well, actually just there."
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "speaker": "SPEAKER_00",
+      "text": "Project documents, yeah."
+    },
+    {
+      "start": 18.0,
+      "end": 19.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, that's it."
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "speaker": "SPEAKER_00",
+      "text": "If you dump it in there."
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "speaker": "SPEAKER_00",
+      "text": "What's a username?"
+    },
+    {
+      "start": 21.0,
+      "end": 22.0,
+      "speaker": "SPEAKER_00",
+      "text": "A username."
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "speaker": "SPEAKER_00",
+      "text": "What's a username and password?"
+    },
+    {
+      "start": 30.0,
+      "end": 31.0,
+      "speaker": "SPEAKER_02",
+      "text": "Sorry."
+    },
+    {
+      "start": 31.0,
+      "end": 40.0,
+      "speaker": "SPEAKER_02",
+      "text": "Oh, okay."
+    },
+    {
+      "start": 40.0,
+      "end": 42.0,
+      "speaker": "SPEAKER_02",
+      "text": "There we go."
+    },
+    {
+      "start": 42.0,
+      "end": 43.0,
+      "speaker": "SPEAKER_02",
+      "text": "Excellent."
+    },
+    {
+      "start": 43.0,
+      "end": 44.0,
+      "speaker": "SPEAKER_02",
+      "text": "Right."
+    },
+    {
+      "start": 44.0,
+      "end": 48.0,
+      "speaker": "SPEAKER_02",
+      "text": "Hopefully that's ready to go."
+    },
+    {
+      "start": 48.0,
+      "end": 51.0,
+      "speaker": "SPEAKER_02",
+      "text": "So, functional design meeting."
+    },
+    {
+      "start": 51.0,
+      "end": 56.0,
+      "speaker": "SPEAKER_02",
+      "text": "We'll have to flesh out some of the stuff."
+    },
+    {
+      "start": 57.0,
+      "end": 59.0,
+      "speaker": "SPEAKER_02",
+      "text": "We'll start with the minutes of the last meeting."
+    },
+    {
+      "start": 59.0,
+      "end": 61.0,
+      "speaker": "SPEAKER_02",
+      "text": "Not a lot, thankfully, to say."
+    },
+    {
+      "start": 61.0,
+      "end": 63.0,
+      "speaker": "SPEAKER_02",
+      "text": "Introduce themselves."
+    },
+    {
+      "start": 63.0,
+      "end": 66.0,
+      "speaker": "SPEAKER_02",
+      "text": "Discuss the possibility of a macro facility."
+    },
+    {
+      "start": 66.0,
+      "end": 69.0,
+      "speaker": "SPEAKER_02",
+      "text": "Interact them to TV a bit more."
+    },
+    {
+      "start": 69.0,
+      "end": 70.0,
+      "speaker": "SPEAKER_02",
+      "text": "Mentioning of barcode."
+    },
+    {
+      "start": 70.0,
+      "end": 73.0,
+      "speaker": "SPEAKER_02",
+      "text": "Joystick for user manipulation."
+    },
+    {
+      "start": 73.0,
+      "end": 80.0,
+      "speaker": "SPEAKER_02",
+      "text": "And ergonomics of the remote control as well."
+    },
+    {
+      "start": 80.0,
+      "end": 83.0,
+      "speaker": "SPEAKER_02",
+      "text": "It's come to my attention the following."
+    },
+    {
+      "start": 83.0,
+      "end": 86.0,
+      "speaker": "SPEAKER_02",
+      "text": "Teletext has come out dated due to the popular app."
+    },
+    {
+      "start": 86.0,
+      "end": 88.0,
+      "speaker": "SPEAKER_02",
+      "text": "Popular app TV internet."
+    },
+    {
+      "start": 88.0,
+      "end": 97.0,
+      "speaker": "SPEAKER_02",
+      "text": "Remote control should only be used for the TV due for a time to market and possibly also cost issues."
+    },
+    {
+      "start": 97.0,
+      "end": 103.0,
+      "speaker": "SPEAKER_02",
+      "text": "Also key is the corporate image should stay recognizable."
+    },
+    {
+      "start": 103.0,
+      "end": 108.0,
+      "speaker": "SPEAKER_02",
+      "text": "Your color and slogan, of course, is down at the bottom there."
+    },
+    {
+      "start": 108.0,
+      "end": 116.0,
+      "speaker": "SPEAKER_02",
+      "text": "Now, just to say quickly, I would have thought that only being used for the television,"
+    },
+    {
+      "start": 116.0,
+      "end": 122.0,
+      "speaker": "SPEAKER_00",
+      "text": "the macro facility may now not be required."
+    },
+    {
+      "start": 122.0,
+      "end": 131.0,
+      "speaker": "SPEAKER_02",
+      "text": "Or its functionality would have been of limited use to the point in my opinion anyway that it might not be worth pursuing."
+    },
+    {
+      "start": 131.0,
+      "end": 137.0,
+      "speaker": "SPEAKER_01",
+      "text": "If anybody disagrees, we can definitely say so."
+    },
+    {
+      "start": 137.0,
+      "end": 140.0,
+      "speaker": "SPEAKER_01",
+      "text": "And hopefully we'll just crack on and we'll get everyone going."
+    },
+    {
+      "start": 140.0,
+      "end": 147.0,
+      "speaker": "SPEAKER_01",
+      "text": "I'd like to, if it's possible, hear from our marketing expert first to help us gain an idea of where we're going to go."
+    },
+    {
+      "start": 147.0,
+      "end": 154.0,
+      "speaker": "SPEAKER_01",
+      "text": "So I'll just load up here presentation from here if you want."
+    },
+    {
+      "start": 154.0,
+      "end": 163.0,
+      "speaker": "SPEAKER_01",
+      "text": "Would you like to start from here?"
+    },
+    {
+      "start": 163.0,
+      "end": 166.0,
+      "speaker": "SPEAKER_01",
+      "text": "Here's the..."
+    },
+    {
+      "start": 166.0,
+      "end": 171.0,
+      "speaker": "SPEAKER_01",
+      "text": "Um, try second one maybe."
+    },
+    {
+      "start": 174.0,
+      "end": 176.0,
+      "speaker": "SPEAKER_01",
+      "text": "Try it?"
+    },
+    {
+      "start": 176.0,
+      "end": 177.0,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, I'll say it."
+    },
+    {
+      "start": 177.0,
+      "end": 178.0,
+      "speaker": "SPEAKER_01",
+      "text": "Yeah, okay."
+    },
+    {
+      "start": 178.0,
+      "end": 181.0,
+      "speaker": "SPEAKER_01",
+      "text": "Oh, put up with it in my last name, I guess not."
+    },
+    {
+      "start": 181.0,
+      "end": 186.0,
+      "speaker": "SPEAKER_01",
+      "text": "But if you want me to just cycle through it for you or..."
+    },
+    {
+      "start": 186.0,
+      "end": 188.0,
+      "speaker": "SPEAKER_01",
+      "text": "Oh, yeah, that would be fine."
+    },
+    {
+      "start": 188.0,
+      "end": 193.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay, functional requirement by me, Ebeneza."
+    },
+    {
+      "start": 193.0,
+      "end": 194.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 194.0,
+      "end": 197.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay, so we did some research."
+    },
+    {
+      "start": 197.0,
+      "end": 201.0,
+      "speaker": "SPEAKER_01",
+      "text": "We asked 100 people their opinions on remote controls."
+    },
+    {
+      "start": 201.0,
+      "end": 204.0,
+      "speaker": "SPEAKER_01",
+      "text": "We asked some open-ended questions."
+    },
+    {
+      "start": 204.0,
+      "end": 208.0,
+      "speaker": "SPEAKER_01",
+      "text": "Just what are your opinions on the remote control?"
+    },
+    {
+      "start": 208.0,
+      "end": 209.0,
+      "speaker": "SPEAKER_01",
+      "text": "Got a lot of responses."
+    },
+    {
+      "start": 209.0,
+      "end": 213.0,
+      "speaker": "SPEAKER_01",
+      "text": "And we asked some very specific questions and we got a lot of good feedback."
+    },
+    {
+      "start": 213.0,
+      "end": 216.0,
+      "speaker": "SPEAKER_01",
+      "text": "Please bear in mind this is only 100 people."
+    },
+    {
+      "start": 216.0,
+      "end": 222.0,
+      "speaker": "SPEAKER_01",
+      "text": "So even when the groups are divided into 15 to 25, 25 to 35,"
+    },
+    {
+      "start": 222.0,
+      "end": 227.0,
+      "speaker": "SPEAKER_01",
+      "text": "there's only maybe 10 people, 15 people in each group."
+    },
+    {
+      "start": 227.0,
+      "end": 229.0,
+      "speaker": "SPEAKER_01",
+      "text": "Okay."
+    },
+    {
+      "start": 229.0,
+      "end": 232.0,
+      "speaker": "SPEAKER_01",
+      "text": "So we got some of the best stuff we got."
+    },
+    {
+      "start": 232.0,
+      "end": 234.0,
+      "speaker": "SPEAKER_01",
+      "text": "Remotes are often lost."
+    },
+    {
+      "start": 234.0,
+      "end": 238.0,
+      "speaker": "SPEAKER_01",
+      "text": "I often lose my remote control to back at the couch, some place."
+    },
+    {
+      "start": 238.0,
+      "end": 243.0,
+      "speaker": "SPEAKER_01",
+      "text": "And even if it's not lost permanently, it takes me a few minutes to find it."
+    },
+    {
+      "start": 243.0,
+      "end": 245.0,
+      "speaker": "SPEAKER_01",
+      "text": "Most buttons are not used anymore."
+    },
+    {
+      "start": 245.0,
+      "end": 248.0,
+      "speaker": "SPEAKER_01",
+      "text": "Like you said, tele-tex is outdated now."
+    },
+    {
+      "start": 248.0,
+      "end": 252.0,
+      "speaker": "SPEAKER_01",
+      "text": "I remember trying to load a DVD player recently."
+    },
+    {
+      "start": 252.0,
+      "end": 254.0,
+      "speaker": "SPEAKER_01",
+      "text": "And there were so many buttons."
+    },
+    {
+      "start": 254.0,
+      "end": 257.0,
+      "speaker": "SPEAKER_01",
+      "text": "It took me, I don't know, maybe 10 minutes to go through each button"
+    },
+    {
+      "start": 257.0,
+      "end": 261.0,
+      "speaker": "SPEAKER_01",
+      "text": "because you have to press the shift button to access the yellow buttons."
+    },
+    {
+      "start": 261.0,
+      "end": 264.0,
+      "speaker": "SPEAKER_01",
+      "text": "You know, there's just a lot of stuff that no one really uses."
+    },
+    {
+      "start": 264.0,
+      "end": 267.0,
+      "speaker": "SPEAKER_01",
+      "text": "And if they do not very often,"
+    },
+    {
+      "start": 267.0,
+      "end": 269.0,
+      "speaker": "SPEAKER_01",
+      "text": "it takes too long to master the remote control."
+    },
+    {
+      "start": 269.0,
+      "end": 272.0,
+      "speaker": "SPEAKER_01",
+      "text": "I've seen some remote controls that are big."
+    },
+    {
+      "start": 272.0,
+      "end": 277.0,
+      "speaker": "SPEAKER_01",
+      "text": "So the buttons, you have to hold down more than one key at one time to do something."
+    },
+    {
+      "start": 277.0,
+      "end": 279.0,
+      "speaker": "SPEAKER_01",
+      "text": "They're just not great to use."
+    },
+    {
+      "start": 279.0,
+      "end": 282.0,
+      "speaker": "SPEAKER_01",
+      "text": "We just got a lot of bad complaints about remote controls."
+    },
+    {
+      "start": 282.0,
+      "end": 284.0,
+      "speaker": "SPEAKER_01",
+      "text": "People do not like remote controls."
+    },
+    {
+      "start": 284.0,
+      "end": 286.0,
+      "speaker": "SPEAKER_01",
+      "text": "Some of the good stuff we got."
+    },
+    {
+      "start": 286.0,
+      "end": 289.0,
+      "speaker": "SPEAKER_01",
+      "text": "Between the age of 15 and 25,"
+    },
+    {
+      "start": 289.0,
+      "end": 294.0,
+      "speaker": "SPEAKER_01",
+      "text": "most people will be willing to pay extra for voice recognition software."
+    },
+    {
+      "start": 294.0,
+      "end": 297.0,
+      "speaker": "SPEAKER_01",
+      "text": "I don't get excited, I've got more to say on that."
+    },
+    {
+      "start": 297.0,
+      "end": 300.0,
+      "speaker": "SPEAKER_01",
+      "text": "Most people will be willing to pay for that."
+    },
+    {
+      "start": 300.0,
+      "end": 303.0,
+      "speaker": "SPEAKER_01",
+      "text": "Most people want remote controls to be pretty."
+    },
+    {
+      "start": 303.0,
+      "end": 305.0,
+      "speaker": "SPEAKER_01",
+      "text": "They want it to be fancy."
+    },
+    {
+      "start": 305.0,
+      "end": 307.0,
+      "speaker": "SPEAKER_01",
+      "text": "They want it to be different."
+    },
+    {
+      "start": 307.0,
+      "end": 312.0,
+      "speaker": "SPEAKER_01",
+      "text": "Everybody has a white remote control with black buttons and a red button and a green button."
+    },
+    {
+      "start": 312.0,
+      "end": 315.0,
+      "speaker": "SPEAKER_01",
+      "text": "Not everybody wants that."
+    },
+    {
+      "start": 315.0,
+      "end": 318.0,
+      "speaker": "SPEAKER_01",
+      "text": "Finally, my opinion."
+    },
+    {
+      "start": 318.0,
+      "end": 321.0,
+      "speaker": "SPEAKER_01",
+      "text": "The voice recognition thing is cool."
+    },
+    {
+      "start": 321.0,
+      "end": 325.0,
+      "speaker": "SPEAKER_01",
+      "text": "And voice recognition, the software, open source software, exists already."
+    },
+    {
+      "start": 325.0,
+      "end": 328.0,
+      "speaker": "SPEAKER_01",
+      "text": "It's a bit sketchy at sometimes."
+    },
+    {
+      "start": 328.0,
+      "end": 331.0,
+      "speaker": "SPEAKER_01",
+      "text": "But we're going to get good, always accurate results."
+    },
+    {
+      "start": 331.0,
+      "end": 334.0,
+      "speaker": "SPEAKER_01",
+      "text": "But for a very fixed number of words,"
+    },
+    {
+      "start": 334.0,
+      "end": 341.0,
+      "speaker": "SPEAKER_01",
+      "text": "how many different words can you have for a remote control up, down, left, right, channel five, channel seven?"
+    },
+    {
+      "start": 341.0,
+      "end": 344.0,
+      "speaker": "SPEAKER_01",
+      "text": "How many, you can't have that many words for a fixed vocabulary."
+    },
+    {
+      "start": 344.0,
+      "end": 346.0,
+      "speaker": "SPEAKER_01",
+      "text": "It works quite well."
+    },
+    {
+      "start": 346.0,
+      "end": 348.0,
+      "speaker": "SPEAKER_01",
+      "text": "I'm pretty sure people will buy it."
+    },
+    {
+      "start": 348.0,
+      "end": 351.0,
+      "speaker": "SPEAKER_01",
+      "text": "But after a while, people may want to return it."
+    },
+    {
+      "start": 351.0,
+      "end": 354.0,
+      "speaker": "SPEAKER_01",
+      "text": "Because if you have to say,"
+    },
+    {
+      "start": 354.0,
+      "end": 357.0,
+      "speaker": "SPEAKER_01",
+      "text": "I mean, most people use a remote control for switching to channels."
+    },
+    {
+      "start": 357.0,
+      "end": 362.0,
+      "speaker": "SPEAKER_01",
+      "text": "And they say they do that about 98% of your time using the remote control 98% of the time for changing channels."
+    },
+    {
+      "start": 362.0,
+      "end": 364.0,
+      "speaker": "SPEAKER_01",
+      "text": "And that's for flickering through channels."
+    },
+    {
+      "start": 364.0,
+      "end": 368.0,
+      "speaker": "SPEAKER_01",
+      "text": "So if you have to say,"
+    },
+    {
+      "start": 368.0,
+      "end": 371.0,
+      "speaker": "SPEAKER_01",
+      "text": "if you have to do that, what would the time,"
+    },
+    {
+      "start": 371.0,
+      "end": 374.0,
+      "speaker": "SPEAKER_01",
+      "text": "then people might get a bit fed up with that and they may return it."
+    },
+    {
+      "start": 374.0,
+      "end": 377.0,
+      "speaker": "SPEAKER_01",
+      "text": "However,"
+    },
+    {
+      "start": 377.0,
+      "end": 380.0,
+      "speaker": "SPEAKER_01",
+      "text": "because the voice recognition software exists already,"
+    },
+    {
+      "start": 380.0,
+      "end": 383.0,
+      "speaker": "SPEAKER_01",
+      "text": "there's no need to spend money on research and development."
+    },
+    {
+      "start": 383.0,
+      "end": 388.0,
+      "speaker": "SPEAKER_01",
+      "text": "But this doesn't mean the need for microphones in the remote control,"
+    },
+    {
+      "start": 388.0,
+      "end": 391.0,
+      "speaker": "SPEAKER_01",
+      "text": "which is an unusual feature in my opinion."
+    },
+    {
+      "start": 391.0,
+      "end": 393.0,
+      "speaker": "SPEAKER_01",
+      "text": "But if we do have the voice recognition thing,"
+    },
+    {
+      "start": 393.0,
+      "end": 397.0,
+      "speaker": "SPEAKER_01",
+      "text": "there's a lot of stuff that you can get rid of."
+    },
+    {
+      "start": 397.0,
+      "end": 399.0,
+      "speaker": "SPEAKER_01",
+      "text": "See, you get the two options."
+    },
+    {
+      "start": 399.0,
+      "end": 401.0,
+      "speaker": "SPEAKER_01",
+      "text": "Even if you have voice recognition by itself,"
+    },
+    {
+      "start": 401.0,
+      "end": 404.0,
+      "speaker": "SPEAKER_01",
+      "text": "which I think is a bit impractical for like nighttime,"
+    },
+    {
+      "start": 404.0,
+      "end": 407.0,
+      "speaker": "SPEAKER_00",
+      "text": "if you want to be watching television, you might be quiet."
+    },
+    {
+      "start": 407.0,
+      "end": 411.0,
+      "speaker": "SPEAKER_01",
+      "text": "Or I don't know, you have a visitor come round and the remote is only trained for you."
+    },
+    {
+      "start": 411.0,
+      "end": 414.0,
+      "speaker": "SPEAKER_01",
+      "text": "It's a bit impractical to have just voice recognition by itself."
+    },
+    {
+      "start": 414.0,
+      "end": 418.0,
+      "speaker": "SPEAKER_02",
+      "text": "So you can have voice recognition and the regular remote."
+    },
+    {
+      "start": 418.0,
+      "end": 421.0,
+      "speaker": "SPEAKER_00",
+      "text": "But imagine you got rid of the regular remote part."
+    },
+    {
+      "start": 421.0,
+      "end": 425.0,
+      "speaker": "SPEAKER_02",
+      "text": "Then you can design the remote to look any way you want it to look,"
+    },
+    {
+      "start": 425.0,
+      "end": 429.0,
+      "speaker": "SPEAKER_00",
+      "text": "because there are no restrictions on physical size or shape."
+    },
+    {
+      "start": 429.0,
+      "end": 432.0,
+      "speaker": "SPEAKER_00",
+      "text": "It could be as fancy as you want it to be."
+    },
+    {
+      "start": 432.0,
+      "end": 435.0,
+      "speaker": "SPEAKER_01",
+      "text": "It could be like a lollipop, something like that, something weird like that."
+    },
+    {
+      "start": 435.0,
+      "end": 439.0,
+      "speaker": "SPEAKER_00",
+      "text": "As long as the voice recognition stuff works, that's fine."
+    },
+    {
+      "start": 439.0,
+      "end": 443.0,
+      "speaker": "SPEAKER_00",
+      "text": "So we have the free birds, we have the design bit,"
+    },
+    {
+      "start": 443.0,
+      "end": 446.0,
+      "speaker": "SPEAKER_00",
+      "text": "we have the fancy bit, right?"
+    },
+    {
+      "start": 446.0,
+      "end": 450.0,
+      "speaker": "SPEAKER_00",
+      "text": "The voice recognition is fancy, it's cool, it's different, it's radical."
+    },
+    {
+      "start": 450.0,
+      "end": 454.0,
+      "speaker": "SPEAKER_00",
+      "text": "And then we have an extra bit, I don't remember."
+    },
+    {
+      "start": 454.0,
+      "end": 457.0,
+      "speaker": "SPEAKER_00",
+      "text": "So I'm pretty sure people will buy the remote,"
+    },
+    {
+      "start": 457.0,
+      "end": 461.0,
+      "speaker": "SPEAKER_00",
+      "text": "but is it practical to have a voice recognition system in a remote control?"
+    },
+    {
+      "start": 461.0,
+      "end": 463.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think it's a big question."
+    },
+    {
+      "start": 463.0,
+      "end": 470.0,
+      "speaker": "SPEAKER_00",
+      "text": "What people will be willing to wait for the period that it will take to train the remote?"
+    },
+    {
+      "start": 470.0,
+      "end": 475.0,
+      "speaker": "SPEAKER_00",
+      "text": "Because I think it will, the remote will get better over time with the same user,"
+    },
+    {
+      "start": 475.0,
+      "end": 479.0,
+      "speaker": "SPEAKER_00",
+      "text": "but for the first week or the first two weeks, are you willing to wait?"
+    },
+    {
+      "start": 479.0,
+      "end": 482.0,
+      "speaker": "SPEAKER_00",
+      "text": "Are you willing to have a bad remote control?"
+    },
+    {
+      "start": 482.0,
+      "end": 485.0,
+      "speaker": "SPEAKER_00",
+      "text": "And what if you have visitors come around?"
+    },
+    {
+      "start": 485.0,
+      "end": 487.0,
+      "speaker": "SPEAKER_00",
+      "text": "They stay the night, they want to use the TV."
+    },
+    {
+      "start": 487.0,
+      "end": 490.0,
+      "speaker": "SPEAKER_00",
+      "text": "They can't use the remote because they speak differently to you."
+    },
+    {
+      "start": 491.0,
+      "end": 495.0,
+      "speaker": "SPEAKER_00",
+      "text": "How do you account for regional accents and stuff like that?"
+    },
+    {
+      "start": 495.0,
+      "end": 497.0,
+      "speaker": "SPEAKER_00",
+      "text": "Will people return the remote control?"
+    },
+    {
+      "start": 497.0,
+      "end": 501.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think a lot of young people will buy the remote control if they have the money."
+    },
+    {
+      "start": 501.0,
+      "end": 503.0,
+      "speaker": "SPEAKER_00",
+      "text": "So do our audience have the money?"
+    },
+    {
+      "start": 503.0,
+      "end": 505.0,
+      "speaker": "SPEAKER_00",
+      "text": "But will they return it after a while?"
+    },
+    {
+      "start": 505.0,
+      "end": 509.0,
+      "speaker": "SPEAKER_00",
+      "text": "Because it's not as fast as pressing the button, it's not as practical."
+    },
+    {
+      "start": 509.0,
+      "end": 513.0,
+      "speaker": "SPEAKER_00",
+      "text": "So do you think we should consider, I think it's cool?"
+    },
+    {
+      "start": 513.0,
+      "end": 515.0,
+      "speaker": "SPEAKER_00",
+      "text": "He could speak up for that, yeah?"
+    },
+    {
+      "start": 515.0,
+      "end": 516.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'm sorry?"
+    },
+    {
+      "start": 516.0,
+      "end": 517.0,
+      "speaker": "SPEAKER_00",
+      "text": "If he could, he'd be up for that."
+    },
+    {
+      "start": 517.0,
+      "end": 518.0,
+      "speaker": "SPEAKER_00",
+      "text": "Sure, I'm about to end."
+    },
+    {
+      "start": 518.0,
+      "end": 523.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think it's cool, but they definitely some considerations."
+    },
+    {
+      "start": 523.0,
+      "end": 526.0,
+      "speaker": "SPEAKER_00",
+      "text": "Excellent, right?"
+    },
+    {
+      "start": 526.0,
+      "end": 533.0,
+      "speaker": "SPEAKER_00",
+      "text": "Here from the user interface designer, I think, might be an idea."
+    },
+    {
+      "start": 533.0,
+      "end": 534.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 534.0,
+      "end": 537.0,
+      "speaker": "SPEAKER_00",
+      "text": "You've got your presentation now."
+    },
+    {
+      "start": 537.0,
+      "end": 538.0,
+      "speaker": "SPEAKER_00",
+      "text": "Is it on the..."
+    },
+    {
+      "start": 538.0,
+      "end": 539.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, actually, it's in the photo, yeah."
+    },
+    {
+      "start": 539.0,
+      "end": 540.0,
+      "speaker": "SPEAKER_00",
+      "text": "Is it on the information?"
+    },
+    {
+      "start": 540.0,
+      "end": 542.0,
+      "speaker": "SPEAKER_00",
+      "text": "There was a..."
+    },
+    {
+      "start": 542.0,
+      "end": 543.0,
+      "speaker": "SPEAKER_00",
+      "text": "Whoops."
+    },
+    {
+      "start": 543.0,
+      "end": 545.0,
+      "speaker": "SPEAKER_00",
+      "text": "Right here."
+    },
+    {
+      "start": 545.0,
+      "end": 547.0,
+      "speaker": "SPEAKER_00",
+      "text": "Technical functions."
+    },
+    {
+      "start": 548.0,
+      "end": 550.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, I started making stuff up."
+    },
+    {
+      "start": 550.0,
+      "end": 552.0,
+      "speaker": "SPEAKER_00",
+      "text": "I feel like we're at Mimos."
+    },
+    {
+      "start": 556.0,
+      "end": 557.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 557.0,
+      "end": 563.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, this is a brief run through the technical functions of the remote."
+    },
+    {
+      "start": 563.0,
+      "end": 570.0,
+      "speaker": "SPEAKER_00",
+      "text": "The presentation is already slightly obsolete because I had in mind something that would be"
+    },
+    {
+      "start": 570.0,
+      "end": 575.0,
+      "speaker": "SPEAKER_00",
+      "text": "being able to control multiple devices, but there's still stuff of relevance."
+    },
+    {
+      "start": 575.0,
+      "end": 576.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 576.0,
+      "end": 577.0,
+      "speaker": "SPEAKER_00",
+      "text": "Press on."
+    },
+    {
+      "start": 577.0,
+      "end": 588.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, I've looked at a couple of other remote control models just for an idea of basic design principles."
+    },
+    {
+      "start": 588.0,
+      "end": 593.0,
+      "speaker": "SPEAKER_00",
+      "text": "And it wasn't really satisfied by what I saw I have to say."
+    },
+    {
+      "start": 593.0,
+      "end": 598.0,
+      "speaker": "SPEAKER_00",
+      "text": "So this is more of a springboard for how these could be improved on."
+    },
+    {
+      "start": 599.0,
+      "end": 607.0,
+      "speaker": "SPEAKER_00",
+      "text": "Basically, the job of the device is to send commands to an appliance, in this case, this television set,"
+    },
+    {
+      "start": 607.0,
+      "end": 611.0,
+      "speaker": "SPEAKER_00",
+      "text": "to say you're getting off your backside."
+    },
+    {
+      "start": 611.0,
+      "end": 617.0,
+      "speaker": "SPEAKER_00",
+      "text": "And there's two main trends in the design practice on the one hand."
+    },
+    {
+      "start": 617.0,
+      "end": 623.0,
+      "speaker": "SPEAKER_00",
+      "text": "And this particularly relates to sort of earliest models where it was, you know,"
+    },
+    {
+      "start": 623.0,
+      "end": 628.0,
+      "speaker": "SPEAKER_00",
+      "text": "so many buttons on it, so about the size of the television set."
+    },
+    {
+      "start": 628.0,
+      "end": 634.0,
+      "speaker": "SPEAKER_00",
+      "text": "And every possible function that the device has, the remote control controls,"
+    },
+    {
+      "start": 634.0,
+      "end": 642.0,
+      "speaker": "SPEAKER_03",
+      "text": "and most of these functions are not going to be used, it creates a rather user unfriendly interface."
+    },
+    {
+      "start": 642.0,
+      "end": 651.0,
+      "speaker": "SPEAKER_02",
+      "text": "And in the end, there's a user-focused approach that pairs things down to just what is most likely to get used."
+    },
+    {
+      "start": 652.0,
+      "end": 657.0,
+      "speaker": "SPEAKER_00",
+      "text": "And of course, there is a certain amount of loss of function here obviously,"
+    },
+    {
+      "start": 657.0,
+      "end": 661.0,
+      "speaker": "SPEAKER_00",
+      "text": "but mostly that's relatively peripheral functions."
+    },
+    {
+      "start": 661.0,
+      "end": 664.0,
+      "speaker": "SPEAKER_00",
+      "text": "And so you go for something that's fairly intuitive to use."
+    },
+    {
+      "start": 664.0,
+      "end": 672.0,
+      "speaker": "SPEAKER_00",
+      "text": "And for the most part, for TV remote, that would be channel control and volume."
+    },
+    {
+      "start": 673.0,
+      "end": 682.0,
+      "speaker": "SPEAKER_00",
+      "text": "And if you are one can cooperate to control a DVD or BC Apple,"
+    },
+    {
+      "start": 682.0,
+      "end": 687.0,
+      "speaker": "SPEAKER_03",
+      "text": "into that, and there's a play pass stop, rewind, fast-forward, card, so far."
+    },
+    {
+      "start": 690.0,
+      "end": 696.0,
+      "speaker": "SPEAKER_03",
+      "text": "My only use that we should definitely be going for a user-focused design."
+    },
+    {
+      "start": 696.0,
+      "end": 702.0,
+      "speaker": "SPEAKER_03",
+      "text": "But I think the problem with a lot of the user-focused designs that are about"
+    },
+    {
+      "start": 702.0,
+      "end": 714.0,
+      "speaker": "SPEAKER_03",
+      "text": "is that they make assumptions and advance about what a given user is going to want to do most."
+    },
+    {
+      "start": 714.0,
+      "end": 725.0,
+      "speaker": "SPEAKER_03",
+      "text": "So something that's more programmable, perhaps has the full range of functions available to it,"
+    },
+    {
+      "start": 725.0,
+      "end": 730.0,
+      "speaker": "SPEAKER_03",
+      "text": "but you can then specify yourself what you're most likely to want."
+    },
+    {
+      "start": 730.0,
+      "end": 736.0,
+      "speaker": "SPEAKER_03",
+      "text": "So those are the enemy accessible through fairly minimal number of controls."
+    },
+    {
+      "start": 736.0,
+      "end": 740.0,
+      "speaker": "SPEAKER_03",
+      "text": "I like having this idea, including a joystick in that,"
+    },
+    {
+      "start": 740.0,
+      "end": 744.0,
+      "speaker": "SPEAKER_03",
+      "text": "and possibly a fairly minimal number of function buttons."
+    },
+    {
+      "start": 744.0,
+      "end": 749.0,
+      "speaker": "SPEAKER_03",
+      "text": "You then have some sort of basic display on it, so if you're..."
+    },
+    {
+      "start": 750.0,
+      "end": 763.0,
+      "speaker": "SPEAKER_03",
+      "text": "But it changes in different modes for the device, it'll tell you just exactly what each direction of the joystick is going to do."
+    },
+    {
+      "start": 763.0,
+      "end": 766.0,
+      "speaker": "SPEAKER_00",
+      "text": "What each function button is going to do."
+    },
+    {
+      "start": 766.0,
+      "end": 771.0,
+      "speaker": "SPEAKER_03",
+      "text": "This is actually, I started taking inspiration of games controllers,"
+    },
+    {
+      "start": 771.0,
+      "end": 775.0,
+      "speaker": "SPEAKER_03",
+      "text": "the PlayStation controller, where you have four basic function buttons."
+    },
+    {
+      "start": 775.0,
+      "end": 780.0,
+      "speaker": "SPEAKER_03",
+      "text": "They're just marked with distinctive geometrical shapes,"
+    },
+    {
+      "start": 780.0,
+      "end": 786.0,
+      "speaker": "SPEAKER_00",
+      "text": "and then dependent on what you're doing with it, what games."
+    },
+    {
+      "start": 786.0,
+      "end": 792.0,
+      "speaker": "SPEAKER_00",
+      "text": "Those functions are further specified, so it's taken, taken away from that."
+    },
+    {
+      "start": 792.0,
+      "end": 795.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 795.0,
+      "end": 798.0,
+      "speaker": "SPEAKER_00",
+      "text": "Right."
+    },
+    {
+      "start": 798.0,
+      "end": 801.0,
+      "speaker": "SPEAKER_02",
+      "text": "If we could hear from our industrial engineer."
+    },
+    {
+      "start": 801.0,
+      "end": 806.0,
+      "speaker": "SPEAKER_02",
+      "text": "I know. I'm still working on some vanguards."
+    },
+    {
+      "start": 806.0,
+      "end": 809.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'm not going to save on..."
+    },
+    {
+      "start": 809.0,
+      "end": 810.0,
+      "speaker": "SPEAKER_02",
+      "text": "Where do I have to save?"
+    },
+    {
+      "start": 810.0,
+      "end": 815.0,
+      "speaker": "SPEAKER_02",
+      "text": "If you look in the desktop, you'll find that there's a link to the project folder,"
+    },
+    {
+      "start": 815.0,
+      "end": 822.0,
+      "speaker": "SPEAKER_02",
+      "text": "or project documents. If you save it in there, we can open it up from here."
+    },
+    {
+      "start": 822.0,
+      "end": 826.0,
+      "speaker": "SPEAKER_02",
+      "text": "And put it on there, so..."
+    },
+    {
+      "start": 853.0,
+      "end": 857.0,
+      "speaker": "SPEAKER_02",
+      "text": "Are you finding it okay?"
+    },
+    {
+      "start": 857.0,
+      "end": 861.0,
+      "speaker": "SPEAKER_02",
+      "text": "Or are you just actually closing it there, I don't know where I saved it."
+    },
+    {
+      "start": 861.0,
+      "end": 866.0,
+      "speaker": "SPEAKER_02",
+      "text": "Or like if you go to one, whichever one you want, it does it there."
+    },
+    {
+      "start": 866.0,
+      "end": 870.0,
+      "speaker": "SPEAKER_02",
+      "text": "And just say that."
+    },
+    {
+      "start": 871.0,
+      "end": 876.0,
+      "speaker": "SPEAKER_03",
+      "text": "Okay."
+    },
+    {
+      "start": 876.0,
+      "end": 879.0,
+      "speaker": "SPEAKER_00",
+      "text": "Right."
+    },
+    {
+      "start": 879.0,
+      "end": 889.0,
+      "speaker": "SPEAKER_02",
+      "text": "I'm responsible for working design."
+    },
+    {
+      "start": 889.0,
+      "end": 896.0,
+      "speaker": "SPEAKER_02",
+      "text": "This is basically the inside going on of the remote control."
+    },
+    {
+      "start": 896.0,
+      "end": 898.0,
+      "speaker": "SPEAKER_02",
+      "text": "So you have the energy source."
+    },
+    {
+      "start": 898.0,
+      "end": 902.0,
+      "speaker": "SPEAKER_02",
+      "text": "If you have the user interface, this is what I've seen."
+    },
+    {
+      "start": 902.0,
+      "end": 906.0,
+      "speaker": "SPEAKER_02",
+      "text": "The sender will push the button, the chip will respond."
+    },
+    {
+      "start": 906.0,
+      "end": 912.0,
+      "speaker": "SPEAKER_00",
+      "text": "And then the digital signal sent to the TV."
+    },
+    {
+      "start": 912.0,
+      "end": 919.0,
+      "speaker": "SPEAKER_03",
+      "text": "So if you go to the next slide, you'll see what do we need on the user interface."
+    },
+    {
+      "start": 919.0,
+      "end": 922.0,
+      "speaker": "SPEAKER_03",
+      "text": "Do we need many buttons?"
+    },
+    {
+      "start": 922.0,
+      "end": 927.0,
+      "speaker": "SPEAKER_00",
+      "text": "Or do we need many light bulbs that could be easier to realize which appliances are on."
+    },
+    {
+      "start": 928.0,
+      "end": 930.0,
+      "speaker": "SPEAKER_00",
+      "text": "Or not."
+    },
+    {
+      "start": 930.0,
+      "end": 932.0,
+      "speaker": "SPEAKER_00",
+      "text": "Or without taking too much power."
+    },
+    {
+      "start": 932.0,
+      "end": 939.0,
+      "speaker": "SPEAKER_00",
+      "text": "We need more components in there to split the power."
+    },
+    {
+      "start": 939.0,
+      "end": 943.0,
+      "speaker": "SPEAKER_00",
+      "text": "The joystick is another thing if we're going to add that."
+    },
+    {
+      "start": 943.0,
+      "end": 948.0,
+      "speaker": "SPEAKER_00",
+      "text": "There'll be more components to deal with that."
+    },
+    {
+      "start": 948.0,
+      "end": 951.0,
+      "speaker": "SPEAKER_00",
+      "text": "So we need to..."
+    },
+    {
+      "start": 951.0,
+      "end": 956.0,
+      "speaker": "SPEAKER_00",
+      "text": "I don't know exactly what..."
+    },
+    {
+      "start": 956.0,
+      "end": 962.0,
+      "speaker": "SPEAKER_00",
+      "text": "It's a design of the layout of the electronic design."
+    },
+    {
+      "start": 962.0,
+      "end": 967.0,
+      "speaker": "SPEAKER_02",
+      "text": "But obviously there'll be more details once we decide what we'll put on the user interface."
+    },
+    {
+      "start": 967.0,
+      "end": 970.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 970.0,
+      "end": 973.0,
+      "speaker": "SPEAKER_01",
+      "text": "So that'll be decided, I guess."
+    },
+    {
+      "start": 973.0,
+      "end": 977.0,
+      "speaker": "SPEAKER_01",
+      "text": "In the next slide."
+    },
+    {
+      "start": 977.0,
+      "end": 982.0,
+      "speaker": "SPEAKER_01",
+      "text": "If you go to the next slide, then, I just used the..."
+    },
+    {
+      "start": 982.0,
+      "end": 985.0,
+      "speaker": "SPEAKER_01",
+      "text": "I was just putting it together at the end there."
+    },
+    {
+      "start": 985.0,
+      "end": 988.0,
+      "speaker": "SPEAKER_01",
+      "text": "Don't worry about it, I told you."
+    },
+    {
+      "start": 988.0,
+      "end": 990.0,
+      "speaker": "SPEAKER_00",
+      "text": "So you have the energy source."
+    },
+    {
+      "start": 990.0,
+      "end": 992.0,
+      "speaker": "SPEAKER_02",
+      "text": "Obviously connected to the chip."
+    },
+    {
+      "start": 992.0,
+      "end": 995.0,
+      "speaker": "SPEAKER_02",
+      "text": "And the user interface obviously contains everything."
+    },
+    {
+      "start": 995.0,
+      "end": 1004.0,
+      "speaker": "SPEAKER_02",
+      "text": "If the switch turns it on, interrupt bulb will contact the TV and have whatever device or DVD player."
+    },
+    {
+      "start": 1004.0,
+      "end": 1007.0,
+      "speaker": "SPEAKER_02",
+      "text": "The bulb will turn on, say it's on."
+    },
+    {
+      "start": 1007.0,
+      "end": 1013.0,
+      "speaker": "SPEAKER_02",
+      "text": "So do we need, on the control, different buttons to decide our different light bulbs."
+    },
+    {
+      "start": 1013.0,
+      "end": 1016.0,
+      "speaker": "SPEAKER_02",
+      "text": "It'll be easier."
+    },
+    {
+      "start": 1016.0,
+      "end": 1018.0,
+      "speaker": "SPEAKER_02",
+      "text": "I don't know what we should decide on that."
+    },
+    {
+      "start": 1018.0,
+      "end": 1020.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay."
+    },
+    {
+      "start": 1020.0,
+      "end": 1021.0,
+      "speaker": "SPEAKER_02",
+      "text": "Oh, sorry."
+    },
+    {
+      "start": 1021.0,
+      "end": 1022.0,
+      "speaker": "SPEAKER_02",
+      "text": "I'm interrupting the audience."
+    },
+    {
+      "start": 1022.0,
+      "end": 1024.0,
+      "speaker": "SPEAKER_02",
+      "text": "No, it's fidgety."
+    },
+    {
+      "start": 1024.0,
+      "end": 1025.0,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1025.0,
+      "end": 1027.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 1032.0,
+      "end": 1034.0,
+      "speaker": "SPEAKER_02",
+      "text": "We can probably skip that."
+    },
+    {
+      "start": 1034.0,
+      "end": 1039.0,
+      "speaker": "SPEAKER_02",
+      "text": "So we've had some stuff put forward."
+    },
+    {
+      "start": 1039.0,
+      "end": 1046.0,
+      "speaker": "SPEAKER_02",
+      "text": "Along with the new user requirements."
+    },
+    {
+      "start": 1046.0,
+      "end": 1051.0,
+      "speaker": "SPEAKER_02",
+      "text": "We've had a lot of input, I'd say so far."
+    },
+    {
+      "start": 1051.0,
+      "end": 1057.0,
+      "speaker": "SPEAKER_02",
+      "text": "I hear what the marketing expert saying about voice-activated control."
+    },
+    {
+      "start": 1057.0,
+      "end": 1060.0,
+      "speaker": "SPEAKER_02",
+      "text": "However, I've got a couple of worries about that."
+    },
+    {
+      "start": 1060.0,
+      "end": 1065.0,
+      "speaker": "SPEAKER_02",
+      "text": "The power required and the ability to cost."
+    },
+    {
+      "start": 1065.0,
+      "end": 1071.0,
+      "speaker": "SPEAKER_00",
+      "text": "It seems like for an embedded system, this could cause this issues."
+    },
+    {
+      "start": 1071.0,
+      "end": 1080.0,
+      "speaker": "SPEAKER_00",
+      "text": "For example, you see that there's fairly robust services on computers via voice, IBM due, drag and dictate."
+    },
+    {
+      "start": 1080.0,
+      "end": 1089.0,
+      "speaker": "SPEAKER_00",
+      "text": "But these require a lot of memory and usually state quite advanced processor requirements."
+    },
+    {
+      "start": 1089.0,
+      "end": 1092.0,
+      "speaker": "SPEAKER_00",
+      "text": "Voice activation could be an interesting idea."
+    },
+    {
+      "start": 1092.0,
+      "end": 1101.0,
+      "speaker": "SPEAKER_00",
+      "text": "But I think that our industrial designer would probably, upon some research, say that it's maybe not feasible."
+    },
+    {
+      "start": 1101.0,
+      "end": 1104.0,
+      "speaker": "SPEAKER_00",
+      "text": "That's just my view right now."
+    },
+    {
+      "start": 1104.0,
+      "end": 1110.0,
+      "speaker": "SPEAKER_00",
+      "text": "However, the idea of a joystick and then maybe an LCD, which has been kind of put forward so far."
+    },
+    {
+      "start": 1110.0,
+      "end": 1118.0,
+      "speaker": "SPEAKER_00",
+      "text": "It's almost like having a small TV, not TV, but if you can control almost all of the functionality from this play."
+    },
+    {
+      "start": 1118.0,
+      "end": 1122.0,
+      "speaker": "SPEAKER_00",
+      "text": "I don't know how much power now, CD, it would take."
+    },
+    {
+      "start": 1122.0,
+      "end": 1124.0,
+      "speaker": "SPEAKER_00",
+      "text": "But it might be quite low."
+    },
+    {
+      "start": 1124.0,
+      "end": 1129.0,
+      "speaker": "SPEAKER_00",
+      "text": "I see the under-emouth just telling you what's on."
+    },
+    {
+      "start": 1129.0,
+      "end": 1138.0,
+      "speaker": "SPEAKER_00",
+      "text": "But literally, if you can imagine the display maybe slightly larger than Bose on a mobile phone."
+    },
+    {
+      "start": 1138.0,
+      "end": 1143.0,
+      "speaker": "SPEAKER_00",
+      "text": "Something where you can read a fair amount of information, traverse maybe quite a few menus."
+    },
+    {
+      "start": 1143.0,
+      "end": 1148.0,
+      "speaker": "SPEAKER_02",
+      "text": "If we maybe use the mobile phones as a good example, they usually incorporate the keypad."
+    },
+    {
+      "start": 1148.0,
+      "end": 1153.0,
+      "speaker": "SPEAKER_02",
+      "text": "And then every other functionality is usually associated inside of the traversing around."
+    },
+    {
+      "start": 1153.0,
+      "end": 1157.0,
+      "speaker": "SPEAKER_00",
+      "text": "That could be one possibility."
+    },
+    {
+      "start": 1157.0,
+      "end": 1164.0,
+      "speaker": "SPEAKER_02",
+      "text": "And then we could have like, say, the common buttons, as you say, volume control, changing channels."
+    },
+    {
+      "start": 1164.0,
+      "end": 1173.0,
+      "speaker": "SPEAKER_00",
+      "text": "So I think the remote, the default functions for the joystick could be up and down for volume-lessing-life channels."
+    },
+    {
+      "start": 1173.0,
+      "end": 1179.0,
+      "speaker": "SPEAKER_02",
+      "text": "Do you think that people who have got mixed up, like, to be looking at this screen, and not screen?"
+    },
+    {
+      "start": 1179.0,
+      "end": 1184.0,
+      "speaker": "SPEAKER_02",
+      "text": "And I'm trying to get everything working, would it be the confusing?"
+    },
+    {
+      "start": 1184.0,
+      "end": 1190.0,
+      "speaker": "SPEAKER_02",
+      "text": "I think probably for the first couple of hours of using it."
+    },
+    {
+      "start": 1190.0,
+      "end": 1195.0,
+      "speaker": "SPEAKER_01",
+      "text": "And the muscle memory is a wonderful thing."
+    },
+    {
+      "start": 1195.0,
+      "end": 1202.0,
+      "speaker": "SPEAKER_00",
+      "text": "I think that size of display was about what I had in mind."
+    },
+    {
+      "start": 1202.0,
+      "end": 1208.0,
+      "speaker": "SPEAKER_02",
+      "text": "I would say probably you would probably be required to."
+    },
+    {
+      "start": 1208.0,
+      "end": 1211.0,
+      "speaker": "SPEAKER_02",
+      "text": "Most of the mobile phones display you see these days."
+    },
+    {
+      "start": 1211.0,
+      "end": 1215.0,
+      "speaker": "SPEAKER_00",
+      "text": "Color books should probably kind of stick to black and white."
+    },
+    {
+      "start": 1215.0,
+      "end": 1220.0,
+      "speaker": "SPEAKER_01",
+      "text": "It's simply to keep the unit cast down."
+    },
+    {
+      "start": 1220.0,
+      "end": 1227.0,
+      "speaker": "SPEAKER_01",
+      "text": "Color could be a subsequent development, cost a bit of extra money."
+    },
+    {
+      "start": 1227.0,
+      "end": 1232.0,
+      "speaker": "SPEAKER_01",
+      "text": "But once everyone's got the first, you know, colors out the last three days."
+    },
+    {
+      "start": 1232.0,
+      "end": 1233.0,
+      "speaker": "SPEAKER_01",
+      "text": "That does nothing extra."
+    },
+    {
+      "start": 1233.0,
+      "end": 1235.0,
+      "speaker": "SPEAKER_01",
+      "text": "That would be my feeling as well."
+    },
+    {
+      "start": 1235.0,
+      "end": 1239.0,
+      "speaker": "SPEAKER_01",
+      "text": "I think we could possibly create quite a useful user interface."
+    },
+    {
+      "start": 1239.0,
+      "end": 1242.0,
+      "speaker": "SPEAKER_02",
+      "text": "Sorry, go for it."
+    },
+    {
+      "start": 1242.0,
+      "end": 1247.0,
+      "speaker": "SPEAKER_02",
+      "text": "I did a remote with a menu and the joystick."
+    },
+    {
+      "start": 1247.0,
+      "end": 1252.0,
+      "speaker": "SPEAKER_02",
+      "text": "I think if I was in a habit of buying remote controls, then I would want one."
+    },
+    {
+      "start": 1252.0,
+      "end": 1256.0,
+      "speaker": "SPEAKER_01",
+      "text": "But I think we don't have a specific audience."
+    },
+    {
+      "start": 1256.0,
+      "end": 1259.0,
+      "speaker": "SPEAKER_01",
+      "text": "Like, what does our target audience want me to show?"
+    },
+    {
+      "start": 1259.0,
+      "end": 1262.0,
+      "speaker": "SPEAKER_01",
+      "text": "Me, shall we try to mark in corner?"
+    },
+    {
+      "start": 1262.0,
+      "end": 1264.0,
+      "speaker": "SPEAKER_02",
+      "text": "You know what I'm saying?"
+    },
+    {
+      "start": 1264.0,
+      "end": 1267.0,
+      "speaker": "SPEAKER_02",
+      "text": "For whom is this intended?"
+    },
+    {
+      "start": 1267.0,
+      "end": 1270.0,
+      "speaker": "SPEAKER_02",
+      "text": "Everybody?"
+    },
+    {
+      "start": 1270.0,
+      "end": 1273.0,
+      "speaker": "SPEAKER_02",
+      "text": "We aimed at most people who've used the mobile."
+    },
+    {
+      "start": 1273.0,
+      "end": 1278.0,
+      "speaker": "SPEAKER_02",
+      "text": "And that might be just another way of saying trying to target most people."
+    },
+    {
+      "start": 1278.0,
+      "end": 1288.0,
+      "speaker": "SPEAKER_02",
+      "text": "If we were to follow that avenue, we might be, you know, we're kind of almost relying on their experience with the mobile phone, I suppose."
+    },
+    {
+      "start": 1288.0,
+      "end": 1293.0,
+      "speaker": "SPEAKER_02",
+      "text": "But that does cover a very large section of the people out there."
+    },
+    {
+      "start": 1293.0,
+      "end": 1299.0,
+      "speaker": "SPEAKER_02",
+      "text": "I mean, I imagine as well that do you actually LCD and maybe to a certain extent the joystick as well?"
+    },
+    {
+      "start": 1299.0,
+      "end": 1304.0,
+      "speaker": "SPEAKER_02",
+      "text": "Would be for the additional functionality, which maybe doesn't get used as often."
+    },
+    {
+      "start": 1304.0,
+      "end": 1313.0,
+      "speaker": "SPEAKER_02",
+      "text": "Maybe it makes it easy for them to figure out how to change the channels as in the frequencies and such for reprogramming it."
+    },
+    {
+      "start": 1313.0,
+      "end": 1319.0,
+      "speaker": "SPEAKER_02",
+      "text": "And you can still have the main buttons that allow people to turn the machine on and off."
+    },
+    {
+      "start": 1319.0,
+      "end": 1322.0,
+      "speaker": "SPEAKER_02",
+      "text": "Up and down, it depends."
+    },
+    {
+      "start": 1322.0,
+      "end": 1326.0,
+      "speaker": "SPEAKER_00",
+      "text": "I mean, maybe we have the joystick as a separate one for the other functions."
+    },
+    {
+      "start": 1326.0,
+      "end": 1333.0,
+      "speaker": "SPEAKER_02",
+      "text": "And there's just a small number of, as you were saying, buttons have already been defined."
+    },
+    {
+      "start": 1333.0,
+      "end": 1338.0,
+      "speaker": "SPEAKER_02",
+      "text": "So like we go for the nice standard up and down for an volume control."
+    },
+    {
+      "start": 1338.0,
+      "end": 1343.0,
+      "speaker": "SPEAKER_03",
+      "text": "So that literally anybody can come along, pick up the remote and still know what to do."
+    },
+    {
+      "start": 1343.0,
+      "end": 1352.0,
+      "speaker": "SPEAKER_02",
+      "text": "And they can completely ignore most of the functionality, which would be for, say, the actual owner of the TV end who would normally use it in it."
+    },
+    {
+      "start": 1352.0,
+      "end": 1355.0,
+      "speaker": "SPEAKER_00",
+      "text": "I don't know."
+    },
+    {
+      "start": 1355.0,
+      "end": 1370.0,
+      "speaker": "SPEAKER_01",
+      "text": "The thing I like about the joystick is that you then basically put it, I mean, for TV remote alone, you could put,"
+    },
+    {
+      "start": 1370.0,
+      "end": 1376.0,
+      "speaker": "SPEAKER_01",
+      "text": "I mean, like I said, the main thing people do at the TV alone is the volume of the channel."
+    },
+    {
+      "start": 1376.0,
+      "end": 1381.0,
+      "speaker": "SPEAKER_02",
+      "text": "You can pack all that onto a single control."
+    },
+    {
+      "start": 1381.0,
+      "end": 1392.0,
+      "speaker": "SPEAKER_02",
+      "text": "But then obviously, if you want to access further functions, you then get sort of menu navigation."
+    },
+    {
+      "start": 1392.0,
+      "end": 1403.0,
+      "speaker": "SPEAKER_00",
+      "text": "I mean, with things like tuning in channels, adjusting brightness and fiddly things that no one would evolve with."
+    },
+    {
+      "start": 1403.0,
+      "end": 1407.0,
+      "speaker": "SPEAKER_00",
+      "text": "Most TVs these days actually have menus anyway."
+    },
+    {
+      "start": 1407.0,
+      "end": 1418.0,
+      "speaker": "SPEAKER_00",
+      "text": "So this would be a fairly rational way of integrating the remote with the device is controlling."
+    },
+    {
+      "start": 1418.0,
+      "end": 1422.0,
+      "speaker": "SPEAKER_00",
+      "text": "I don't have to worry about a market."
+    },
+    {
+      "start": 1422.0,
+      "end": 1434.0,
+      "speaker": "SPEAKER_00",
+      "text": "If we are, I mean, most of the replacement remote market is sort of remote control rationalization."
+    },
+    {
+      "start": 1434.0,
+      "end": 1438.0,
+      "speaker": "SPEAKER_00",
+      "text": "You've got 20 different devices."
+    },
+    {
+      "start": 1438.0,
+      "end": 1445.0,
+      "speaker": "SPEAKER_02",
+      "text": "You want one that will do the job of all of them."
+    },
+    {
+      "start": 1445.0,
+      "end": 1455.0,
+      "speaker": "SPEAKER_01",
+      "text": "If all you're replacing is one of the however many of what you have in your living room, you still need separate remote for everything else."
+    },
+    {
+      "start": 1455.0,
+      "end": 1459.0,
+      "speaker": "SPEAKER_02",
+      "text": "Well, this is a requirement that we have to stick to on a three."
+    },
+    {
+      "start": 1459.0,
+      "end": 1463.0,
+      "speaker": "SPEAKER_02",
+      "text": "This isn't one that I just arbitrarily decided on."
+    },
+    {
+      "start": 1463.0,
+      "end": 1470.0,
+      "speaker": "SPEAKER_02",
+      "text": "So this is one of the solid ones that has to be evaded for now."
+    },
+    {
+      "start": 1470.0,
+      "end": 1477.0,
+      "speaker": "SPEAKER_00",
+      "text": "So I can understand your point and I would agree with you, but this is our design spec for now."
+    },
+    {
+      "start": 1477.0,
+      "end": 1481.0,
+      "speaker": "SPEAKER_00",
+      "text": "Great to say."
+    },
+    {
+      "start": 1481.0,
+      "end": 1488.0,
+      "speaker": "SPEAKER_02",
+      "text": "Does that include access to say interactive functions on digital or cable?"
+    },
+    {
+      "start": 1488.0,
+      "end": 1490.0,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah."
+    },
+    {
+      "start": 1490.0,
+      "end": 1497.0,
+      "speaker": "SPEAKER_00",
+      "text": "I would say so yes because then we have to be able to control the remote boxes and that is a separate unit."
+    },
+    {
+      "start": 1497.0,
+      "end": 1503.0,
+      "speaker": "SPEAKER_02",
+      "text": "I think that I would say that the design spec we've been laid with is for the television only for now."
+    },
+    {
+      "start": 1503.0,
+      "end": 1506.0,
+      "speaker": "SPEAKER_02",
+      "text": "And until we hear otherwise we should go with just that."
+    },
+    {
+      "start": 1506.0,
+      "end": 1508.0,
+      "speaker": "SPEAKER_02",
+      "text": "Okay, so we'll see what the other is."
+    },
+    {
+      "start": 1508.0,
+      "end": 1510.0,
+      "speaker": "SPEAKER_02",
+      "text": "Maybe we'll hear differently."
+    },
+    {
+      "start": 1510.0,
+      "end": 1515.0,
+      "speaker": "SPEAKER_02",
+      "text": "So the joystick is just for differentness."
+    },
+    {
+      "start": 1515.0,
+      "end": 1519.0,
+      "speaker": "SPEAKER_02",
+      "text": "The ease of manipulation of certain functions."
+    },
+    {
+      "start": 1520.0,
+      "end": 1526.0,
+      "speaker": "SPEAKER_02",
+      "text": "Maybe then our market should be TV manufacturers from the public."
+    },
+    {
+      "start": 1526.0,
+      "end": 1531.0,
+      "speaker": "SPEAKER_02",
+      "text": "So it's going to be an impassable supply with."
+    },
+    {
+      "start": 1531.0,
+      "end": 1534.0,
+      "speaker": "SPEAKER_01",
+      "text": "There is that possibility, yes."
+    },
+    {
+      "start": 1534.0,
+      "end": 1542.0,
+      "speaker": "SPEAKER_01",
+      "text": "However, I don't know exactly where we will be going with that, but I might not even be the avenue for marketing it because that might be sales."
+    },
+    {
+      "start": 1542.0,
+      "end": 1544.0,
+      "speaker": "SPEAKER_02",
+      "text": "We are not in this meeting."
+    },
+    {
+      "start": 1544.0,
+      "end": 1550.0,
+      "speaker": "SPEAKER_02",
+      "text": "The way I figure 12.5 euros per unit."
+    },
+    {
+      "start": 1550.0,
+      "end": 1554.0,
+      "speaker": "SPEAKER_02",
+      "text": "We have to sell at least like 3 million and like that."
+    },
+    {
+      "start": 1554.0,
+      "end": 1559.0,
+      "speaker": "SPEAKER_02",
+      "text": "Not to account for the money we waste the remote that no one buys."
+    },
+    {
+      "start": 1559.0,
+      "end": 1565.0,
+      "speaker": "SPEAKER_02",
+      "text": "Like if we made a perfect, if we made a very remote we made someone board it."
+    },
+    {
+      "start": 1565.0,
+      "end": 1568.0,
+      "speaker": "SPEAKER_02",
+      "text": "We have to sell a lot of remote controls."
+    },
+    {
+      "start": 1568.0,
+      "end": 1572.0,
+      "speaker": "SPEAKER_02",
+      "text": "Is this going to be enough to sell?"
+    },
+    {
+      "start": 1573.0,
+      "end": 1580.0,
+      "speaker": "SPEAKER_03",
+      "text": "Well, something else that you brought up was the ability to lose a remote which, as you said, you've done that."
+    },
+    {
+      "start": 1580.0,
+      "end": 1582.0,
+      "speaker": "SPEAKER_03",
+      "text": "We've probably all done."
+    },
+    {
+      "start": 1582.0,
+      "end": 1590.0,
+      "speaker": "SPEAKER_00",
+      "text": "I don't know if it's a gimmick or not, but if any of you have ever seen those odd little key rings where if you whistle, it will beep and you tell you where it is."
+    },
+    {
+      "start": 1590.0,
+      "end": 1597.0,
+      "speaker": "SPEAKER_02",
+      "text": "I had one of those in my brother, my dad could have beat me up because it went off all the time accidentally."
+    },
+    {
+      "start": 1597.0,
+      "end": 1600.0,
+      "speaker": "SPEAKER_02",
+      "text": "Well, the other option, of course, is that the grabbing one."
+    },
+    {
+      "start": 1600.0,
+      "end": 1608.0,
+      "speaker": "SPEAKER_02",
+      "text": "I was going to say clapping digital telephones."
+    },
+    {
+      "start": 1608.0,
+      "end": 1616.0,
+      "speaker": "SPEAKER_00",
+      "text": "For example, one unit has, of course you have to have that base unit somewhere where there's a button, but maybe it's a button that you attach to the TV."
+    },
+    {
+      "start": 1616.0,
+      "end": 1618.0,
+      "speaker": "SPEAKER_00",
+      "text": "It's very relevant."
+    },
+    {
+      "start": 1618.0,
+      "end": 1623.0,
+      "speaker": "SPEAKER_02",
+      "text": "When you press that, it would beep to give its location away on the remote unit."
+    },
+    {
+      "start": 1624.0,
+      "end": 1627.0,
+      "speaker": "SPEAKER_02",
+      "text": "That could be something that could be separated a bit."
+    },
+    {
+      "start": 1627.0,
+      "end": 1639.0,
+      "speaker": "SPEAKER_03",
+      "text": "That way, because we're attaching what would be a small button to the TV, again, say what would be a small transmitter, watch battery type scenario, I'd say."
+    },
+    {
+      "start": 1639.0,
+      "end": 1649.0,
+      "speaker": "SPEAKER_02",
+      "text": "Or something that if it was problems enough, you could actually even just, I don't know, power and elsewhere."
+    },
+    {
+      "start": 1649.0,
+      "end": 1652.0,
+      "speaker": "SPEAKER_02",
+      "text": "That might be something that we could look into."
+    },
+    {
+      "start": 1652.0,
+      "end": 1655.0,
+      "speaker": "SPEAKER_02",
+      "text": "Yeah, it's putting a lot on your shoulders there."
+    },
+    {
+      "start": 1655.0,
+      "end": 1661.0,
+      "speaker": "SPEAKER_00",
+      "text": "I mean, that could be something that separates us a bit from marketing as well."
+    },
+    {
+      "start": 1661.0,
+      "end": 1669.0,
+      "speaker": "SPEAKER_02",
+      "text": "So, to go on from here, we have to decide exactly what we're going to do with the remote."
+    },
+    {
+      "start": 1669.0,
+      "end": 1673.0,
+      "speaker": "Unknown",
+      "text": "Before we leave this meeting and be best to save, this is what we're going to, this is the design we're going to try and get."
+    },
+    {
+      "start": 1673.0,
+      "end": 1678.0,
+      "speaker": "Unknown",
+      "text": "This is how we're going to make ourselves look unique."
+    },
+    {
+      "start": 1678.0,
+      "end": 1683.0,
+      "speaker": "Unknown",
+      "text": "Do we go for maybe a remote control, sorry, we're going to go for remote control obviously."
+    },
+    {
+      "start": 1683.0,
+      "end": 1695.0,
+      "speaker": "Unknown",
+      "text": "Do we go for a small joystick that would operate, say, changing channels up and down, and then, what, another button that would save it, it's now being used and maneuvered around the LCD."
+    },
+    {
+      "start": 1695.0,
+      "end": 1697.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1697.0,
+      "end": 1702.0,
+      "speaker": "Unknown",
+      "text": "I always think, Valium should, Valium be important of the joystick, do you think?"
+    },
+    {
+      "start": 1702.0,
+      "end": 1707.0,
+      "speaker": "Unknown",
+      "text": "We could use CV left and right for changing channels and the up and down for Valium."
+    },
+    {
+      "start": 1707.0,
+      "end": 1713.0,
+      "speaker": "Unknown",
+      "text": "Yeah, but we have a frequency of how what people use a remote control for most."
+    },
+    {
+      "start": 1713.0,
+      "end": 1714.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1714.0,
+      "end": 1717.0,
+      "speaker": "Unknown",
+      "text": "Power is used like once per hour."
+    },
+    {
+      "start": 1717.0,
+      "end": 1721.0,
+      "speaker": "Unknown",
+      "text": "Channel selection is used 168 per hour."
+    },
+    {
+      "start": 1721.0,
+      "end": 1723.0,
+      "speaker": "Unknown",
+      "text": "That's by far the biggest one."
+    },
+    {
+      "start": 1723.0,
+      "end": 1726.0,
+      "speaker": "Unknown",
+      "text": "And then teletext is stored here."
+    },
+    {
+      "start": 1726.0,
+      "end": 1727.0,
+      "speaker": "Unknown",
+      "text": "That's 14."
+    },
+    {
+      "start": 1727.0,
+      "end": 1728.0,
+      "speaker": "Unknown",
+      "text": "Volume, go."
+    },
+    {
+      "start": 1728.0,
+      "end": 1729.0,
+      "speaker": "Unknown",
+      "text": "And volume selection."
+    },
+    {
+      "start": 1729.0,
+      "end": 1730.0,
+      "speaker": "Unknown",
+      "text": "Volume selection."
+    },
+    {
+      "start": 1730.0,
+      "end": 1731.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1731.0,
+      "end": 1734.0,
+      "speaker": "Unknown",
+      "text": "The teletext we're gambling with, we're going to say, no, it's dead."
+    },
+    {
+      "start": 1734.0,
+      "end": 1735.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1735.0,
+      "end": 1736.0,
+      "speaker": "Unknown",
+      "text": "Wave the door, though."
+    },
+    {
+      "start": 1736.0,
+      "end": 1737.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1737.0,
+      "end": 1749.0,
+      "speaker": "Unknown",
+      "text": "So we, well, sorry, we could maybe even go as far as saying power button, small joystick, LCD, and then what, maybe is it one more button to save it."
+    },
+    {
+      "start": 1749.0,
+      "end": 1756.0,
+      "speaker": "Unknown",
+      "text": "You're using the menu system and the possibility of pushing down on the joystick to say, okay."
+    },
+    {
+      "start": 1756.0,
+      "end": 1760.0,
+      "speaker": "Unknown",
+      "text": "So we're having very, very few buttons involved."
+    },
+    {
+      "start": 1760.0,
+      "end": 1763.0,
+      "speaker": "Unknown",
+      "text": "So navigation around a menu for most things."
+    },
+    {
+      "start": 1763.0,
+      "end": 1773.0,
+      "speaker": "Unknown",
+      "text": "And so I would say two function buttons, they were now using the menus button and an okay button."
+    },
+    {
+      "start": 1773.0,
+      "end": 1783.0,
+      "speaker": "Unknown",
+      "text": "I mean, so something I found with joystick on the, the joysticks on mobile phones is that a lot of the time the device mistakes you tried to move it"
+    },
+    {
+      "start": 1783.0,
+      "end": 1786.0,
+      "speaker": "Unknown",
+      "text": "in one direction or the other pushing down for, okay."
+    },
+    {
+      "start": 1786.0,
+      "end": 1787.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1787.0,
+      "end": 1790.0,
+      "speaker": "Unknown",
+      "text": "And that's really irritating."
+    },
+    {
+      "start": 1790.0,
+      "end": 1800.0,
+      "speaker": "Unknown",
+      "text": "The other design constraint I think we should bear in mind is that people are, you know, very used to using a remote control one handedly."
+    },
+    {
+      "start": 1800.0,
+      "end": 1809.0,
+      "speaker": "Unknown",
+      "text": "So we need to make sure that even with the joystick, you know, something that can just sit comfortably in the palm of the hand and have the joystick just control by some."
+    },
+    {
+      "start": 1809.0,
+      "end": 1811.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1811.0,
+      "end": 1815.0,
+      "speaker": "Unknown",
+      "text": "So, I'd say that sounds like a rough idea."
+    },
+    {
+      "start": 1815.0,
+      "end": 1822.0,
+      "speaker": "Unknown",
+      "text": "Do we incorporate the idea of trying to locate the remote control again via a beeping noise?"
+    },
+    {
+      "start": 1822.0,
+      "end": 1823.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1823.0,
+      "end": 1831.0,
+      "speaker": "Unknown",
+      "text": "I think because it's so small it might be, and I mean, if we only have like two of the buttons, it might be essential to have to have it."
+    },
+    {
+      "start": 1831.0,
+      "end": 1832.0,
+      "speaker": "Unknown",
+      "text": "To locate it again."
+    },
+    {
+      "start": 1832.0,
+      "end": 1833.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1833.0,
+      "end": 1841.0,
+      "speaker": "Unknown",
+      "text": "So that would require a transmitter, maybe attached to the TV just so they says, find me."
+    },
+    {
+      "start": 1841.0,
+      "end": 1848.0,
+      "speaker": "Unknown",
+      "text": "And what basically a small microphone on the actual unit can maybe hide it in the case."
+    },
+    {
+      "start": 1848.0,
+      "end": 1849.0,
+      "speaker": "Unknown",
+      "text": "The light bulb as well, no."
+    },
+    {
+      "start": 1849.0,
+      "end": 1850.0,
+      "speaker": "Unknown",
+      "text": "Sorry?"
+    },
+    {
+      "start": 1850.0,
+      "end": 1851.0,
+      "speaker": "Unknown",
+      "text": "So small speaker, you know."
+    },
+    {
+      "start": 1851.0,
+      "end": 1852.0,
+      "speaker": "Unknown",
+      "text": "Speaker."
+    },
+    {
+      "start": 1852.0,
+      "end": 1853.0,
+      "speaker": "Unknown",
+      "text": "Speaker, sorry, yeah."
+    },
+    {
+      "start": 1853.0,
+      "end": 1854.0,
+      "speaker": "Unknown",
+      "text": "And a light bulb, no."
+    },
+    {
+      "start": 1854.0,
+      "end": 1856.0,
+      "speaker": "Unknown",
+      "text": "To flash, no."
+    },
+    {
+      "start": 1856.0,
+      "end": 1858.0,
+      "speaker": "Unknown",
+      "text": "Now you'd see it anyway."
+    },
+    {
+      "start": 1859.0,
+      "end": 1862.0,
+      "speaker": "Unknown",
+      "text": "We might be better with the sound possibly."
+    },
+    {
+      "start": 1862.0,
+      "end": 1865.0,
+      "speaker": "Unknown",
+      "text": "Those little key rings have both."
+    },
+    {
+      "start": 1865.0,
+      "end": 1870.0,
+      "speaker": "Unknown",
+      "text": "The true fact, considering the cost of an LED, you could just incorporate it anyway."
+    },
+    {
+      "start": 1870.0,
+      "end": 1871.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1871.0,
+      "end": 1873.0,
+      "speaker": "Unknown",
+      "text": "The LEDs can be surprisingly bright now."
+    },
+    {
+      "start": 1873.0,
+      "end": 1874.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1874.0,
+      "end": 1877.0,
+      "speaker": "Unknown",
+      "text": "One's particular plus that's a nice design."
+    },
+    {
+      "start": 1877.0,
+      "end": 1878.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1878.0,
+      "end": 1885.0,
+      "speaker": "Unknown",
+      "text": "So by the sense that what we're suggesting so far, your design, the user interface is still quite open."
+    },
+    {
+      "start": 1885.0,
+      "end": 1889.0,
+      "speaker": "Unknown",
+      "text": "You could go for quite an interest in design because we're only going to have a very few keep."
+    },
+    {
+      "start": 1889.0,
+      "end": 1894.0,
+      "speaker": "Unknown",
+      "text": "And you've got, you know, a small LCD joystick."
+    },
+    {
+      "start": 1894.0,
+      "end": 1900.0,
+      "speaker": "Unknown",
+      "text": "I think it leaves you open to a potential wide range of shapes, something that can make it stand out slightly."
+    },
+    {
+      "start": 1900.0,
+      "end": 1909.0,
+      "speaker": "Unknown",
+      "text": "If you could look into what we suggest to so far, the feasibility of a small transmitter and such."
+    },
+    {
+      "start": 1909.0,
+      "end": 1916.0,
+      "speaker": "Unknown",
+      "text": "Maybe if an LCD screen requires too much power or such."
+    },
+    {
+      "start": 1916.0,
+      "end": 1917.0,
+      "speaker": "Unknown",
+      "text": "Evan user."
+    },
+    {
+      "start": 1917.0,
+      "end": 1920.0,
+      "speaker": "Unknown",
+      "text": "Mark and I can you expect."
+    },
+    {
+      "start": 1920.0,
+      "end": 1923.0,
+      "speaker": "Unknown",
+      "text": "Well, I can give you the frequency."
+    },
+    {
+      "start": 1923.0,
+      "end": 1930.0,
+      "speaker": "Unknown",
+      "text": "What people, what options people use most often, I guess that's going to be important in defining the software side of the interface."
+    },
+    {
+      "start": 1930.0,
+      "end": 1931.0,
+      "speaker": "Unknown",
+      "text": "Right."
+    },
+    {
+      "start": 1931.0,
+      "end": 1932.0,
+      "speaker": "Unknown",
+      "text": "You want the stuff that are more."
+    },
+    {
+      "start": 1932.0,
+      "end": 1941.0,
+      "speaker": "Unknown",
+      "text": "If you could maybe as well see what people think about the idea of this minimalist approach that we've taken where of a joystick to control the very basic functions."
+    },
+    {
+      "start": 1941.0,
+      "end": 1945.0,
+      "speaker": "Unknown",
+      "text": "And then the idea of manipulating it like you would a mobile."
+    },
+    {
+      "start": 1945.0,
+      "end": 1946.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1946.0,
+      "end": 1950.0,
+      "speaker": "Unknown",
+      "text": "I don't know how easy that will be within the timeframe, but could be something we could maybe look into."
+    },
+    {
+      "start": 1950.0,
+      "end": 1951.0,
+      "speaker": "Unknown",
+      "text": "Sure."
+    },
+    {
+      "start": 1951.0,
+      "end": 1953.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 1953.0,
+      "end": 1958.0,
+      "speaker": "Unknown",
+      "text": "Any last comments anybody would like to put forward anything that they think has been missed out."
+    },
+    {
+      "start": 1958.0,
+      "end": 1967.0,
+      "speaker": "Unknown",
+      "text": "A bit of a wide open questionnaire of course."
+    },
+    {
+      "start": 1967.0,
+      "end": 1975.0,
+      "speaker": "Unknown",
+      "text": "Feel free to email me if you think that we've screwed something up and want to get it rectified as soon as possible."
+    },
+    {
+      "start": 1975.0,
+      "end": 1976.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 1976.0,
+      "end": 1981.0,
+      "speaker": "Unknown",
+      "text": "So I should just look at the speaker at the speaker and LED."
+    },
+    {
+      "start": 1981.0,
+      "end": 1983.0,
+      "speaker": "Unknown",
+      "text": "Speaker and LED for locating."
+    },
+    {
+      "start": 1983.0,
+      "end": 1984.0,
+      "speaker": "Unknown",
+      "text": "Transmitter."
+    },
+    {
+      "start": 1984.0,
+      "end": 1985.0,
+      "speaker": "Unknown",
+      "text": "Transmitter."
+    },
+    {
+      "start": 1985.0,
+      "end": 1988.0,
+      "speaker": "Unknown",
+      "text": "What when we thought about that."
+    },
+    {
+      "start": 1988.0,
+      "end": 1995.0,
+      "speaker": "Unknown",
+      "text": "If we do end up trying to market this to television manufacturers, then the."
+    },
+    {
+      "start": 1995.0,
+      "end": 1999.0,
+      "speaker": "Unknown",
+      "text": "And the transmitter could actually be built into the television."
+    },
+    {
+      "start": 1999.0,
+      "end": 2001.0,
+      "speaker": "Unknown",
+      "text": "First, getting external power source."
+    },
+    {
+      "start": 2001.0,
+      "end": 2002.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2002.0,
+      "end": 2003.0,
+      "speaker": "Unknown",
+      "text": "That's what it's like."
+    },
+    {
+      "start": 2003.0,
+      "end": 2007.0,
+      "speaker": "Unknown",
+      "text": "And something that we can."
+    },
+    {
+      "start": 2007.0,
+      "end": 2010.0,
+      "speaker": "Unknown",
+      "text": "Can easily be adopted at the last minute as well."
+    },
+    {
+      "start": 2010.0,
+      "end": 2011.0,
+      "speaker": "Unknown",
+      "text": "Yeah."
+    },
+    {
+      "start": 2011.0,
+      "end": 2014.0,
+      "speaker": "Unknown",
+      "text": "The electronics can be either placed externally or internally."
+    },
+    {
+      "start": 2014.0,
+      "end": 2015.0,
+      "speaker": "Unknown",
+      "text": "Biggest or different."
+    },
+    {
+      "start": 2015.0,
+      "end": 2017.0,
+      "speaker": "Unknown",
+      "text": "The final product of the actual remote control."
+    },
+    {
+      "start": 2017.0,
+      "end": 2018.0,
+      "speaker": "Unknown",
+      "text": "So that's good."
+    },
+    {
+      "start": 2018.0,
+      "end": 2026.0,
+      "speaker": "Unknown",
+      "text": "Maybe gives us a new potential market."
+    },
+    {
+      "start": 2026.0,
+      "end": 2027.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    },
+    {
+      "start": 2027.0,
+      "end": 2032.0,
+      "speaker": "Unknown",
+      "text": "I mean, if we get a major television manufacturer to say, oh yeah, we'll have that save us the bother."
+    },
+    {
+      "start": 2032.0,
+      "end": 2035.0,
+      "speaker": "Unknown",
+      "text": "Then that's vast amounts of sales."
+    },
+    {
+      "start": 2035.0,
+      "end": 2036.0,
+      "speaker": "Unknown",
+      "text": "Quite, quite."
+    },
+    {
+      "start": 2036.0,
+      "end": 2041.0,
+      "speaker": "Unknown",
+      "text": "Oh, one thing we've almost not talked about at all."
+    },
+    {
+      "start": 2041.0,
+      "end": 2044.0,
+      "speaker": "Unknown",
+      "text": "My apologies for that user interface."
+    },
+    {
+      "start": 2044.0,
+      "end": 2047.0,
+      "speaker": "Unknown",
+      "text": "We also need to maybe get the slogan in here."
+    },
+    {
+      "start": 2047.0,
+      "end": 2050.0,
+      "speaker": "Unknown",
+      "text": "It's I'm pointing at my laptop."
+    },
+    {
+      "start": 2050.0,
+      "end": 2053.0,
+      "speaker": "Unknown",
+      "text": "What the God."
+    },
+    {
+      "start": 2053.0,
+      "end": 2055.0,
+      "speaker": "Unknown",
+      "text": "Real reaction."
+    },
+    {
+      "start": 2055.0,
+      "end": 2056.0,
+      "speaker": "Unknown",
+      "text": "And such."
+    },
+    {
+      "start": 2056.0,
+      "end": 2057.0,
+      "speaker": "Unknown",
+      "text": "So."
+    },
+    {
+      "start": 2057.0,
+      "end": 2058.0,
+      "speaker": "Unknown",
+      "text": "So as."
+    },
+    {
+      "start": 2058.0,
+      "end": 2061.0,
+      "speaker": "Unknown",
+      "text": "Yeah, so we put the fashion electronics."
+    },
+    {
+      "start": 2061.0,
+      "end": 2062.0,
+      "speaker": "Unknown",
+      "text": "My apologies."
+    },
+    {
+      "start": 2062.0,
+      "end": 2063.0,
+      "speaker": "Unknown",
+      "text": "No, it could well be."
+    },
+    {
+      "start": 2063.0,
+      "end": 2065.0,
+      "speaker": "Unknown",
+      "text": "I've probably missed that."
+    },
+    {
+      "start": 2065.0,
+      "end": 2071.0,
+      "speaker": "Unknown",
+      "text": "I think that's almost the last minute thing we can just incorporate into the actual plastic on top."
+    },
+    {
+      "start": 2071.0,
+      "end": 2076.0,
+      "speaker": "Unknown",
+      "text": "So I'm not too concerned that we haven't gone into depth about that."
+    },
+    {
+      "start": 2076.0,
+      "end": 2080.0,
+      "speaker": "Unknown",
+      "text": "But it might be something you can consider when you're thinking about shapes."
+    },
+    {
+      "start": 2080.0,
+      "end": 2084.0,
+      "speaker": "Unknown",
+      "text": "The fact we might like to put a slogan on and."
+    },
+    {
+      "start": 2084.0,
+      "end": 2087.0,
+      "speaker": "Unknown",
+      "text": "Possibly two hours to signify the company."
+    },
+    {
+      "start": 2087.0,
+      "end": 2088.0,
+      "speaker": "Unknown",
+      "text": "Rather than really action."
+    },
+    {
+      "start": 2088.0,
+      "end": 2095.0,
+      "speaker": "Unknown",
+      "text": "I thought the double arc of perhaps be the end."
+    },
+    {
+      "start": 2095.0,
+      "end": 2097.0,
+      "speaker": "Unknown",
+      "text": "Sounds good."
+    },
+    {
+      "start": 2097.0,
+      "end": 2098.0,
+      "speaker": "Unknown",
+      "text": "And I'd say for that."
+    },
+    {
+      "start": 2098.0,
+      "end": 2099.0,
+      "speaker": "Unknown",
+      "text": "So for now."
+    },
+    {
+      "start": 2099.0,
+      "end": 2100.0,
+      "speaker": "Unknown",
+      "text": "Okay."
+    }
+  ],
+  "action_items": [
+    {
+      "task": "However, I don't know exactly where we will be going with that, but I might not even be the avenue for marketing it because that might be sales.",
+      "assignee": "I",
+      "deadline": "Not specified",
+      "status": "Pending",
+      "priority": "Medium"
+    }
+  ],
+  "num_speakers": 4
+}
